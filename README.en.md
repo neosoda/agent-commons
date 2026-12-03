@@ -72,6 +72,8 @@ node dist/runtime/cli.js --workspace "/path/to/repository" --task "Inspect this 
 
 The original [Universal Product Engineering](skills/universal-product-engineering/SKILL.md) skill (V2) orchestrates bounded development, testing, content enrichment and anti-AI-slop UX/UI critique cycles with a measured baseline, scorecard, evidence hierarchy and checkpoints. After explicit installation and synchronization to the chosen client, ask: “Run the universal-product-engineering skill on the current project.” See the [operating guide](docs/SKILLS_AND_MCP.md#loop-engineering-universel).
 
+The original [Production Readiness v1.1](skills/production-readiness/SKILL.md) skill runs an audit, fixes, tests and a release verdict across 93 risk-based controls on explicit invocation. After explicit installation and synchronization, simply ask “Use production-readiness.” [Operating guide](docs/SKILLS_AND_MCP.md#production-readiness).
+
 ## Optional 100x Engineer integration
 
 [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill) **v0.1.1** (MIT) is optionally integrated into Extension Manager (`agent-commons 100x ...` and Skill Hub) with SHA-256 verified `.tgz` installation, 13 pinned skills, three execution profiles (`lite` default, `standard`, `deep`), strict budgets (zero implicit paid/cloud calls), optional synergy inside `universal-product-engineering`, and invariant/proof inspection in Mission Control. Bounded or sampled checks do not equal exhaustive proof. **[100x Engineer guide](docs/100X_ENGINEER.md).**
@@ -96,7 +98,7 @@ Agent Commons remains **independent of SentinelBrain**: an external-PC model pro
 Agent Commons code is [MIT licensed](LICENSE). The catalog references third-party projects **without absorbing their licenses or claiming they are safe**. All authors, sources and declared licenses remain credited in the [full index](docs/skills/README.md). Project-specific integration guides are also available under `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-The curated public catalog references **225 skills across 34 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
+The curated public catalog references **226 skills across 34 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
 
 | Upstream repository | Author / maintainer | Skill references | Declared license(s) |
 |:--|:--|--:|:--|
@@ -119,7 +121,7 @@ The curated public catalog references **225 skills across 34 upstream repositori
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | Anton Biletskiy-Volokh | 4 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | 5 | MIT |
 | [morellid/ai-act-skill](https://github.com/morellid/ai-act-skill) | Davide Morelli | 1 | MIT |
-| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 2 | MIT |
+| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 3 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Next Level Builder | 7 | Apache-2.0 / MIT |
 | [ninjasweb/video-engine-skill](https://github.com/ninjasweb/video-engine-skill) | ninjasweb | 1 | MIT |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | Noam Dorr | 1 | MIT |

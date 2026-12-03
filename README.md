@@ -72,6 +72,8 @@ node dist/runtime/cli.js --workspace "/chemin/vers/un-depot" --task "Analyse ce 
 
 Le skill original [Universal Product Engineering](skills/universal-product-engineering/SKILL.md) (V2) orchestre des cycles bornés de développement, tests, enrichissement et critique UX/UI anti-slop avec baseline, scorecard, hiérarchie de preuves et checkpoints. Après installation explicite et synchronisation vers le client choisi, demander : « Exécute le skill universal-product-engineering sur le projet courant. » Voir le [guide d'exploitation](docs/SKILLS_AND_MCP.md#loop-engineering-universel).
 
+Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.md) exécute sur invocation explicite un audit, des corrections, les tests et un verdict de release sur 93 contrôles applicables. Après installation et synchronisation explicites, demander simplement « Utilise production-readiness ». [Guide d'exploitation](docs/SKILLS_AND_MCP.md#production-readiness).
+
 ## 100x Engineer (optionnel)
 
 [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill) **v0.1.1** (MIT) est intégré de façon optionnelle dans l'Extension Manager (`agent-commons 100x ...` et Skill Hub), avec vérification SHA-256 du `.tgz`, 13 skills épinglés, trois profils d'exécution (`lite` par défaut, `standard`, `deep`), plafonds stricts (0 appel cloud/payant implicite), synergie optionnelle avec `universal-product-engineering` et affichage des invariants/captures dans Mission Control. Une vérification bornée ou échantillonnée ne vaut pas preuve exhaustive. **[Guide 100x Engineer](docs/100X_ENGINEER.md).**
@@ -96,7 +98,7 @@ Agent Commons est **indépendant de SentinelBrain** : modèle sur un autre PC, d
 Le code Agent Commons est sous [licence MIT](LICENSE). Le catalogue référence des projets tiers **sans en absorber la licence ni présumer leur innocuité**. Tous les auteurs, sources et licences déclarées restent crédités dans l'[index détaillé](docs/skills/README.md). Les intégrations propres à un projet ont aussi leurs guides sous `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-Le catalogue public référence **225 skills provenant de 34 dépôts sources**. Il s'agit **uniquement de métadonnées** : Agent Commons ne regroupe pas et n'installe pas automatiquement ces skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
+Le catalogue public référence **226 skills provenant de 34 dépôts sources**. Il s'agit **uniquement de métadonnées** : Agent Commons ne regroupe pas et n'installe pas automatiquement ces skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
 
 | Dépôt source | Auteur / responsable | Skills référencés | Licence(s) déclarée(s) |
 |:--|:--|--:|:--|
@@ -119,7 +121,7 @@ Le catalogue public référence **225 skills provenant de 34 dépôts sources**.
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | Anton Biletskiy-Volokh | 4 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | 5 | MIT |
 | [morellid/ai-act-skill](https://github.com/morellid/ai-act-skill) | Davide Morelli | 1 | MIT |
-| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 2 | MIT |
+| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 3 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Next Level Builder | 7 | Apache-2.0 / MIT |
 | [ninjasweb/video-engine-skill](https://github.com/ninjasweb/video-engine-skill) | ninjasweb | 1 | MIT |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | Noam Dorr | 1 | MIT |
