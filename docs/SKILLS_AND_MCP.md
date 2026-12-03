@@ -1,6 +1,6 @@
 # Skills et MCP — référence d'exploitation
 
-La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 225 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
+La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 226 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
 
 ## Démarrage et diagnostic
 
@@ -47,6 +47,21 @@ agent-commons skills load universal-product-engineering
 ```
 
 Dans le projet cible : « Exécute le skill universal-product-engineering sur le projet courant. » Adapter le client selon les chemins détectés. Le skill route les compétences installées selon chaque tâche ; il ne télécharge ni n'active automatiquement les références tierces. Lorsqu'il est installé et autorisé, [100x Engineer](100X_ENGINEER.md) (`### 2.1`) sert de moteur spécialiste optionnel (invariants `verify/ledger.tsv`, détection `stale`/`unproven`, preuves rouges de non-régression, relecture bornée et reprise `.100x/STATE.md`) sans boucle imbriquée ; son absence ne bloque jamais UPE. Les agents sans navigateur ou outils de test signalent les validations impossibles, sans prétendre les avoir exécutées.
+
+## Production Readiness
+
+Le skill original [production-readiness v1.1](../skills/production-readiness/SKILL.md) couvre 85 contrôles (52 portes bloquantes si applicables) pour les sites web, applications, API et SaaS. Son invocation explicite déclenche directement audit, corrections autorisées, tests, boucles bornées et verdict GO / GO CONDITIONNEL / NO-GO. Il conserve les trois références (matrice, rapport et sources) et ne nécessite ni script tiers ni dépendance obligatoire. Aucun déploiement ou merge automatique.
+
+```bash
+agent-commons catalog info production-readiness
+agent-commons catalog install production-readiness --yes
+agent-commons sync --skill production-readiness --agent codex --dry-run
+# Après inspection du plan :
+agent-commons sync --skill production-readiness --agent codex
+agent-commons skills load production-readiness
+```
+
+Dans le projet cible : « Utilise production-readiness » (ou `$production-readiness` dans Codex). Les capacités et permissions du client restent applicables ; les preuves manquantes ne sont pas déclarées PASS.
 
 ## Claude SEO : audit SEO / GEO à la demande
 

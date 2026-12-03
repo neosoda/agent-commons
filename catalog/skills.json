@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-12-03",
   "skills": [
     {
       "id": "100x",
@@ -4265,6 +4265,44 @@
         "ecc",
         "everything-claude-code",
         "devops"
+      ]
+    },
+    {
+      "id": "production-readiness",
+      "name": "Production Readiness",
+      "description": "Execute a production-readiness audit, fix, test and validation loop on explicit invocation. 85 risk-based controls for web apps, APIs and SaaS, including security, GDPR/RGPD, accessibility, SEO, UX, performance, operations and evidence-based GO/NO-GO gates.",
+      "category": "devops",
+      "author": "Agent Commons contributors",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "source": "https://github.com/neosoda/agent-commons/tree/79711c8127752198756f997d51abd7398431699b/skills/production-readiness",
+      "path": "skills/production-readiness",
+      "ref": "79711c8127752198756f997d51abd7398431699b",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/79711c8127752198756f997d51abd7398431699b/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-03",
+        "licenseChecked": "2026-12-03",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "production-readiness",
+        "release",
+        "go-live",
+        "security",
+        "gdpr",
+        "accessibility",
+        "seo",
+        "performance",
+        "testing",
+        "loop-engineering",
+        "saas"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "references/checklist.md",
+        "references/report-template.md",
+        "references/sources.md"
       ]
     },
     {
