@@ -72,7 +72,7 @@ node dist/runtime/cli.js --workspace "/chemin/vers/un-depot" --task "Analyse ce 
 
 Le skill original [Universal Product Engineering](skills/universal-product-engineering/SKILL.md) (V2) orchestre des cycles bornés de développement, tests, enrichissement et critique UX/UI anti-slop avec baseline, scorecard, hiérarchie de preuves et checkpoints. Après installation explicite et synchronisation vers le client choisi, demander : « Exécute le skill universal-product-engineering sur le projet courant. » Voir le [guide d'exploitation](docs/SKILLS_AND_MCP.md#loop-engineering-universel).
 
-Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.md) exécute sur invocation explicite un audit, des corrections, les tests et un verdict de release sur 85 contrôles applicables. Après installation et synchronisation explicites, demander simplement « Utilise production-readiness ». [Guide d'exploitation](docs/SKILLS_AND_MCP.md#production-readiness).
+Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.md) exécute sur invocation explicite un audit, des corrections, les tests et un verdict de release sur 93 contrôles applicables. Après installation et synchronisation explicites, demander simplement « Utilise production-readiness ». [Guide d'exploitation](docs/SKILLS_AND_MCP.md#production-readiness).
 
 ## 100x Engineer (optionnel)
 

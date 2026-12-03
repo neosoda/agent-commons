@@ -50,7 +50,7 @@ Dans le projet cible : « Exécute le skill universal-product-engineering sur le
 
 ## Production Readiness
 
-Le skill original [production-readiness v1.1](../skills/production-readiness/SKILL.md) couvre 85 contrôles (52 portes bloquantes si applicables) pour les sites web, applications, API et SaaS. Son invocation explicite déclenche directement audit, corrections autorisées, tests, boucles bornées et verdict GO / GO CONDITIONNEL / NO-GO. Il conserve les trois références (matrice, rapport et sources) et ne nécessite ni script tiers ni dépendance obligatoire. Aucun déploiement ou merge automatique.
+Le skill original [production-readiness v1.1](../skills/production-readiness/SKILL.md) couvre 93 contrôles (52 portes bloquantes si applicables) pour les sites web, applications, API et SaaS. Son invocation explicite déclenche directement audit, corrections autorisées, tests, boucles bornées et verdict GO / GO CONDITIONNEL / NO-GO. Il conserve les trois références (matrice, rapport et sources) et ne nécessite ni script tiers ni dépendance obligatoire. Aucun déploiement ou merge automatique.
 
 ```bash
 agent-commons catalog info production-readiness

@@ -10,7 +10,7 @@
 - 21 environnements IA reconnus, 226 skills et 11 MCP **référencés** (dont 13 compétences optionnelles 100x Engineer v0.1.1, XERJ et Sellbird) ; référencé ≠ installé ≠ opérationnel.
 - Gestion/synchronisation skills et MCP, snapshots, Extension Manager (incluant CLI/skills 100x Engineer avec profils `lite`/`standard`/`deep` et garde-fous SHA-256) et Skill Hub local. Runtime de missions local **expérimental** : correctif Windows 8.3 (PR #117), outils MCP autorisés un par un (environnement par liste blanche), plan/checkpoints, interruption d'outil sur perte de bail/pause/annulation, mémoire SQLite FTS5, file/worker avec état et preuves 100x visibles dans Mission Control, drain de maintenance transactionnel, avis CLI consultatifs.
 
-- Skill original `production-readiness` v1.1 : 85 contrôles, catalogue épinglé, installation/synchronisation explicites ; aucun nouveau moteur, aucun déploiement implicite. La recette sur un projet réel reste à effectuer.
+- Skill original `production-readiness` v1.1 : 93 contrôles, catalogue épinglé, installation/synchronisation explicites ; aucun nouveau moteur, aucun déploiement implicite. La recette sur un projet réel reste à effectuer.
 
 ## Validation et limites
 

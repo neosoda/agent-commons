@@ -28,7 +28,7 @@ describe('original Production Readiness skill', () => {
   beforeEach(() => { home = fs.mkdtempSync(path.join(os.tmpdir(), 'commons-readiness-')); });
   afterEach(() => { fs.rmSync(home, { recursive: true, force: true }); });
 
-  it('pins all four source files and covers 85 unique controls and 52 applicable gates', () => {
+  it('pins all four source files and covers 93 unique controls and 52 applicable gates', () => {
     const entry = readPublicCatalog().catalog.skills.find(x => x.id === 'production-readiness');
     assert.ok(entry);
     assert.equal(entry.repository, 'https://github.com/neosoda/agent-commons');
@@ -43,8 +43,8 @@ describe('original Production Readiness skill', () => {
     for (const name of filenames.slice(1)) assert.ok(main.includes('](' + name + ')'));
     const matrix = files.get('references/checklist.md')!.toString();
     const rows = [...matrix.matchAll(/^\| ([A-Z0-9]+-\d{2}) \| (.*)$/gm)];
-    assert.equal(rows.length, 85);
-    assert.equal(new Set(rows.map(row => row[1])).size, 85);
+    assert.equal(rows.length, 93);
+    assert.equal(new Set(rows.map(row => row[1])).size, 93);
     assert.equal(rows.filter(row => row[2]!.includes('[GATE]')).length, 52);
     const ids = new Set(rows.map(row => row[1]));
     const sources = files.get('references/sources.md')!.toString();

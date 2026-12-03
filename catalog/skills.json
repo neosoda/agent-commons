@@ -4270,7 +4270,7 @@
     {
       "id": "production-readiness",
       "name": "Production Readiness",
-      "description": "Execute a production-readiness audit, fix, test and validation loop on explicit invocation. 85 risk-based controls for web apps, APIs and SaaS, including security, GDPR/RGPD, accessibility, SEO, UX, performance, operations and evidence-based GO/NO-GO gates.",
+      "description": "Execute a production-readiness audit, fix, test and validation loop on explicit invocation. 93 risk-based controls for web apps, APIs and SaaS, including security, GDPR/RGPD, accessibility, SEO, UX, performance, operations and evidence-based GO/NO-GO gates.",
       "category": "devops",
       "author": "Agent Commons contributors",
       "repository": "https://github.com/neosoda/agent-commons",
