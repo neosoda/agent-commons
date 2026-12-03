@@ -37,6 +37,15 @@ describe('original Production Readiness skill', () => {
     assert.equal(entry.license, 'MIT');
     assert.deepEqual(new Set(entry.installPaths), new Set(filenames));
     assert.deepEqual(entry.dependencies, []);
+    // The test fixture must represent the pinned Git blobs, not a CRLF-converted checkout.
+    // The scoped .gitattributes rule preserves the exact release bytes on every OS.
+    const expectedHashes = [
+      '7600c422fd87beed8afa273e2ed04cf4308135d0',
+      '6e1307828344792c45d98c0cb6dc45a16f5517d4',
+      '0632bfc43ac71de275e1cb4e55a4d3f9f57e1030',
+      'd4d61aa80eaa74d819a03b70eb8d30a063c491b9'
+    ];
+    assert.deepEqual(filenames.map(name => sha(files.get(name)!)), expectedHashes);
     const main = files.get('SKILL.md')!.toString().replace(/\r\n/g, '\n');
     assert.match(main, /^---\nname: production-readiness\n/);
     assert.match(main, /Aucun prompt complémentaire/);
