@@ -868,6 +868,121 @@
       ]
     },
     {
+      "id": "animate",
+      "name": "Animate",
+      "description": "Build purposeful web animations with appropriate easing, duration, interruption, timing and exit behavior.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate",
+      "path": "skills/animate",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "motion",
+        "frontend",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "RECIPES.md"
+      ]
+    },
+    {
+      "id": "animate-expo",
+      "name": "Animate Expo",
+      "description": "Build React Native and Expo motion, gestures, sheets, haptics and transitions with smooth device performance.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate-expo",
+      "path": "skills/animate-expo",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "react-native",
+        "expo",
+        "animation",
+        "gestures",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "RECIPES.md"
+      ]
+    },
+    {
+      "id": "animation-performance",
+      "name": "Animation Performance",
+      "description": "Diagnose dropped frames and janky motion, choose compositor-friendly properties and keep animation within the frame budget.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animation-performance",
+      "path": "skills/animation-performance",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "performance",
+        "frontend",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "animation-vocabulary",
+      "name": "Animation Vocabulary",
+      "description": "Identify precise names for visual motion effects from natural-language descriptions.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animation-vocabulary",
+      "path": "skills/animation-vocabulary",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "motion",
+        "glossary",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "anti-ui-slop",
       "name": "Anti UI Slop",
       "description": "Free product-specific UI design contract, anti-generic critique, state coverage and bounded visual finish gate. Use local tools; no paid Uizze MCP.",
@@ -930,6 +1045,34 @@
       ]
     },
     {
+      "id": "apple-design",
+      "name": "Apple Design",
+      "description": "Apply Apple-inspired interface principles, physical motion, feedback, typography and restraint to web UI.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/apple-design",
+      "path": "skills/apple-design",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "apple",
+        "ui-design",
+        "motion",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "architecture-decision-records",
       "name": "Architecture Decision Records",
       "description": "Document consequential architecture decisions, evidence, trade-offs and alternatives.",
@@ -951,6 +1094,63 @@
         "ecc",
         "everything-claude-code",
         "documentation"
+      ]
+    },
+    {
+      "id": "ask-emil",
+      "name": "Ask Emil",
+      "description": "Explicitly request a focused recommendation of which Emil skill or workflow fits a design-engineering task.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-emil",
+      "path": "skills/ask-emil",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "routing",
+        "ui-design",
+        "workflow",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "ask-sonner",
+      "name": "Ask Sonner",
+      "description": "Implement and troubleshoot Sonner React toasts, promises, positioning, themes, styling and accessibility.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-sonner",
+      "path": "skills/ask-sonner",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "react",
+        "sonner",
+        "toast",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "API.md"
       ]
     },
     {
@@ -1117,6 +1317,35 @@
       "tags": [
         "design",
         "ui-ux"
+      ]
+    },
+    {
+      "id": "break-ui",
+      "name": "Break UI",
+      "description": "Stress-test UI components with extreme and missing data, render edge cases and report concrete fixes.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/break-ui",
+      "path": "skills/break-ui",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "ui-testing",
+        "edge-cases",
+        "frontend",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "CATALOG.md"
       ]
     },
     {
@@ -1607,6 +1836,35 @@
       "tags": [
         "ai-automation",
         "claude-mem"
+      ]
+    },
+    {
+      "id": "choreograph",
+      "name": "Choreograph",
+      "description": "Coordinate staggered entrances, exits, multiple moving elements and shared transitions into cohesive motion.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/choreograph",
+      "path": "skills/choreograph",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "motion",
+        "choreography",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "RECIPES.md"
       ]
     },
     {
@@ -2217,6 +2475,34 @@
       ]
     },
     {
+      "id": "emil-design-eng",
+      "name": "Emil Design Engineering",
+      "description": "Refine UI interaction details, component polish, animation choices, hover and press feedback and tooltip timing.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/emil-design-eng",
+      "path": "skills/emil-design-eng",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "ui-design",
+        "frontend",
+        "polish",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "eval-harness",
       "name": "Eval Harness",
       "description": "Build evaluation harnesses for measuring agent and prompt behavior across repeatable scenarios.",
@@ -2290,6 +2576,34 @@
       ]
     },
     {
+      "id": "find-animation-opportunities",
+      "name": "Find Animation Opportunities",
+      "description": "Read-only exploration of where motion would improve an interface and where animation should be avoided.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/find-animation-opportunities",
+      "path": "skills/find-animation-opportunities",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "audit",
+        "motion",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "find-footage",
       "name": "Find Footage (Remotion Superpowers)",
       "description": "Locate stock footage via an approved Pexels provider for Remotion compositions.",
@@ -2339,6 +2653,36 @@
       "dependencies": [],
       "tags": [
         "ai-automation"
+      ]
+    },
+    {
+      "id": "fix-layout-shift",
+      "name": "Fix Layout Shift",
+      "description": "Measure and fix cumulative layout shift and post-interaction jumps at mobile and desktop sizes using approved local browser tools.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/fix-layout-shift",
+      "path": "skills/fix-layout-shift",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "cls",
+        "performance",
+        "ui-testing",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "CATALOG.md",
+        "scripts/shifts.cjs"
       ]
     },
     {
@@ -2770,6 +3114,34 @@
         "image-generation",
         "thumbnail",
         "ai"
+      ]
+    },
+    {
+      "id": "gestures",
+      "name": "Gestures",
+      "description": "Build interruptible drag, swipe, sheet and hold interactions that follow the user's finger and preserve momentum.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/gestures",
+      "path": "skills/gestures",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "gestures",
+        "motion",
+        "mobile",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
       ]
     },
     {
@@ -3263,26 +3635,32 @@
     {
       "id": "impeccable",
       "name": "Impeccable",
-      "description": "Design critique and frontend polish for interfaces, accessibility, visual hierarchy, motion and design systems.",
+      "description": "Free local reference workflows for design critique, audit, polish, accessibility, responsive layouts, design systems and motion. Markdown-only integration; use approved local tools instead of the hosted catalog, engine, hooks or live mode.",
       "category": "design",
       "author": "pbakaus",
       "repository": "https://github.com/pbakaus/impeccable",
       "path": ".agents/skills/impeccable",
-      "ref": "5e745ace7e151feb2a93d360d0281fe39448b857",
+      "ref": "63469aab280ac4e0829ef97f85f7a224c85569ca",
       "license": "Apache-2.0",
       "tags": [
         "design",
         "frontend",
-        "ui-ux"
+        "ui-ux",
+        "anti-slop",
+        "free"
       ],
-      "source": "https://github.com/pbakaus/impeccable/tree/5e745ace7e151feb2a93d360d0281fe39448b857/.agents/skills/impeccable",
-      "licenseEvidence": "https://github.com/pbakaus/impeccable/blob/5e745ace7e151feb2a93d360d0281fe39448b857/LICENSE",
+      "source": "https://github.com/pbakaus/impeccable/tree/63469aab280ac4e0829ef97f85f7a224c85569ca/.agents/skills/impeccable",
+      "licenseEvidence": "https://github.com/pbakaus/impeccable/blob/63469aab280ac4e0829ef97f85f7a224c85569ca/LICENSE",
       "review": {
-        "sourceChecked": "2026-10-29",
-        "licenseChecked": "2026-10-29",
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
         "scope": "source-and-license-only"
       },
-      "dependencies": []
+      "dependencies": [],
+      "installPaths": [
+        "SKILL.md",
+        "reference"
+      ]
     },
     {
       "id": "implement-spec",
@@ -3333,6 +3711,36 @@
         "agent-delegation",
         "security",
         "read-only"
+      ]
+    },
+    {
+      "id": "improve-animations",
+      "name": "Improve Animations",
+      "description": "Audit a codebase's motion and produce prioritized implementation plans without editing source code.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/improve-animations",
+      "path": "skills/improve-animations",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "audit",
+        "planning",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "AUDIT.md",
+        "PLAN-TEMPLATE.md"
       ]
     },
     {
@@ -3497,6 +3905,34 @@
       "tags": [
         "development",
         "claude-mem"
+      ]
+    },
+    {
+      "id": "learn-taste",
+      "name": "Learn Taste",
+      "description": "On explicit request, capture design corrections and reasons in durable project design guidance or lint rules.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/learn-taste",
+      "path": "skills/learn-taste",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "design-system",
+        "learning",
+        "documentation",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
       ]
     },
     {
@@ -3817,6 +4253,34 @@
       "tags": [
         "development",
         "caveman"
+      ]
+    },
+    {
+      "id": "mobile-native",
+      "name": "Mobile Native",
+      "description": "Improve mobile web and PWA interactions, safe areas, viewport handling, touch feedback and native-feeling behavior.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/mobile-native",
+      "path": "skills/mobile-native",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "mobile",
+        "pwa",
+        "frontend",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
       ]
     },
     {
@@ -4190,6 +4654,34 @@
       ]
     },
     {
+      "id": "pick-ui-library",
+      "name": "Pick UI Library",
+      "description": "On explicit request, choose suitable frontend libraries from a curated list; verify free licenses and avoid paid dependencies.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/pick-ui-library",
+      "path": "skills/pick-ui-library",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "frontend",
+        "libraries",
+        "selection",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "plan-orchestrate",
       "name": "Plan Orchestrate",
       "description": "Break complex objectives into ordered tasks, owners and checkpoints for agent orchestration.",
@@ -4398,6 +4890,35 @@
       ]
     },
     {
+      "id": "prototype",
+      "name": "UI Prototype",
+      "description": "On explicit request, build distinct UI variants and a visual picker for choosing an implementation direction.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/prototype",
+      "path": "skills/prototype",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "prototype",
+        "ui-design",
+        "variants",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "PICKER.md"
+      ]
+    },
+    {
       "id": "python-patterns",
       "name": "Python Patterns",
       "description": "Use clear and maintainable Python architecture, style and implementation patterns.",
@@ -4520,6 +5041,34 @@
       ]
     },
     {
+      "id": "remove-animations",
+      "name": "Remove Animations",
+      "description": "Remove distracting or unnecessary motion from high-frequency, functional and decorative UI surfaces.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/remove-animations",
+      "path": "skills/remove-animations",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "simplification",
+        "performance",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "repo-scan",
       "name": "Repo Scan",
       "description": "Survey repository structure, important files, dependencies and potential implementation risks.",
@@ -4563,6 +5112,35 @@
       "dependencies": [],
       "tags": [
         "retrospective"
+      ]
+    },
+    {
+      "id": "review-animations",
+      "name": "Review Animations",
+      "description": "On explicit request, review existing motion against strict design-engineering standards and identify specific issues.",
+      "category": "design",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/review-animations",
+      "path": "skills/review-animations",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "animation",
+        "review",
+        "quality",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "STANDARDS.md"
       ]
     },
     {
@@ -5878,6 +6456,34 @@
       "tags": [
         "documentation",
         "claude-mem"
+      ]
+    },
+    {
+      "id": "write-swift",
+      "name": "Write Swift",
+      "description": "Write and review modern Swift with value types, concurrency safety, protocols, performance and Swift Testing.",
+      "category": "development",
+      "author": "Emil Kowalski",
+      "repository": "https://github.com/emilkowalski/skills",
+      "source": "https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/write-swift",
+      "path": "skills/write-swift",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "swift",
+        "ios",
+        "development",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md"
       ]
     }
   ]
