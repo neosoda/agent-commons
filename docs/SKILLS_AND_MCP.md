@@ -1,6 +1,6 @@
 # Skills et MCP — référence d'exploitation
 
-La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 226 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
+La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 231 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
 
 ## Démarrage et diagnostic
 
@@ -66,6 +66,10 @@ Dans le projet cible : « Utilise production-readiness » (ou `$production-readi
 ## Claude SEO : audit SEO / GEO à la demande
 
 Le pack [claude-seo](CLAUDE_SEO.md) référence 23 workflows amont dans une seule bibliothèque installable explicitement. Les références et les modèles sont conservés ; scripts, sous-agents, hooks et extensions restent exclus. La version native Claude Code nécessite une installation séparée. Le routeur ne charge que le point d'entrée ; lire ensuite le workflow utile.
+
+## Uizze : UI/UX gratuite
+
+Les cinq skills publics épinglés sont installables à la demande ; aucun MCP Uizze ni ressource premium. Utiliser les workflows gratuits uniquement, conformément au [guide Uizze](UIZZE.md).
 
 ## MCP : quatre étapes distinctes
 

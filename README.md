@@ -93,12 +93,14 @@ Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.
 
 Agent Commons est **indépendant de SentinelBrain** : modèle sur un autre PC, distribution de skills/MCP sur le LAN et services mutualisés sont des **pistes futures**, pas un déploiement annoncé.
 
+**[Uizze gratuit](docs/UIZZE.md)** : cinq skills UI/UX épinglés, utilisables sans abonnement ; aucun MCP Uizze, aucun compte ni ressource premium installé.
+
 ## Crédits et licences des projets sources
 
 Le code Agent Commons est sous [licence MIT](LICENSE). Le catalogue référence des projets tiers **sans en absorber la licence ni présumer leur innocuité**. Tous les auteurs, sources et licences déclarées restent crédités dans l'[index détaillé](docs/skills/README.md). Les intégrations propres à un projet ont aussi leurs guides sous `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-Le catalogue public référence **226 skills provenant de 34 dépôts sources**. Il s'agit **uniquement de métadonnées** : Agent Commons ne regroupe pas et n'installe pas automatiquement ces skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
+Le catalogue public référence **231 skills provenant de 35 dépôts sources**. Il s'agit **uniquement de métadonnées** : Agent Commons ne regroupe pas et n'installe pas automatiquement ces skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
 
 | Dépôt source | Auteur / responsable | Skills référencés | Licence(s) déclarée(s) |
 |:--|:--|--:|:--|
@@ -130,6 +132,7 @@ Le catalogue public référence **226 skills provenant de 34 dépôts sources**.
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | pbakaus | 1 | Apache-2.0 |
 | [shadcn/improve](https://github.com/shadcn/improve) | shadcn | 1 | MIT |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | thedotmack | 28 | Apache-2.0 |
+| [uizze/uizze](https://github.com/uizze/uizze) | UIZZE | 5 | Apache-2.0 / MIT |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Vercel Labs | 1 | Apache-2.0 |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | Vercel | 1 | MIT |
 | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) | viettranx | 1 | MIT |

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "skills": [
     {
       "id": "100x",
@@ -865,6 +865,44 @@
         "examples/turning-dial/dial.css",
         "examples/turning-dial/live.js",
         "examples/turning-dial/stress.mjs"
+      ]
+    },
+    {
+      "id": "anti-ui-slop",
+      "name": "Anti UI Slop",
+      "description": "Free product-specific UI design contract, anti-generic critique, state coverage and bounded visual finish gate. Use local tools; no paid Uizze MCP.",
+      "category": "design",
+      "author": "UIZZE",
+      "repository": "https://github.com/uizze/uizze",
+      "source": "https://github.com/uizze/uizze/tree/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/anti-ui-slop",
+      "path": "skills/anti-ui-slop",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/anti-ui-slop/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "anti-slop",
+        "ui-design",
+        "visual-review",
+        "accessibility",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE",
+        "NOTICE",
+        "MANIFEST.json",
+        "MODIFICATIONS.md",
+        "CHECKSUMS.sha256",
+        "agents",
+        "reference",
+        "references",
+        "scripts"
       ]
     },
     {
@@ -3193,6 +3231,36 @@
       ]
     },
     {
+      "id": "image-to-ui",
+      "name": "Image to UI",
+      "description": "Free screenshot-to-interface workflow: match a supplied visual reference, implement, render, compare and correct. No Uizze account or MCP required.",
+      "category": "design",
+      "author": "UIZZE",
+      "repository": "https://github.com/uizze/uizze",
+      "source": "https://github.com/uizze/uizze/tree/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/image-to-ui",
+      "path": "skills/image-to-ui",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/image-to-ui/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "screenshot",
+        "ui-design",
+        "visual-verification",
+        "frontend",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
       "id": "impeccable",
       "name": "Impeccable",
       "description": "Design critique and frontend polish for interfaces, accessibility, visual hierarchy, motion and design systems.",
@@ -5308,6 +5376,72 @@
       ]
     },
     {
+      "id": "ui-design",
+      "name": "UI Design",
+      "description": "Free web and mobile UI design, responsive layouts, design systems, audits and polish using local project assets and selective playbooks. No paid MCP.",
+      "category": "design",
+      "author": "UIZZE",
+      "repository": "https://github.com/uizze/uizze",
+      "source": "https://github.com/uizze/uizze/tree/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-design",
+      "path": "skills/ui-design",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-design/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "ui-design",
+        "ux",
+        "responsive",
+        "design-system",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE",
+        "NOTICE",
+        "MANIFEST.json",
+        "MODIFICATIONS.md",
+        "CHECKSUMS.sha256",
+        "agents",
+        "reference",
+        "references"
+      ]
+    },
+    {
+      "id": "ui-radar",
+      "name": "UI Radar",
+      "description": "Free public-catalog UI research: compare up to three real screens or flows, inspect visual evidence and inform a focused decision. Use public access only; no paid MCP.",
+      "category": "design",
+      "author": "UIZZE",
+      "repository": "https://github.com/uizze/uizze",
+      "source": "https://github.com/uizze/uizze/tree/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-radar",
+      "path": "skills/ui-radar",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-radar/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "ui-research",
+        "design-references",
+        "ux",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE"
+      ]
+    },
+    {
       "id": "ui-styling",
       "name": "Ui Styling",
       "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters.",
@@ -5353,6 +5487,38 @@
         "scope": "source-and-license-only"
       },
       "dependencies": []
+    },
+    {
+      "id": "uizze-ui",
+      "name": "Uizze UI",
+      "description": "Free local UI/UX workflow: inspect the product, choose a direction, implement real states, render and verify. Use existing assets and tools; exclude hosted paid resources.",
+      "category": "design",
+      "author": "UIZZE",
+      "repository": "https://github.com/uizze/uizze",
+      "source": "https://github.com/uizze/uizze/tree/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/uizze-ui",
+      "path": "skills/uizze-ui",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/uizze-ui/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "ui-design",
+        "ux",
+        "frontend",
+        "visual-verification",
+        "free"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE",
+        "README.md",
+        "references"
+      ]
     },
     {
       "id": "ultracave",
