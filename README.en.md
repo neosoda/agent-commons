@@ -93,12 +93,14 @@ The original [Production Readiness v1.1](skills/production-readiness/SKILL.md) s
 
 Agent Commons remains **independent of SentinelBrain**: an external-PC model provider, distributing skills/MCP across a LAN, and shared services are **future integration ideas**, not a claimed deployment.
 
+**[Uizze free skills](docs/UIZZE.md)**: five pinned UI/UX workflows without a subscription; no Uizze MCP, account or premium resources installed.
+
 ## Upstream credits and licenses
 
 Agent Commons code is [MIT licensed](LICENSE). The catalog references third-party projects **without absorbing their licenses or claiming they are safe**. All authors, sources and declared licenses remain credited in the [full index](docs/skills/README.md). Project-specific integration guides are also available under `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-The curated public catalog references **226 skills across 34 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
+The curated public catalog references **231 skills across 35 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
 
 | Upstream repository | Author / maintainer | Skill references | Declared license(s) |
 |:--|:--|--:|:--|
@@ -130,6 +132,7 @@ The curated public catalog references **226 skills across 34 upstream repositori
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | pbakaus | 1 | Apache-2.0 |
 | [shadcn/improve](https://github.com/shadcn/improve) | shadcn | 1 | MIT |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | thedotmack | 28 | Apache-2.0 |
+| [uizze/uizze](https://github.com/uizze/uizze) | UIZZE | 5 | Apache-2.0 / MIT |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Vercel Labs | 1 | Apache-2.0 |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | Vercel | 1 | MIT |
 | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) | viettranx | 1 | MIT |

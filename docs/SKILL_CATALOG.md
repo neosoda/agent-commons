@@ -26,7 +26,7 @@ node dist/cli/index.js catalog --json > skill-catalog-private.json
 
 ## Scope of verification
 
-The public catalog currently includes **201 metadata-only references**, including shadcn Improve checked on 2026-11-15. Pinned source and license verification are not a security audit.
+The public catalog currently includes **231 metadata-only references**, including shadcn Improve checked on 2026-11-15. Pinned source and license verification are not a security audit. Five [free Uizze workflows](UIZZE.md) are included; the paid hosted MCP and premium resources are excluded.
 
 New contributions must provide:
 
