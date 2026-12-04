@@ -97,12 +97,14 @@ Agent Commons remains **independent of SentinelBrain**: an external-PC model pro
 
 **[Emil Kowalski and Impeccable](docs/FREE_DESIGN_SKILLS.md)**: 21 MIT skills and updated Impeccable playbooks (Apache-2.0), on demand, without subscriptions, automatic engine or hook installation.
 
+**[Scroll World free/local](skills/scroll-world/SKILL.md)**: adaptation of [oso95/scroll-world](https://github.com/oso95/scroll-world/tree/71cc36d3bb150248ae36a2c552f9cbf88802a79c) (MIT, cyw), local video scrub engine and templates without paid generation. [Provenance](skills/scroll-world/references/sources.md).
+
 ## Upstream credits and licenses
 
 Agent Commons code is [MIT licensed](LICENSE). The catalog references third-party projects **without absorbing their licenses or claiming they are safe**. All authors, sources and declared licenses remain credited in the [full index](docs/skills/README.md). Project-specific integration guides are also available under `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-The curated public catalog references **252 skills across 36 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
+The curated public catalog references **253 skills across 36 upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
 
 | Upstream repository | Author / maintainer | Skill references | Declared license(s) |
 |:--|:--|--:|:--|
@@ -126,7 +128,7 @@ The curated public catalog references **252 skills across 36 upstream repositori
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | Anton Biletskiy-Volokh | 4 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | 5 | MIT |
 | [morellid/ai-act-skill](https://github.com/morellid/ai-act-skill) | Davide Morelli | 1 | MIT |
-| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 3 | MIT |
+| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 4 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Next Level Builder | 7 | Apache-2.0 / MIT |
 | [ninjasweb/video-engine-skill](https://github.com/ninjasweb/video-engine-skill) | ninjasweb | 1 | MIT |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | Noam Dorr | 1 | MIT |

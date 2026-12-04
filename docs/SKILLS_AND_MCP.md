@@ -1,6 +1,6 @@
 # Skills et MCP — référence d'exploitation
 
-La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 252 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
+La **bibliothèque locale**, le **catalogue public** et les **configurations clientes** sont trois choses différentes. `catalog/skills.json` référence 253 skills (métadonnées épinglées, incluant les 13 modes optionnels de [100x Engineer](100X_ENGINEER.md)), `src/mcp/catalog.ts` onze références MCP (XERJ et Sellbird compris) ; cela ne veut dire ni installé, ni actif, ni sécurisé. Les clients détectés sont documentés par [capacités](CAPABILITIES.md) et par le [registre](../src/agents/registry.ts).
 
 ## Démarrage et diagnostic
 
@@ -74,6 +74,10 @@ Les cinq skills publics épinglés sont installables à la demande ; aucun MCP U
 ## Emil Kowalski et Impeccable
 
 21 skills MIT spécialisés et un skill Impeccable mis à jour en mode documentaire local. Aucun compte, moteur, hook ou service payant ajouté ; voir [le guide](FREE_DESIGN_SKILLS.md).
+
+## Scroll World : landing pages cinématiques sans service payant
+
+Le [skill local scroll-world](../skills/scroll-world/SKILL.md) réutilise le moteur MIT et le modèle HTML amont pour des médias locaux ou fournis. Le pipeline Monid/Higgsfield est exclu. Installation et synchronisation à la demande ; aucune génération vidéo hébergée ni installation automatique de dépendances.
 
 ## MCP : quatre étapes distinctes
 

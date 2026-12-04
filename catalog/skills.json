@@ -5248,6 +5248,42 @@
       ]
     },
     {
+      "id": "scroll-world",
+      "name": "Scroll World (local/free)",
+      "description": "Build cinematic scroll-driven landing pages using local video clips and stills, seamless transitions, mobile variants and a dependency-free browser scrub engine. No paid image or video generation services.",
+      "category": "design",
+      "author": "Agent Commons contributors",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "source": "https://github.com/neosoda/agent-commons/tree/b4a04b3250e59843cffdc677b9cee888c3e9288b/skills/scroll-world",
+      "path": "skills/scroll-world",
+      "ref": "b4a04b3250e59843cffdc677b9cee888c3e9288b",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/b4a04b3250e59843cffdc677b9cee888c3e9288b/skills/scroll-world/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-04",
+        "licenseChecked": "2026-12-04",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "scroll",
+        "animation",
+        "landing-page",
+        "video",
+        "frontend",
+        "free",
+        "local"
+      ],
+      "installPaths": [
+        "SKILL.md",
+        "LICENSE",
+        "references/scrub-engine.js",
+        "references/index-template.html",
+        "references/knockout.py",
+        "references/sources.md"
+      ]
+    },
+    {
       "id": "security-audit",
       "name": "Security Audit",
       "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
