@@ -26,7 +26,7 @@ node dist/cli/index.js catalog --json > skill-catalog-private.json
 
 ## Scope of verification
 
-The public catalog currently includes **231 metadata-only references**, including shadcn Improve checked on 2026-11-15. Pinned source and license verification are not a security audit. Five [free Uizze workflows](UIZZE.md) are included; the paid hosted MCP and premium resources are excluded.
+The public catalog currently includes **253 metadata-only references**, including shadcn Improve checked on 2026-11-15. Pinned source and license verification are not a security audit. Five [free Uizze workflows](UIZZE.md) are included; the paid hosted MCP and premium resources are excluded. [Emil and Impeccable](FREE_DESIGN_SKILLS.md) add 21 free skills and update the existing Impeccable reference. [Scroll World local](../skills/scroll-world/SKILL.md) adapts the MIT engine without paid media generation; upstream provenance is retained.
 
 New contributions must provide:
 

@@ -41,6 +41,10 @@ describe('Reviewed upstream source catalog', () => {
     assert.equal(historical?.lifecycle, 'archived');
     assert.match(historical?.description ?? '', /^Archived upstream:/);
     assert.ok(historical?.licenseEvidence.includes(historical.ref));
-    assert.equal(catalog.skills.some(skill => skill.id === 'apple-design'), false);
+    assert.equal(catalog.skills.some(skill => skill.id === 'apple-design' &&
+      skill.repository === 'https://github.com/heygen-com/hyperframes'), false);
+    const appleDesign = catalog.skills.find(skill => skill.id === 'apple-design');
+    assert.equal(appleDesign?.repository, 'https://github.com/emilkowalski/skills');
+    assert.equal(appleDesign?.license, 'MIT');
   });
 });
