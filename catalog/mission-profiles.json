@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "defaultProfile": "frugal",
+  "description": "Mission profiles for progressive disclosure and token optimization across Codex, Claude Code, Gemini CLI, and Antigravity.",
+  "profiles": {
+    "frugal": {
+      "label": "Frugal Default (Low Context / Low Quota)",
+      "maxSkills": 25,
+      "skills": [
+        "backend-patterns",
+        "coding-standards",
+        "context-and-decisions",
+        "context-budget",
+        "cost-aware-llm-pipeline",
+        "frontend-patterns",
+        "git-workflow",
+        "iterative-retrieval",
+        "postgres-patterns",
+        "prisma-patterns",
+        "production-audit",
+        "security-scan",
+        "sentinelbrain",
+        "tdd-workflow",
+        "typescript-patterns",
+        "unified-memory",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj", "sentinelbrain"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
+      "pluginsDisabled": [
+        "tokeneconomizer@tokeneconomizer",
+        "brag@brag",
+        "computer-use@openai-bundled",
+        "unified-computer-use@openai-bundled",
+        "visualize@openai-bundled",
+        "documents@openai-primary-runtime",
+        "pdf@openai-primary-runtime",
+        "spreadsheets@openai-primary-runtime",
+        "presentations@openai-primary-runtime",
+        "template-creator@openai-primary-runtime"
+      ],
+      "codex": {
+        "model": "gpt-6.1-terra",
+        "model_reasoning_effort": "medium",
+        "service_tier": "default",
+        "model_auto_compact_token_limit": 64000,
+        "tool_output_token_limit": 4000,
+        "project_doc_max_bytes": 16384,
+        "agents_enabled": false,
+        "features": {
+          "fast_mode": false,
+          "ultrafast_mode": false,
+          "multi_agent": false,
+          "multi_agent_v2": false
+        },
+        "skills_max_context_tokens": 2000
+      }
+    },
+    "coding": {
+      "label": "Full-Stack Engineering",
+      "maxSkills": 30,
+      "skills": [
+        "api-design",
+        "architecture-decision-records",
+        "backend-patterns",
+        "change-impact",
+        "coding-standards",
+        "context-budget",
+        "database-migrations",
+        "docker-patterns",
+        "frontend-a11y",
+        "frontend-design",
+        "frontend-patterns",
+        "git-workflow",
+        "nextjs-turbopack",
+        "postgres-patterns",
+        "prisma-patterns",
+        "python-patterns",
+        "react-patterns",
+        "sentinelbrain",
+        "tdd-workflow",
+        "typescript-patterns",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj", "sentinelbrain", "github"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
+    },
+    "web-qa": {
+      "label": "Frontend & Browser QA",
+      "maxSkills": 20,
+      "skills": [
+        "browser-qa",
+        "e2e-testing",
+        "frontend-a11y",
+        "frontend-design",
+        "frontend-patterns",
+        "webapp-testing",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj", "playwright"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled", "visualize@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag"]
+    },
+    "infra-ops": {
+      "label": "DevOps, Homelab & Infrastructure",
+      "maxSkills": 20,
+      "skills": [
+        "deployment-patterns",
+        "docker-patterns",
+        "github-ops",
+        "homelab-network-readiness",
+        "homelab-vlan-segmentation",
+        "homelab-wireguard-vpn",
+        "kubernetes-patterns",
+        "production-audit",
+        "sentinelbrain",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["xerj", "sentinelbrain", "github", "MCP_DOCKER"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
+    },
+    "research": {
+      "label": "Corpus & Knowledge Research",
+      "maxSkills": 15,
+      "skills": [
+        "context-and-decisions",
+        "context-budget",
+        "iterative-retrieval",
+        "knowledge-ops",
+        "sentinelbrain",
+        "unified-memory"
+      ],
+      "mcpEnabled": ["xerj", "sentinelbrain"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "documents@openai-primary-runtime", "pdf@openai-primary-runtime"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
+    }
+  }
+}

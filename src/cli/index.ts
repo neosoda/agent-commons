@@ -4,6 +4,9 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { startWebServer } from '../web/server.js';
 import { runDoctor } from '../commands/doctor.js';
+import { analyzeCodexSessions } from '../commands/codex-metrics.js';
+import { runGovernanceAudit } from '../commands/governance-audit.js';
+import { applyMissionProfile, loadMissionProfiles } from '../commands/mission-profiles.js';
 import { repairCentralSkills } from '../commands/repair-central.js';
 import { runCatalog } from '../commands/catalog.js';
 import { reviewLocalCatalog } from '../commands/catalog-review.js';
@@ -49,6 +52,9 @@ USAGE:
 
 COMMANDS:
   doctor                  Diagnose environment, prerequisites, skills, MCP launch targets and ${AGENT_REGISTRY.length} agents
+  metrics                 Analyze local Codex JSONL session token & quota consumption (zero double-counting)
+  audit-tokens            Audit Codex/Claude/Gemini configs, hooks, skills & project overrides for regressions
+  profile-apply <name>    Apply a mission profile (frugal, coding, web-qa, infra-ops, research) to Codex config.toml
   repair-central          Preview/recover circular central junctions from physical .sources
   list                    List central skills, MCP servers, agent inventories, and backups
   catalog                 Inventory local skills / explore curated public skill metadata
@@ -1135,6 +1141,85 @@ export async function runCliAsync(argv: string[] = process.argv.slice(2)): Promi
         port, openBrowser: !parsed.values['no-open'] });
       console.log('Agent Commons Skill Hub running at ' + instance.url + '\nPress Ctrl+C to stop.');
       return 0;
+    } catch (err) {
+      console.error('Error: ' + redactSecrets((err as Error).message));
+      return 1;
+    }
+  }
+  if (argv[0] === 'metrics' && !argv.includes('--help') && !argv.includes('-h')) {
+    try {
+      const parsed = parseArgs({ args: argv, strict: true, allowPositionals: true, options: {
+        'sessions-dir': { type: 'string' }, since: { type: 'string' }, json: { type: 'boolean', default: false } } });
+      const report = analyzeCodexSessions({
+        sessionsDir: parsed.values['sessions-dir'],
+        since: parsed.values.since
+      });
+      if (parsed.values.json) {
+        console.log(JSON.stringify(report, null, 2));
+      } else {
+        const s = report.summary;
+        console.log(`=== Codex Session Metrics (${report.sessionsDir}) ===`);
+        console.log(`Sessions: ${s.sessionsTotal} (active=${s.sessionsWithRequests}, subagents=${s.subagentSessions})`);
+        console.log(`Requests: ${s.totalRequests} | Compactions: ${s.totalCompactions} | Duration: ${s.totalDurationSec}s`);
+        console.log(`Uncached In: ${s.totalUncachedInputTokens.toLocaleString()} | Cached In: ${s.totalCachedInputTokens.toLocaleString()}`);
+        console.log(`Output: ${s.totalOutputTokens.toLocaleString()} | Reasoning: ${s.totalReasoningOutputTokens.toLocaleString()}`);
+        console.log(`Avg Turn-1 Context: ${s.avgFirstContextTokens.toLocaleString()} | Max Context: ${s.maxContextTokensSeen.toLocaleString()}`);
+      }
+      return 0;
+    } catch (err) {
+      console.error('Error: ' + redactSecrets((err as Error).message));
+      return 1;
+    }
+  }
+  if (argv[0] === 'profile-apply' && !argv.includes('--help') && !argv.includes('-h')) {
+    try {
+      const parsed = parseArgs({ args: argv, strict: true, allowPositionals: true, options: {
+        home: { type: 'string' }, 'dry-run': { type: 'boolean', default: false }, json: { type: 'boolean', default: false } } });
+      const name = parsed.positionals[1];
+      if (!name) {
+        const cat = loadMissionProfiles();
+        console.log('Available mission profiles: ' + Object.keys(cat.profiles).join(', '));
+        console.log('Usage: agent-commons profile-apply <name> [--dry-run] [--json]');
+        return 0;
+      }
+      const res = applyMissionProfile(createEnvironmentContext({ homeDir: parsed.values.home }), name, {
+        dryRun: Boolean(parsed.values['dry-run'])
+      });
+      if (parsed.values.json) {
+        console.log(JSON.stringify(res, null, 2));
+      } else {
+        console.log(`=== Mission Profile "${res.profile}" (${res.dryRun ? 'DRY-RUN' : 'APPLIED'}) ===`);
+        console.log(`Enabled skills: ${res.enabledSkills.length} | Suppressed ~/.agents/skills: ${res.suppressedCentralSkillsCount}`);
+        console.log(`MCP changes: ${res.mcpUpdates.map((u) => `${u.server}=${u.enabled}`).join(', ') || 'none'}`);
+        console.log(`Plugin changes: ${res.pluginUpdates.map((u) => `${u.plugin}=${u.enabled}`).join(', ') || 'none'}`);
+        if (res.snapshotId) console.log(`Backup snapshot: ${res.snapshotId}`);
+      }
+      return 0;
+    } catch (err) {
+      console.error('Error: ' + redactSecrets((err as Error).message));
+      return 1;
+    }
+  }
+  if (argv[0] === 'audit-tokens' && !argv.includes('--help') && !argv.includes('-h')) {
+    try {
+      const parsed = parseArgs({ args: argv, strict: true, allowPositionals: true, options: {
+        home: { type: 'string' }, 'max-skills': { type: 'string' }, 'projects-root': { type: 'string' }, json: { type: 'boolean', default: false } } });
+      const maxSkills = parsed.values['max-skills'] ? Number(parsed.values['max-skills']) : undefined;
+      const report = runGovernanceAudit(createEnvironmentContext({ homeDir: parsed.values.home }), {
+        maxCodexSkills: maxSkills,
+        projectsRoot: parsed.values['projects-root']
+      });
+      if (parsed.values.json) {
+        console.log(JSON.stringify(report, null, 2));
+      } else {
+        console.log(`=== Token Governance Audit (ok=${report.ok}) ===`);
+        console.log(`Codex skills: ${report.codexSkillsCount} | Central skills: ${report.centralSkillsCount} (suppressed: ${report.codexSuppressedSkillsCount}) | Codex hooks: ${report.codexHooksCount} | Project overrides scanned: ${report.projectOverridesScanned}`);
+        for (const f of report.findings) {
+          console.log(`  [${f.severity.toUpperCase()}] ${f.id}: ${f.message} -> ${f.recommendation}`);
+        }
+        if (report.findings.length === 0) console.log('  No issues found.');
+      }
+      return report.ok ? 0 : 1;
     } catch (err) {
       console.error('Error: ' + redactSecrets((err as Error).message));
       return 1;
