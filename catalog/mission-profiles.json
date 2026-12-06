@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "defaultProfile": "frugal",
+  "description": "Mission profiles for progressive disclosure and token optimization across Codex, Claude Code, Gemini CLI, and Antigravity.",
+  "profiles": {
+    "frugal": {
+      "label": "Frugal Default (Low Context / Low Quota)",
+      "maxSkills": 25,
+      "skills": [
+        "coding-standards",
+        "context-and-decisions",
+        "context-budget",
+        "cost-aware-llm-pipeline",
+        "frontend-patterns",
+        "backend-patterns",
+        "git-workflow",
+        "iterative-retrieval",
+        "postgres-patterns",
+        "prisma-patterns",
+        "production-audit",
+        "security-scan",
+        "tdd-workflow",
+        "typescript-patterns",
+        "unified-memory",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj"],
+      "mcpDisabledByDefault": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "sentinelbrain", "playwright"],
+      "codex": {
+        "model": "gpt-6.1-terra",
+        "model_reasoning_effort": "medium",
+        "service_tier": "default",
+        "model_auto_compact_token_limit": 64000,
+        "tool_output_token_limit": 4000,
+        "project_doc_max_bytes": 16384,
+        "agents_enabled": false,
+        "features": {
+          "fast_mode": false,
+          "ultrafast_mode": false,
+          "multi_agent": false,
+          "multi_agent_v2": false
+        },
+        "skills_max_context_tokens": 2000
+      }
+    },
+    "coding": {
+      "label": "Full-Stack Engineering",
+      "maxSkills": 30,
+      "skills": [
+        "api-design",
+        "architecture-decision-records",
+        "backend-patterns",
+        "change-impact",
+        "coding-standards",
+        "context-budget",
+        "database-migrations",
+        "docker-patterns",
+        "frontend-a11y",
+        "frontend-design",
+        "frontend-patterns",
+        "git-workflow",
+        "nextjs-turbopack",
+        "postgres-patterns",
+        "prisma-patterns",
+        "python-patterns",
+        "react-patterns",
+        "tdd-workflow",
+        "typescript-patterns",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj", "github"]
+    },
+    "web-qa": {
+      "label": "Frontend & Browser QA",
+      "maxSkills": 20,
+      "skills": [
+        "browser-qa",
+        "e2e-testing",
+        "frontend-a11y",
+        "frontend-design",
+        "frontend-patterns",
+        "webapp-testing",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["serena", "xerj", "playwright"]
+    },
+    "infra-ops": {
+      "label": "DevOps, Homelab & Infrastructure",
+      "maxSkills": 20,
+      "skills": [
+        "deployment-patterns",
+        "docker-patterns",
+        "github-ops",
+        "homelab-network-readiness",
+        "homelab-vlan-segmentation",
+        "homelab-wireguard-vpn",
+        "kubernetes-patterns",
+        "production-audit",
+        "verification-loop"
+      ],
+      "mcpEnabled": ["xerj", "github", "MCP_DOCKER"]
+    },
+    "research": {
+      "label": "Corpus & Knowledge Research",
+      "maxSkills": 15,
+      "skills": [
+        "context-and-decisions",
+        "context-budget",
+        "iterative-retrieval",
+        "knowledge-ops",
+        "sentinelbrain",
+        "unified-memory"
+      ],
+      "mcpEnabled": ["xerj", "sentinelbrain"]
+    }
+  }
+}
