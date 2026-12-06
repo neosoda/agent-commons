@@ -1,17 +1,20 @@
 <#
 .SYNOPSIS
-  Local, zero-LLM quota/context tracker & reproducible Codex benchmark helper.
+  Local, zero-LLM quota/context/regression tracker & reproducible Codex benchmark helper.
 .DESCRIPTION
   Modes:
-    -Status    : Prints latest session quota (5h/7d), Turn-1 context, max context, and token totals (ZERO LLM calls).
-    -PromptInput : Runs Codex Desktop `debug prompt-input` locally (ZERO LLM calls) and measures exact static prompt bytes/tokens + skill roots.
-    -Compare -Since <ISO> : Compares pre-optimization baseline (before -Since) vs post-optimization sessions (from -Since onward).
+    -Status       : Prints latest session quota (5h/7d + local reset time), Turn-1 context, max context, compactions, and token totals (ZERO LLM calls).
+    -Audit        : Runs `agent-commons audit-tokens --projects-root` to detect config/hook/skill regressions (ZERO LLM calls).
+    -PromptInput  : Runs Codex Desktop `debug prompt-input` locally (ZERO LLM calls) and measures exact static prompt bytes/tokens + skill count.
+    -CompareSince : Compares pre-optimization baseline (before timestamp) vs post-optimization sessions (from timestamp onward), accepting local or ISO-8601 timestamps.
 #>
 [CmdletBinding()]
 param(
   [switch]$Status,
+  [switch]$Audit,
   [switch]$PromptInput,
   [string]$CompareSince = "",
+  [string]$ProjectsRoot = "A:\PROJETS",
   [string]$AgentCommonsDir = "A:\PROJETS\agent-commons"
 )
 
@@ -23,9 +26,16 @@ if (-not (Test-Path $cli)) {
   throw "Build agent-commons first: cd $AgentCommonsDir; npm run build"
 }
 
-if (-not $Status -and -not $PromptInput -and -not $CompareSince) {
+if (-not $Status -and -not $Audit -and -not $PromptInput -and -not $CompareSince) {
   $Status = $true
+  $Audit = $true
   $PromptInput = $true
+}
+
+function Format-LocalTime([string]$iso) {
+  if ([string]::IsNullOrWhiteSpace($iso)) { return "n/a" }
+  $dt = [DateTimeOffset]::Parse($iso).ToLocalTime()
+  return $dt.ToString("yyyy-MM-dd HH:mm:ss zzz")
 }
 
 if ($Status) {
@@ -40,7 +50,19 @@ if ($Status) {
   $withQuota = @($rep.sessions | Where-Object { $null -ne $_.quota5hEnd } | Sort-Object startedAt)
   if ($withQuota.Count -gt 0) {
     $last = $withQuota[-1]
-    Write-Output ("Latest Quota Snapshot ({0}): 5h={1}% | 7d={2}%" -f $last.startedAt, $last.quota5hEnd, $last.quota7dEnd)
+    $seenLocal = Format-LocalTime $last.startedAt
+    $reset5h = Format-LocalTime $last.quota5hResetsAt
+    $reset7d = Format-LocalTime $last.quota7dResetsAt
+    Write-Output ("Latest Quota ({0}): 5h={1}% (resets {2}) | 7d={3}% (resets {4})" -f $seenLocal, $last.quota5hEnd, $reset5h, $last.quota7dEnd, $reset7d)
+  }
+}
+
+if ($Audit) {
+  Write-Output "`n=== GOVERNANCE & REGRESSION AUDIT (ZERO LLM CALLS) ==="
+  if (Test-Path $ProjectsRoot) {
+    node $cli audit-tokens --projects-root $ProjectsRoot
+  } else {
+    node $cli audit-tokens
   }
 }
 
@@ -83,10 +105,12 @@ print(f'  skills_instructions: {skills_chars:,} chars (~{skills_chars//4:,} toke
 }
 
 if ($CompareSince) {
-  Write-Output "`n=== BEFORE vs AFTER COMPARISON (Split: $CompareSince) ==="
+  $splitUtc = [DateTimeOffset]::Parse($CompareSince).ToUniversalTime()
+  $splitLocal = $splitUtc.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss zzz")
+  Write-Output "`n=== BEFORE vs AFTER COMPARISON (Split local: $splitLocal | UTC: $($splitUtc.ToString('o'))) ==="
   $all = (node $cli metrics --json | Out-String | ConvertFrom-Json).sessions
-  $before = @($all | Where-Object { $_.requests -gt 0 -and $_.startedAt -lt $CompareSince })
-  $after  = @($all | Where-Object { $_.requests -gt 0 -and $_.startedAt -ge $CompareSince })
+  $before = @($all | Where-Object { $_.requests -gt 0 -and $_.startedAt -and ([DateTimeOffset]::Parse($_.startedAt) -lt $splitUtc) })
+  $after  = @($all | Where-Object { $_.requests -gt 0 -and $_.startedAt -and ([DateTimeOffset]::Parse($_.startedAt) -ge $splitUtc) })
 
   function Summarize-Group($label, $items) {
     if ($items.Count -eq 0) {

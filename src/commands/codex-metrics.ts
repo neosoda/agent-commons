@@ -30,9 +30,11 @@ export interface CodexSessionMetrics {
   quota5hStart: number | null;
   quota5hEnd: number | null;
   quota5hDelta: number | null;
+  quota5hResetsAt: string | null;
   quota7dStart: number | null;
   quota7dEnd: number | null;
   quota7dDelta: number | null;
+  quota7dResetsAt: string | null;
 }
 
 export interface CodexMetricsSummary {
@@ -128,6 +130,8 @@ export function parseCodexSessionFile(filePath: string): CodexSessionMetrics {
   let serviceTier = 'default';
   let rlStart: [number | null, number | null] | null = null;
   let rlEnd: [number | null, number | null] | null = null;
+  let rl5hReset: string | null = null;
+  let rl7dReset: string | null = null;
 
   for (const line of lines) {
     const trimmed = line.trim();
@@ -175,6 +179,12 @@ export function parseCodexSessionFile(filePath: string): CodexSessionMetrics {
           const sObj = asRecord(rl.secondary);
           const pUsed = typeof pObj?.used_percent === 'number' ? pObj.used_percent : null;
           const sUsed = typeof sObj?.used_percent === 'number' ? sObj.used_percent : null;
+          if (typeof pObj?.resets_at === 'number' && Number.isFinite(pObj.resets_at)) {
+            rl5hReset = new Date(pObj.resets_at * 1000).toISOString();
+          }
+          if (typeof sObj?.resets_at === 'number' && Number.isFinite(sObj.resets_at)) {
+            rl7dReset = new Date(sObj.resets_at * 1000).toISOString();
+          }
           if (pUsed !== null || sUsed !== null) {
             const snap: [number | null, number | null] = [pUsed, sUsed];
             if (rlStart === null) rlStart = snap;
@@ -270,9 +280,11 @@ export function parseCodexSessionFile(filePath: string): CodexSessionMetrics {
     quota5hStart: q5Start,
     quota5hEnd: q5End,
     quota5hDelta: q5Start !== null && q5End !== null ? Math.round((q5End - q5Start) * 100) / 100 : null,
+    quota5hResetsAt: rl5hReset,
     quota7dStart: q7Start,
     quota7dEnd: q7End,
-    quota7dDelta: q7Start !== null && q7End !== null ? Math.round((q7End - q7Start) * 100) / 100 : null
+    quota7dDelta: q7Start !== null && q7End !== null ? Math.round((q7End - q7Start) * 100) / 100 : null,
+    quota7dResetsAt: rl7dReset
   };
 }
 
