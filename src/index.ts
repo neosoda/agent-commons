@@ -55,6 +55,8 @@ export { analyzeCodexSessions, parseCodexSessionFile } from './commands/codex-me
 export type { CodexSessionMetrics, CodexMetricsSummary, CodexMetricsReport } from './commands/codex-metrics.js';
 export { runGovernanceAudit } from './commands/governance-audit.js';
 export type { AuditSeverity, GovernanceFinding, GovernanceAuditReport } from './commands/governance-audit.js';
+export { applyMissionProfile, loadMissionProfiles, resolveMissionProfilesPath } from './commands/mission-profiles.js';
+export type { MissionProfileSpec, MissionProfilesCatalog, ApplyMissionProfileResult } from './commands/mission-profiles.js';
 export { runCatalog } from './commands/catalog.js';
 export type { SkillCatalogEntry, SkillCatalogReport } from './commands/catalog.js';
 export { runList } from './commands/list.js';

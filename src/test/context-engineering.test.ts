@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { analyzeCodexSessions, parseCodexSessionFile } from '../commands/codex-metrics.js';
 import { runGovernanceAudit } from '../commands/governance-audit.js';
+import { applyMissionProfile } from '../commands/mission-profiles.js';
 import { createEnvironmentContext } from '../core/context.js';
 
 function makeTempDir(prefix: string): string {
@@ -225,5 +226,105 @@ test('catalog/mission-profiles.json is valid and frugal profile has no duplicate
       `Duplicate skills in mission profile ${name}`
     );
     assert.ok(p.skills.length <= p.maxSkills, `Profile ${name} exceeds maxSkills`);
+  }
+});
+
+test('applyMissionProfile toggles MCPs/plugins, writes [[skills.config]] suppression, and supports switching', () => {
+  const home = makeTempDir('ac-prof-');
+  try {
+    const codexDir = path.join(home, '.codex');
+    const centralSkills = path.join(home, '.agents', 'skills');
+    fs.mkdirSync(codexDir, { recursive: true });
+    for (const sk of ['backend-patterns', 'sentinelbrain', 'bloat-skill-a', 'bloat-skill-b']) {
+      const d = path.join(centralSkills, sk);
+      fs.mkdirSync(d, { recursive: true });
+      fs.writeFileSync(path.join(d, 'SKILL.md'), `---\nname: ${sk}\ndescription: test\n---\n`, 'utf8');
+    }
+    const cfgPath = path.join(codexDir, 'config.toml');
+    fs.writeFileSync(
+      cfgPath,
+      [
+        'model = "gpt-6.1-terra"',
+        '[mcp_servers.sentinelbrain]',
+        'enabled = false',
+        '[mcp_servers.github]',
+        'enabled = true',
+        '[plugins."brag@brag"]',
+        'enabled = true'
+      ].join('\n') + '\n',
+      'utf8'
+    );
+
+    const ctx = createEnvironmentContext({ homeDir: home });
+    const dry = applyMissionProfile(ctx, 'frugal', { dryRun: true });
+    assert.equal(dry.dryRun, true);
+    assert.equal(dry.suppressedCentralSkillsCount, 2);
+
+    const applied = applyMissionProfile(ctx, 'frugal');
+    assert.equal(applied.dryRun, false);
+    assert.ok(applied.snapshotId);
+    const updated = fs.readFileSync(cfgPath, 'utf8');
+    assert.match(updated, /\[mcp_servers\.sentinelbrain\]\r?\nenabled = true/);
+    assert.match(updated, /\[mcp_servers\.github\]\r?\nenabled = false/);
+    assert.match(updated, /\[plugins\."brag@brag"\]\r?\nenabled = false/);
+    assert.match(updated, /name = "bloat-skill-a"/);
+    assert.match(updated, /name = "bloat-skill-b"/);
+    assert.doesNotMatch(updated, /name = "sentinelbrain"/);
+
+    // Switch to coding profile -> github re-enabled cleanly
+    const coding = applyMissionProfile(ctx, 'coding');
+    assert.equal(coding.profile, 'coding');
+    const updatedCoding = fs.readFileSync(cfgPath, 'utf8');
+    assert.match(updatedCoding, /\[mcp_servers\.github\]\r?\nenabled = true/);
+  } finally {
+    fs.rmSync(home, { recursive: true, force: true });
+  }
+});
+
+test('governance-audit detects project high-burn overrides, verbose Caveman hook, and Claude/Gemini regressions', () => {
+  const home = makeTempDir('ac-ext-');
+  const projects = makeTempDir('ac-projs-');
+  try {
+    fs.mkdirSync(path.join(home, '.codex'), { recursive: true });
+    fs.mkdirSync(path.join(home, '.claude'), { recursive: true });
+    fs.mkdirSync(path.join(home, '.gemini'), { recursive: true });
+    fs.mkdirSync(path.join(projects, 'demo', '.codex'), { recursive: true });
+
+    fs.writeFileSync(
+      path.join(home, '.codex', 'hooks.json'),
+      JSON.stringify({
+        hooks: {
+          SessionStart: [{ hooks: [{ type: 'command', command: 'node C:/Users/x/.codex/caveman/hooks/codex-sessionstart.js' }] }]
+        }
+      }),
+      'utf8'
+    );
+    fs.writeFileSync(
+      path.join(home, '.claude', 'settings.json'),
+      JSON.stringify({ enabledPlugins: { 'tokeneconomizer@tokeneconomizer': true } }),
+      'utf8'
+    );
+    fs.writeFileSync(
+      path.join(home, '.gemini', 'settings.json'),
+      JSON.stringify({ mcpServers: { 'context-mode': { command: 'context-mode' } } }),
+      'utf8'
+    );
+    fs.writeFileSync(
+      path.join(projects, 'demo', '.codex', 'config.toml'),
+      'service_tier = "fast"\n[features]\nmulti_agent_v2 = true\n',
+      'utf8'
+    );
+
+    const ctx = createEnvironmentContext({ homeDir: home });
+    const report = runGovernanceAudit(ctx, { projectsRoot: projects });
+    assert.equal(report.ok, false);
+    assert.equal(report.projectOverridesScanned, 1);
+    const ids = new Set(report.findings.map((f) => f.id));
+    assert.ok(ids.has('codex-verbose-caveman-hook'));
+    assert.ok(ids.has('claude-duplicate-tokeneconomizer'));
+    assert.ok(ids.has('project-codex-high-burn-override'));
+  } finally {
+    fs.rmSync(home, { recursive: true, force: true });
+    fs.rmSync(projects, { recursive: true, force: true });
   }
 });

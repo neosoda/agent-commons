@@ -42,6 +42,7 @@ Restore-FileSafe (Join-Path $BackupDir "claude\settings.json") "$u\.claude\setti
 Restore-FileSafe (Join-Path $BackupDir "claude\CLAUDE.md") "$u\.claude\CLAUDE.md"
 Restore-FileSafe (Join-Path $BackupDir "gemini\settings.json") "$u\.gemini\settings.json"
 Restore-FileSafe (Join-Path $BackupDir "gemini\GEMINI.md") "$u\.gemini\GEMINI.md"
+Restore-FileSafe (Join-Path $BackupDir "agents\mcp.json") "$u\.agents\mcp.json"
 Restore-FileSafe (Join-Path $BackupDir "skills_mcp_codex\config.toml") "A:\PROJETS\SKILLS_MCP\.codex\config.toml"
 
 $manifestPath = Join-Path $BackupDir "codex\skills-manifest.json"

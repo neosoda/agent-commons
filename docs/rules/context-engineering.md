@@ -46,8 +46,8 @@ Règles anti-boucle :
 |---|---|---|
 | **XERJ** | **Conserver (optimisé)** | Mémoire persistante cross-agents + recherche code/définitions. Hooks : `SessionStart` + `Stop` uniquement (pas `UserPromptSubmit`). |
 | **Serena** | **Conserver** | Navigation AST/LSP ciblée (`find_symbol`, `get_symbols_overview`). |
-| **Caveman** | **Conserver (compact)** | Réduction des tokens de sortie ; 1 hook `SessionStart` statique (mis en cache après le tour 1). |
-| **SentinelBrain** | **À la demande** | MCP corpus/RAG spécialisé — `enabled = false` par défaut en profil `frugal`, activé en profil `research`. |
+| **SentinelBrain** | **Conserver (réintégré)** | MCP corpus/RAG privé & état plateforme LAN (`sentinelbrain-*`). Différé nativement par Codex (surcoût statique ~0 token) ; complémentaire à XERJ et `agent-commons`. |
+| **Caveman** | **Conserver (directive compacte)** | Le hook `codex-sessionstart.js` injectait **4 550 car. (~1 138 tokens)** par session. Remplacé par une directive compacte (~240 car. / ~60 tokens) dans `AGENTS.md` (-95 % de coût d'injection, mêmes économies en sortie). |
 | **Context Mode** | **Désactiver / archiver** | Binaire absent du PATH ; ses 6 hooks et son MCP échouaient à chaque tour. Redondant avec XERJ + Serena. |
 | **TokenEconomizer** | **Désactiver** | 5 hooks Python redondants avec XERJ + limites natives Codex ; modifiait silencieusement `.codex/config.toml` locaux. |
 | **RTK** | **Non installé** | Inutile face à `tool_output_token_limit` natif + filtrage PowerShell/script. |
@@ -58,8 +58,9 @@ Règles anti-boucle :
   - `model = "gpt-6.1-terra"`, `model_reasoning_effort = "medium"`, `service_tier = "default"`
   - `model_auto_compact_token_limit = 64000`, `tool_output_token_limit = 4000`, `project_doc_max_bytes = 16384`
   - `[agents] enabled = false`, `[features] fast_mode = false`, `ultrafast_mode = false`, `multi_agent = false`, `multi_agent_v2 = false`
-  - `[skills] max_context_tokens = 2000` + profil `frugal` (<= 25 skills)
-  - MCP actifs par défaut : `serena`, `xerj` (et `node_repl` bundled si besoin Desktop). Spécialisés (`github`, `MCP_DOCKER`, `sentinelbrain`, `playwright`, `filesystem`, `fetch`, `context-mode`) désactivés par défaut.
+  - `[skills] max_context_tokens = 2000` + profil `frugal` appliqué via `agent-commons profile-apply frugal` (génère `[[skills.config]]` pour masquer les skills hors profil de `~/.agents/skills` sans rien supprimer).
+  - MCP actifs par défaut : `serena`, `xerj`, `sentinelbrain` (et `node_repl` bundled Desktop). Spécialisés (`github`, `MCP_DOCKER`, `playwright`, `filesystem`, `fetch`, `context-mode`) désactivés par défaut et réactivables via `agent-commons profile-apply <coding|web-qa|infra-ops|research>`.
+  - Persistance sync : `~/.agents/mcp.json` conserve `agents.codex.enabled = false` pour `filesystem`, `fetch`, `playwright`, `git` afin qu'`agent-commons sync` ne réactive pas ces MCP dans Codex.
   - Ne jamais remplacer manuellement les binaires MSIX Desktop ni affaiblir `sandbox_mode = "workspace-write"` ou `approval_policy = "on-request"`.
 - **Claude Code** (`~/.claude/settings.json` + `CLAUDE.md`) :
   - Conserver `CLAUDE.md` concis pointant vers `agent-commons`.
@@ -72,10 +73,17 @@ Règles anti-boucle :
 ## 6. Mesure & Audit
 
 ```bash
-# Analyser les sessions Codex locales (sans double comptage)
+# Appliquer ou changer de profil de mission (backup automatique)
+agent-commons profile-apply frugal
+agent-commons profile-apply coding --dry-run
+
+# Analyser les sessions Codex locales (sans double comptage, zéro appel LLM)
 agent-commons metrics
 agent-commons metrics --since 2026-12-06 --json
 
-# Auditer la conformité gouvernance & détecter les régressions/doublons
-agent-commons audit-tokens
+# Auditer la conformité gouvernance & détecter les régressions/doublons/surcharges projet
+agent-commons audit-tokens --projects-root A:\PROJETS
+
+# Suivi local quotas + mesure statique Desktop + benchmark reproductible (voir docs/BENCHMARK.md)
+powershell -ExecutionPolicy Bypass -File scripts\benchmark-codex.ps1 -Status -PromptInput
 ```

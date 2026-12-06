@@ -7,25 +7,39 @@
       "label": "Frugal Default (Low Context / Low Quota)",
       "maxSkills": 25,
       "skills": [
+        "backend-patterns",
         "coding-standards",
         "context-and-decisions",
         "context-budget",
         "cost-aware-llm-pipeline",
         "frontend-patterns",
-        "backend-patterns",
         "git-workflow",
         "iterative-retrieval",
         "postgres-patterns",
         "prisma-patterns",
         "production-audit",
         "security-scan",
+        "sentinelbrain",
         "tdd-workflow",
         "typescript-patterns",
         "unified-memory",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj"],
-      "mcpDisabledByDefault": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "sentinelbrain", "playwright"],
+      "mcpEnabled": ["serena", "xerj", "sentinelbrain"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
+      "pluginsDisabled": [
+        "tokeneconomizer@tokeneconomizer",
+        "brag@brag",
+        "computer-use@openai-bundled",
+        "unified-computer-use@openai-bundled",
+        "visualize@openai-bundled",
+        "documents@openai-primary-runtime",
+        "pdf@openai-primary-runtime",
+        "spreadsheets@openai-primary-runtime",
+        "presentations@openai-primary-runtime",
+        "template-creator@openai-primary-runtime"
+      ],
       "codex": {
         "model": "gpt-6.1-terra",
         "model_reasoning_effort": "medium",
@@ -64,11 +78,15 @@
         "prisma-patterns",
         "python-patterns",
         "react-patterns",
+        "sentinelbrain",
         "tdd-workflow",
         "typescript-patterns",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj", "github"]
+      "mcpEnabled": ["serena", "xerj", "sentinelbrain", "github"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
     },
     "web-qa": {
       "label": "Frontend & Browser QA",
@@ -82,7 +100,10 @@
         "webapp-testing",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj", "playwright"]
+      "mcpEnabled": ["serena", "xerj", "playwright"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled", "visualize@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag"]
     },
     "infra-ops": {
       "label": "DevOps, Homelab & Infrastructure",
@@ -96,9 +117,13 @@
         "homelab-wireguard-vpn",
         "kubernetes-patterns",
         "production-audit",
+        "sentinelbrain",
         "verification-loop"
       ],
-      "mcpEnabled": ["xerj", "github", "MCP_DOCKER"]
+      "mcpEnabled": ["xerj", "sentinelbrain", "github", "MCP_DOCKER"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
     },
     "research": {
       "label": "Corpus & Knowledge Research",
@@ -111,7 +136,10 @@
         "sentinelbrain",
         "unified-memory"
       ],
-      "mcpEnabled": ["xerj", "sentinelbrain"]
+      "mcpEnabled": ["xerj", "sentinelbrain"],
+      "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "playwright", "git"],
+      "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "documents@openai-primary-runtime", "pdf@openai-primary-runtime"],
+      "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
     }
   }
 }
