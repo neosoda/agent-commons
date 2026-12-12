@@ -906,6 +906,140 @@
       ]
     },
     {
+      "id": "animate",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/animate",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "RECIPES.md",
+          "upstreamPath": "skills/animate/RECIPES.md",
+          "sha": "20bc376c15b16541b1e45c94b60b23d73ab59656",
+          "size": 8060,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/animate/SKILL.md",
+          "sha": "69338805e0ea1c77d6f4c1987d516f46b1657819",
+          "size": 12122,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "animate-expo",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/animate-expo",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "RECIPES.md",
+          "upstreamPath": "skills/animate-expo/RECIPES.md",
+          "sha": "5f702a71a9c531187ae98fc03ae4c47b4048daa2",
+          "size": 16954,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/animate-expo/SKILL.md",
+          "sha": "2ab54f8a9edda2cf679fc830ab7fab874320fc00",
+          "size": 18046,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "animation-performance",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/animation-performance",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/animation-performance/SKILL.md",
+          "sha": "c7dd441dde8d597c877e851ed9f9601249351591",
+          "size": 14002,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "animation-vocabulary",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/animation-vocabulary",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/animation-vocabulary/SKILL.md",
+          "sha": "e976138ced9ba6e9ecc3d65236c9ec24b753d9c0",
+          "size": 13363,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "apple-design",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/apple-design",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/apple-design/SKILL.md",
+          "sha": "97ec82d4ef630ff7f6f2fd283dc04702a63fcea4",
+          "size": 22852,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "architecture-decision-records",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -925,6 +1059,30 @@
           "upstreamPath": "skills/architecture-decision-records/SKILL.md",
           "sha": "84f2dd608b4589f7e74e876927ddce866e12a3d1",
           "size": 7182,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ask-emil",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/ask-emil",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ask-emil/SKILL.md",
+          "sha": "72760b1959da61d9fceb3b2ac9a2e11d14af5604",
+          "size": 5256,
           "mode": "100644"
         }
       ]
@@ -2644,6 +2802,30 @@
           "upstreamPath": "skills/team-builder/SKILL.md",
           "sha": "2de7d028b6af3e67fb88ab54b631b10fb3e779a8",
           "size": 7478,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "transcribe",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/transcribe",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/transcribe/SKILL.md",
+          "sha": "ce389982f4a3500335f393e3424ec58b7929e8f9",
+          "size": 6109,
           "mode": "100644"
         }
       ]
