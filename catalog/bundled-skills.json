@@ -1961,6 +1961,235 @@
       ]
     },
     {
+      "id": "hyperframes-audio",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/hyperframes-audio",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-audio/SKILL.md",
+          "sha": "1f01987a136907f9177b7b516eff192fa748e748",
+          "size": 26560,
+          "mode": "100644"
+        },
+        {
+          "path": "references/attributes.md",
+          "upstreamPath": "skills/hyperframes-audio/references/attributes.md",
+          "sha": "c2056ab23e01e3f602a0b61bdf100124e6ace9c1",
+          "size": 6697,
+          "mode": "100644"
+        },
+        {
+          "path": "references/diagnosis.md",
+          "upstreamPath": "skills/hyperframes-audio/references/diagnosis.md",
+          "sha": "63e34b6715dade480df07295666618deca972de5",
+          "size": 12080,
+          "mode": "100644"
+        },
+        {
+          "path": "references/fx-registry.md",
+          "upstreamPath": "skills/hyperframes-audio/references/fx-registry.md",
+          "sha": "4c159caf9fe491fca00ca61d9a826eb024a798fc",
+          "size": 7981,
+          "mode": "100644"
+        },
+        {
+          "path": "references/presets.md",
+          "upstreamPath": "skills/hyperframes-audio/references/presets.md",
+          "sha": "6189aa2e2a00713ee6b345622bb3b3692a62efd5",
+          "size": 13155,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/carve.mjs",
+          "upstreamPath": "skills/hyperframes-audio/scripts/carve.mjs",
+          "sha": "4649117fee12f63fe865eccb851bce226b37273b",
+          "size": 23848,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/carve.test.mjs",
+          "upstreamPath": "skills/hyperframes-audio/scripts/carve.test.mjs",
+          "sha": "bb85137d2305784c94aea7eaa3f57b822d655ac0",
+          "size": 11818,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/main-module.mjs",
+          "upstreamPath": "skills/hyperframes-audio/scripts/lib/main-module.mjs",
+          "sha": "5fd2fa9d04a8dd840842d18bd3e889736add9e2d",
+          "size": 479,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "hyperframes-core",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/hyperframes-core",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-core/SKILL.md",
+          "sha": "3f6c6d1cd471dd204759490aa88d546fa1ace657",
+          "size": 12933,
+          "mode": "100644"
+        },
+        {
+          "path": "references/composition-patterns.md",
+          "upstreamPath": "skills/hyperframes-core/references/composition-patterns.md",
+          "sha": "cdb337883bdf89263d937efbea409eb51401d2a2",
+          "size": 10853,
+          "mode": "100644"
+        },
+        {
+          "path": "references/creator-editing-recipes.md",
+          "upstreamPath": "skills/hyperframes-core/references/creator-editing-recipes.md",
+          "sha": "bedf6ee6e5d1ee997e031d50dc58ad20c03a8c08",
+          "size": 18420,
+          "mode": "100644"
+        },
+        {
+          "path": "references/data-attributes.md",
+          "upstreamPath": "skills/hyperframes-core/references/data-attributes.md",
+          "sha": "eb1b485f94120ffe597c02f36c5fa038d3979de7",
+          "size": 17370,
+          "mode": "100644"
+        },
+        {
+          "path": "references/determinism-rules.md",
+          "upstreamPath": "skills/hyperframes-core/references/determinism-rules.md",
+          "sha": "2a7f9ce553c68ea553902bc5b0295790d00785d7",
+          "size": 7033,
+          "mode": "100644"
+        },
+        {
+          "path": "references/full-screen-motion.md",
+          "upstreamPath": "skills/hyperframes-core/references/full-screen-motion.md",
+          "sha": "56ef1a193dea20d004c154d6555ca31fa87de85d",
+          "size": 2906,
+          "mode": "100644"
+        },
+        {
+          "path": "references/minimal-composition.md",
+          "upstreamPath": "skills/hyperframes-core/references/minimal-composition.md",
+          "sha": "83b28c993fc946be096be44a1237883c55b0aa43",
+          "size": 2507,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sub-compositions.md",
+          "upstreamPath": "skills/hyperframes-core/references/sub-compositions.md",
+          "sha": "ac4a22daec31691f1cbe9c52a18ae73fe17032f2",
+          "size": 8074,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tailwind.md",
+          "upstreamPath": "skills/hyperframes-core/references/tailwind.md",
+          "sha": "c64dd8a122d3a405be799b5882f50874077c8cdf",
+          "size": 4078,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tracks-and-clips.md",
+          "upstreamPath": "skills/hyperframes-core/references/tracks-and-clips.md",
+          "sha": "2e9f3ffddea4566e087b0180495f54ea3a015506",
+          "size": 8171,
+          "mode": "100644"
+        },
+        {
+          "path": "references/variables-and-media.md",
+          "upstreamPath": "skills/hyperframes-core/references/variables-and-media.md",
+          "sha": "32c790c133eb4645f6220f116232e6e7999d3f79",
+          "size": 8420,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "hyperframes-keyframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/hyperframes-keyframes",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-keyframes/SKILL.md",
+          "sha": "559dd0bc16ab0b6595cc470df6a5d3e113894adf",
+          "size": 16263,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/hyperframes-keyframes/agents/openai.yaml",
+          "sha": "2cb053d51e335257ba2bab26d0049d82849bda32",
+          "size": 220,
+          "mode": "100644"
+        },
+        {
+          "path": "references/keyframe-patterns.md",
+          "upstreamPath": "skills/hyperframes-keyframes/references/keyframe-patterns.md",
+          "sha": "5770721d018d7106376766d43614d318f9c7f191",
+          "size": 6692,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "hyperframes-studio",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/hyperframes-studio",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-studio/SKILL.md",
+          "sha": "a9a4b5e73dc34929a8d8f9b268279e4ff9c4e276",
+          "size": 11640,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "improve",
       "repository": "https://github.com/shadcn/improve",
       "ref": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
@@ -2269,6 +2498,184 @@
           "upstreamPath": "skills/module-regression/templates/REGRESSION.example.md",
           "sha": "1d4c7e9c0e866fc0c5b91ff33e9c4db7f0bba631",
           "size": 1665,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "motion-graphics",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/motion-graphics",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/motion-graphics/SKILL.md",
+          "sha": "f7d5afa17107de70a6c6b51f1bd624d6fb71564b",
+          "size": 16031,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/builder.md",
+          "upstreamPath": "skills/motion-graphics/agents/builder.md",
+          "sha": "2947a8e54d1018211d72e36381fc9bea3cb7ab14",
+          "size": 4071,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/director.md",
+          "upstreamPath": "skills/motion-graphics/agents/director.md",
+          "sha": "b2206181ca0702b76e6c1c857452fc1312b262cf",
+          "size": 6078,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/finalize.md",
+          "upstreamPath": "skills/motion-graphics/agents/finalize.md",
+          "sha": "2af9e3ded05a70c0931030b8b0e25f0339329d9f",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "catalog-map.md",
+          "upstreamPath": "skills/motion-graphics/catalog-map.md",
+          "sha": "b0da00bd08e21bbf1d2ac71c080a531476238542",
+          "size": 10641,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/asset-fusion/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/asset-fusion/module.md",
+          "sha": "6bd1431a57d950695bf549b85f2add0bcbbebe70",
+          "size": 3968,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/charts/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/charts/module.md",
+          "sha": "c9b579b58c058d08374c484bcbd8e6bbe7978393",
+          "size": 1982,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/kinetic-type/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/kinetic-type/module.md",
+          "sha": "6728ad47b8c62f8c9f1ef5ef99803565ac6f0fa3",
+          "size": 1607,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/logo-reveal/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/logo-reveal/module.md",
+          "sha": "11f7536d5f4fcc91a8f775857caaadfb97210d4e",
+          "size": 1131,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/lower-thirds/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/lower-thirds/module.md",
+          "sha": "0ca61667bb0988046f2998eaca2ff72f1c0323ba",
+          "size": 1493,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/maps/bake-basemap.mjs",
+          "upstreamPath": "skills/motion-graphics/categories/maps/bake-basemap.mjs",
+          "sha": "47ec742c1c712b87657940bb6681bcedc0e4a610",
+          "size": 14726,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/maps/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/maps/module.md",
+          "sha": "a164964491db7600ddf71c47ff7e9eae56c052cc",
+          "size": 9587,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/news/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/news/module.md",
+          "sha": "bb47ada1681a5377608537acbbafc912647621ff",
+          "size": 5425,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/stat/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/stat/module.md",
+          "sha": "074bfe8570ab173efa20bdeed8c8f879ddaeacc4",
+          "size": 1330,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/tweet/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/tweet/module.md",
+          "sha": "8c1f759548d937733aa630a6b02cd382cb073ee5",
+          "size": 1015,
+          "mode": "100644"
+        },
+        {
+          "path": "categories/webpage/module.md",
+          "upstreamPath": "skills/motion-graphics/categories/webpage/module.md",
+          "sha": "040a321a8961caf2d7b7bc429a9edf46a4fbff1b",
+          "size": 2538,
+          "mode": "100644"
+        },
+        {
+          "path": "grounding/PROTOCOL.md",
+          "upstreamPath": "skills/motion-graphics/grounding/PROTOCOL.md",
+          "sha": "b6e460e558b0f8b550f99a73a34520e327436de7",
+          "size": 3108,
+          "mode": "100644"
+        },
+        {
+          "path": "grounding/locate.mjs",
+          "upstreamPath": "skills/motion-graphics/grounding/locate.mjs",
+          "sha": "6e65ec22dfd311c50f2d2a834cee109c197e233d",
+          "size": 8236,
+          "mode": "100644"
+        },
+        {
+          "path": "phases/source/guide.md",
+          "upstreamPath": "skills/motion-graphics/phases/source/guide.md",
+          "sha": "26297a758a8dfa601e9850efeb73410298b543e4",
+          "size": 1962,
+          "mode": "100644"
+        },
+        {
+          "path": "references/builder-contract.md",
+          "upstreamPath": "skills/motion-graphics/references/builder-contract.md",
+          "sha": "5230e9d332264e25077f42aaa6f0556d11a44f4f",
+          "size": 2818,
+          "mode": "100644"
+        },
+        {
+          "path": "references/motion-vocabulary.md",
+          "upstreamPath": "skills/motion-graphics/references/motion-vocabulary.md",
+          "sha": "71779a3ecef034a5fa42b214354ec8180edacfcd",
+          "size": 3978,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shot-plan-ir.md",
+          "upstreamPath": "skills/motion-graphics/references/shot-plan-ir.md",
+          "sha": "5a847af7d6314432d7d61d2099a6cf56f86ca099",
+          "size": 2616,
+          "mode": "100644"
+        },
+        {
+          "path": "samples/asset-fusion/_ref-circle-highlight.html",
+          "upstreamPath": "skills/motion-graphics/samples/asset-fusion/_ref-circle-highlight.html",
+          "sha": "ef4c83c2e7396fa5443bffabccdf407d41bc4c0d",
+          "size": 10674,
           "mode": "100644"
         }
       ]
