@@ -1,6 +1,6 @@
 # Explore Agent Skills
 
-A metadata-only catalog of **253 upstream skills**. Sources and license texts were inspected on **2026-12-04**; this does **not** certify code safety or grant additional redistribution rights.
+A catalog and incremental local library of **253 upstream skills**. Sources and license texts were inspected on **2026-12-04**; this does **not** certify code safety or grant additional redistribution rights.
 
 | Skill | What it does | Category | Upstream / maintainer | Upstream license |
 |:--|:--|:--|:--|:--|
@@ -258,7 +258,7 @@ A metadata-only catalog of **253 upstream skills**. Sources and license texts we
 | [Wowerpoint](https://github.com/thedotmack/claude-mem/tree/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/plugin/skills/wowerpoint) | Turn one document into a kawaii NotebookLM slide deck. Use for "wowerpoint this", "make a deck about file ", "turn this report into slides", or any request to render a single document as shareable narrative slides. | Documentation | thedotmack | [Apache-2.0](https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE) |
 | [Write Swift](https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/write-swift) | Write and review modern Swift with value types, concurrency safety, protocols, performance and Swift Testing. | Development | Emil Kowalski | [MIT](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE) |
 
-The links target upstream files pinned to a reviewed Git commit. Agent Commons does not copy the skills.
+The links identify upstream files pinned to a reviewed Git commit. The bundled-skills manifest identifies the locally available subset; other entries remain references during migration.
 
 Browse locally: `agent-commons catalog list`, `agent-commons catalog search <query>`, `agent-commons catalog info <id>`.
 
