@@ -824,6 +824,181 @@
       ]
     },
     {
+      "id": "iterative-retrieval",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/iterative-retrieval",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/iterative-retrieval/SKILL.md",
+          "sha": "5b4fbcd58c38701a8ef6a43f80b820f792716982",
+          "size": 6786,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-ops",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/knowledge-ops",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/knowledge-ops/SKILL.md",
+          "sha": "298449d70858abe1c44a667bc182d52a1a13916e",
+          "size": 6752,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mcp-dependency-review",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/mcp-dependency-review",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/mcp-dependency-review/SKILL.md",
+          "sha": "4b08af8b05d44a0301693fc025a60ca5f4e8ee6d",
+          "size": 10245,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mcp-server-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/mcp-server-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/mcp-server-patterns/SKILL.md",
+          "sha": "503c31bad5ef287368e3badf23226314fad68dbe",
+          "size": 4192,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "module-governance",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/module-governance",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/module-governance/SKILL.md",
+          "sha": "1093c13e3f6a3b6814a13b9590afe77167e1edda",
+          "size": 6659,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "module-regression",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/module-regression",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/module-regression/SKILL.md",
+          "sha": "d8186cbfc4c481eb884a13c14b6f2a38aace0b7a",
+          "size": 8124,
+          "mode": "100644"
+        },
+        {
+          "path": "templates/REGRESSION.example.md",
+          "upstreamPath": "skills/module-regression/templates/REGRESSION.example.md",
+          "sha": "1d4c7e9c0e866fc0c5b91ff33e9c4db7f0bba631",
+          "size": 1665,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "network-bgp-diagnostics",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/network-bgp-diagnostics",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/network-bgp-diagnostics/SKILL.md",
+          "sha": "f3e0fdbbfe219b7a00a92d400af0bf45bf8a3100",
+          "size": 5641,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "production-readiness",
       "repository": "https://github.com/neosoda/agent-commons",
       "ref": "79711c8127752198756f997d51abd7398431699b",
