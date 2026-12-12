@@ -5146,6 +5146,30 @@
       ]
     },
     {
+      "id": "skill-inspector",
+      "repository": "https://github.com/NVIDIA/SkillSpector",
+      "ref": "48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e",
+      "path": "skills/skill-inspector",
+      "licenseEvidence": "https://github.com/NVIDIA/SkillSpector/blob/48e0f942ea1f5fdb7aa096a6f65a0adeda2ecc4e/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "48afca9e235dc4e1c05cf1aca7b111328ce6fa86",
+          "size": 10782,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/skill-inspector/SKILL.md",
+          "sha": "aabf35a481621947711bee6af6cdfaf30f1f1684",
+          "size": 9176,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "skill-scout",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -5165,6 +5189,65 @@
           "upstreamPath": "skills/skill-scout/SKILL.md",
           "sha": "8a55c548ccd47e4f5adf738cf5becf0b8b9ad9e7",
           "size": 4486,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "slides",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/slides",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/slides/SKILL.md",
+          "sha": "52d345d1f4ab5fde70b38fdd0601ad42ef0449f1",
+          "size": 1720,
+          "mode": "100644"
+        },
+        {
+          "path": "references/copywriting-formulas.md",
+          "upstreamPath": ".claude/skills/slides/references/copywriting-formulas.md",
+          "sha": "87352fc24996bbc268835d03e95a98a0ec9edcab",
+          "size": 2580,
+          "mode": "100644"
+        },
+        {
+          "path": "references/create.md",
+          "upstreamPath": ".claude/skills/slides/references/create.md",
+          "sha": "55b79a1349fb4c8b4e8f3a87dcfade9b08955290",
+          "size": 153,
+          "mode": "100644"
+        },
+        {
+          "path": "references/html-template.md",
+          "upstreamPath": ".claude/skills/slides/references/html-template.md",
+          "sha": "8b5a178f6c28c3bacc4f411c587c1495a48c778c",
+          "size": 9004,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layout-patterns.md",
+          "upstreamPath": ".claude/skills/slides/references/layout-patterns.md",
+          "sha": "0949ab0fa240b5ffb5ff823be521a647977c2614",
+          "size": 3667,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slide-strategies.md",
+          "upstreamPath": ".claude/skills/slides/references/slide-strategies.md",
+          "sha": "eae5b131f596490f4bdef4aedaa80b4194eef95c",
+          "size": 2691,
           "mode": "100644"
         }
       ]
