@@ -87,6 +87,10 @@ export class GitRunner {
   private killTree(child: ChildProcess): void {
     this.children.delete(child);
     try {
+      child.stdout?.destroy();
+      child.stderr?.destroy();
+    } catch { /* ignore */ }
+    try {
       if (process.platform === 'win32') {
         if (child.pid) spawn('taskkill', ['/pid', String(child.pid), '/T', '/F'], { stdio: 'ignore' });
       } else if (child.pid) {
@@ -522,7 +526,8 @@ async function ingestOne(
   if (!licenseBlob) throw new IngestError('LEGAL_LICENSE', 'License evidence file missing at pinned ref.');
   const byUpstream = new Map(blobs.map(b => [b.path, b]));
 
-  const staging = path.join(root, 'skills', '.staging-' + skill.id + '-' + process.pid);
+  const stagingRoot = path.join(path.dirname(mirror), '.staging');
+  const staging = path.join(stagingRoot, skill.id + '-' + process.pid);
   const raw = staging + '-raw';
   fs.rmSync(staging, { recursive: true, force: true });
   fs.rmSync(raw, { recursive: true, force: true });
