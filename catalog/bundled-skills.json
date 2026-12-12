@@ -999,6 +999,174 @@
       ]
     },
     {
+      "id": "network-config-validation",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/network-config-validation",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/network-config-validation/SKILL.md",
+          "sha": "b3f059fac05165a23354b1a844f4bbe3e9a39889",
+          "size": 7727,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "network-interface-health",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/network-interface-health",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/network-interface-health/SKILL.md",
+          "sha": "a4f41113a93f4b83bcbdb939c2aa78528a95366f",
+          "size": 5754,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "nextjs-turbopack",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/nextjs-turbopack",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/nextjs-turbopack/SKILL.md",
+          "sha": "43e1e60ee22d274259d3f0e8f12afeaffc799bec",
+          "size": 3141,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "parallel-execution-optimizer",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/parallel-execution-optimizer",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/parallel-execution-optimizer/SKILL.md",
+          "sha": "5b30ecb5064eff51c02e9d2232870cccffc7302a",
+          "size": 8598,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "plan-orchestrate",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/plan-orchestrate",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/plan-orchestrate/SKILL.md",
+          "sha": "0d4887d555236c1115a4ae2d20d205602138f10b",
+          "size": 18649,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "postgres-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/postgres-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/postgres-patterns/SKILL.md",
+          "sha": "12a3a4a05c2278c7fe1316d9403b5ca037dadf69",
+          "size": 3914,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "production-audit",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/production-audit",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/production-audit/SKILL.md",
+          "sha": "a6d92fa5e91928f2da69c40228a684ce45e3b019",
+          "size": 7727,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "production-readiness",
       "repository": "https://github.com/neosoda/agent-commons",
       "ref": "79711c8127752198756f997d51abd7398431699b",
@@ -1039,6 +1207,30 @@
           "upstreamPath": "skills/production-readiness/references/sources.md",
           "sha": "d4d61aa80eaa74d819a03b70eb8d30a063c491b9",
           "size": 2883,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "prompt-optimizer",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/prompt-optimizer",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/prompt-optimizer/SKILL.md",
+          "sha": "16ae27d10c3015f456d38f4344643ff56e764f70",
+          "size": 16077,
           "mode": "100644"
         }
       ]
