@@ -2,6 +2,126 @@
   "schemaVersion": 1,
   "skills": [
     {
+      "id": "100x-adhd",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-adhd",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-adhd/SKILL.md",
+          "sha": "e5a343cacfa3cdd4cbfc6aededf96499998da1f6",
+          "size": 4300,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-bakeoff",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-bakeoff",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-bakeoff/SKILL.md",
+          "sha": "7833b45dfe03c833bc0b21efe127e8f8456ffb38",
+          "size": 12530,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-continue",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-continue",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-continue/SKILL.md",
+          "sha": "c0675b852adcc7f35387fef7c67ab2d4cd2d1b2a",
+          "size": 3360,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-grind",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-grind",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-grind/SKILL.md",
+          "sha": "8b68e150f296185f1b8cdf5c7c076c882fd698e2",
+          "size": 6265,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-judge",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-judge",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-judge/SKILL.md",
+          "sha": "ab244e94b7bd24fff5cf2bf85b9d6cdec29705f7",
+          "size": 11755,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "agent-architecture-audit",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -896,6 +1016,37 @@
       ]
     },
     {
+      "id": "marketing-psychology",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "ref": "1f837447b20bb6f0e72d87b80ece1c221c362c7d",
+      "path": "skills/marketing-psychology",
+      "licenseEvidence": "https://github.com/coreyhaines31/marketingskills/blob/1f837447b20bb6f0e72d87b80ece1c221c362c7d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "size": 1069,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/marketing-psychology/SKILL.md",
+          "sha": "2eef4a749a132bcfea440e2d7693c435abf08ab9",
+          "size": 21597,
+          "mode": "100644"
+        },
+        {
+          "path": "evals/evals.json",
+          "upstreamPath": "skills/marketing-psychology/evals/evals.json",
+          "sha": "09bda2f99b77dc9953e61b9b2368392334b5e7e2",
+          "size": 6036,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "mcp-dependency-review",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1384,6 +1535,163 @@
       ]
     },
     {
+      "id": "security-audit",
+      "repository": "https://github.com/cloudflare/security-audit-skill",
+      "ref": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "path": "skills/security-audit",
+      "licenseEvidence": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "AI-AND-LLM.md",
+          "upstreamPath": "skills/security-audit/AI-AND-LLM.md",
+          "sha": "02ba9039eca4cec811fefc77bce0d7349b379aae",
+          "size": 10617,
+          "mode": "100644"
+        },
+        {
+          "path": "ATTACK-CLASSES.md",
+          "upstreamPath": "skills/security-audit/ATTACK-CLASSES.md",
+          "sha": "18a2beb4dbb554fb52b0a0293b8bd9108207f8fa",
+          "size": 15695,
+          "mode": "100644"
+        },
+        {
+          "path": "CLIENT-SIDE.md",
+          "upstreamPath": "skills/security-audit/CLIENT-SIDE.md",
+          "sha": "8ba673e9e7e3d02f5518aa0219bcbeec7957531b",
+          "size": 8594,
+          "mode": "100644"
+        },
+        {
+          "path": "CLOUD-AND-DEPLOYMENT.md",
+          "upstreamPath": "skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
+          "sha": "5569f76c7740744aa3f60aaa89eaefe275f2e6c9",
+          "size": 8291,
+          "mode": "100644"
+        },
+        {
+          "path": "DATA-ISOLATION-AND-LIFECYCLE.md",
+          "upstreamPath": "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+          "sha": "0cba1fa463b62c9b0caba710a201e29c1eecd0ec",
+          "size": 7798,
+          "mode": "100644"
+        },
+        {
+          "path": "DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+          "upstreamPath": "skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+          "sha": "d6230098651bff6348d3868c11f566bfb1306e7f",
+          "size": 8739,
+          "mode": "100644"
+        },
+        {
+          "path": "HUNTING.md",
+          "upstreamPath": "skills/security-audit/HUNTING.md",
+          "sha": "377d4dcfbe88a049379448cd7892717185401597",
+          "size": 22446,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "6dbc9ecb3a5b9080e95b962869e8c7ab16cfdc20",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "MEMORY-SAFETY-AND-BINARY.md",
+          "upstreamPath": "skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
+          "sha": "86ff4920752661fc4a31a35ca4f962ace5dd5f48",
+          "size": 10513,
+          "mode": "100644"
+        },
+        {
+          "path": "PROTOCOLS-RPC-AND-MESSAGING.md",
+          "upstreamPath": "skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
+          "sha": "b04ab88f852224838fdc9683d9fcccd858b0778a",
+          "size": 7483,
+          "mode": "100644"
+        },
+        {
+          "path": "RECONNAISSANCE.md",
+          "upstreamPath": "skills/security-audit/RECONNAISSANCE.md",
+          "sha": "1a170a93ab76b93dc5ac268a5b690beb423a8aa9",
+          "size": 15902,
+          "mode": "100644"
+        },
+        {
+          "path": "RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+          "upstreamPath": "skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+          "sha": "6cbbd1e2cfa482068c8279c2f7da9db43d3f54b8",
+          "size": 7476,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/security-audit/SKILL.md",
+          "sha": "92178dad304d3f63e37582a297026a7874e12c62",
+          "size": 22026,
+          "mode": "100644"
+        },
+        {
+          "path": "SUPPLY-CHAIN-AND-RELEASE.md",
+          "upstreamPath": "skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+          "sha": "bf96aed0803bc07471483ab129dea86759c3e305",
+          "size": 7258,
+          "mode": "100644"
+        },
+        {
+          "path": "VALIDATION-AND-REPORTING.md",
+          "upstreamPath": "skills/security-audit/VALIDATION-AND-REPORTING.md",
+          "sha": "5e200d7387e665e53e0e4190fa4a5814c334c507",
+          "size": 17843,
+          "mode": "100644"
+        },
+        {
+          "path": "WEB-PROTOCOL-AND-AUTH.md",
+          "upstreamPath": "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+          "sha": "1a099fa575cf52a61e9a627f91b61015120fa517",
+          "size": 12300,
+          "mode": "100644"
+        },
+        {
+          "path": "report-schema.json",
+          "upstreamPath": "skills/security-audit/report-schema.json",
+          "sha": "55815a3687a45fff63d8ebf20068611bd6ad6d9a",
+          "size": 14494,
+          "mode": "100644"
+        },
+        {
+          "path": "validate-coverage-ledger.cjs",
+          "upstreamPath": "skills/security-audit/validate-coverage-ledger.cjs",
+          "sha": "0ef58657bef18b26a92321df6c8e3d31bc8e6659",
+          "size": 33522,
+          "mode": "100755"
+        },
+        {
+          "path": "validate-coverage-ledger.test.cjs",
+          "upstreamPath": "skills/security-audit/validate-coverage-ledger.test.cjs",
+          "sha": "b1444f57e1b021a61175733b8c356171861c8701",
+          "size": 28483,
+          "mode": "100644"
+        },
+        {
+          "path": "validate-findings.cjs",
+          "upstreamPath": "skills/security-audit/validate-findings.cjs",
+          "sha": "2843feceddb7e30bf10d6e4f7bbe6640e4c57799",
+          "size": 28806,
+          "mode": "100755"
+        },
+        {
+          "path": "validate-findings.test.cjs",
+          "upstreamPath": "skills/security-audit/validate-findings.test.cjs",
+          "sha": "8d245b226bbe2fdf28b46b3203b99c2824039d2d",
+          "size": 26384,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "skill-host-compat",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1624,6 +1932,58 @@
           "sha": "32c1c5da8b6a6bb504396874c750cf34c98ad15c",
           "size": 3972,
           "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "webapp-testing",
+      "repository": "https://github.com/anthropics/skills",
+      "ref": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/webapp-testing",
+      "licenseEvidence": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/webapp-testing/LICENSE.txt",
+      "licensePath": "LICENSE.txt",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstreamPath": "skills/webapp-testing/LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "size": 11345,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/webapp-testing/SKILL.md",
+          "sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+          "size": 3913,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/console_logging.py",
+          "upstreamPath": "skills/webapp-testing/examples/console_logging.py",
+          "sha": "9329b5e232ed53d944bfe95e750070117d31b9ab",
+          "size": 1027,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/element_discovery.py",
+          "upstreamPath": "skills/webapp-testing/examples/element_discovery.py",
+          "sha": "917ba72f52421a1b324f93ae8e38af72010a87b9",
+          "size": 1463,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/static_html_automation.py",
+          "upstreamPath": "skills/webapp-testing/examples/static_html_automation.py",
+          "sha": "90bbedcc08cdb345c74fb938ebad02c0baf56603",
+          "size": 953,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/with_server.py",
+          "upstreamPath": "skills/webapp-testing/scripts/with_server.py",
+          "sha": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d",
+          "size": 3693,
+          "mode": "100755"
         }
       ]
     },
