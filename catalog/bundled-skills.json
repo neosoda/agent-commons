@@ -1566,6 +1566,37 @@
       ]
     },
     {
+      "id": "figma",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "22b53c011505a4b22fcfa603a1037ebd942087cf",
+      "path": "skills/figma",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/22b53c011505a4b22fcfa603a1037ebd942087cf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/figma/SKILL.md",
+          "sha": "2a33e19bee8715a5225f6743d91a828aa8b66ea2",
+          "size": 6167,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/verify-motion.mjs",
+          "upstreamPath": "skills/figma/scripts/verify-motion.mjs",
+          "sha": "38247a8fa4f058dfd76d157b69fb2ed8acb979da",
+          "size": 5050,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-animation-opportunities",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -1678,6 +1709,37 @@
           "upstreamPath": "skills/fix-layout-shift/scripts/shifts.cjs",
           "sha": "fc273c66c1a78a700e399fbdb17f5c1642fc9701",
           "size": 13029,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-board",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-board",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-board/SKILL.md",
+          "sha": "7a11afb60931919249814d6cf97c83d76edca1ea",
+          "size": 4538,
+          "mode": "100644"
+        },
+        {
+          "path": "lenses.md",
+          "upstreamPath": "skills/founder-board/lenses.md",
+          "sha": "09edf0f146833093ed39c65266e127a9ff54c182",
+          "size": 3934,
           "mode": "100644"
         }
       ]
@@ -2034,6 +2096,114 @@
       ]
     },
     {
+      "id": "hyperframes-cli",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "22b53c011505a4b22fcfa603a1037ebd942087cf",
+      "path": "skills/hyperframes-cli",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/22b53c011505a4b22fcfa603a1037ebd942087cf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-cli/SKILL.md",
+          "sha": "7f51bc528abc5bb4f3e9659de97332dfea9047ca",
+          "size": 7131,
+          "mode": "100644"
+        },
+        {
+          "path": "references/beats.md",
+          "upstreamPath": "skills/hyperframes-cli/references/beats.md",
+          "sha": "4f127177253048a4340c87ef6dae32517a983eb7",
+          "size": 955,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cloud.md",
+          "upstreamPath": "skills/hyperframes-cli/references/cloud.md",
+          "sha": "c886e5cb727936529b722d64759f5c3874c494ba",
+          "size": 11149,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cloudrun.md",
+          "upstreamPath": "skills/hyperframes-cli/references/cloudrun.md",
+          "sha": "083a71b625f3c1dc08e7a44d94181f70b96cf8cb",
+          "size": 3553,
+          "mode": "100644"
+        },
+        {
+          "path": "references/compare-and-batch.md",
+          "upstreamPath": "skills/hyperframes-cli/references/compare-and-batch.md",
+          "sha": "7e2a2e0dd33dd01f9673bd3a5d34be89ba6cab99",
+          "size": 4378,
+          "mode": "100644"
+        },
+        {
+          "path": "references/conventions.md",
+          "upstreamPath": "skills/hyperframes-cli/references/conventions.md",
+          "sha": "982f99527cdcb655fad85b7d6927638a35e8489b",
+          "size": 2092,
+          "mode": "100644"
+        },
+        {
+          "path": "references/doctor-browser.md",
+          "upstreamPath": "skills/hyperframes-cli/references/doctor-browser.md",
+          "sha": "7b01899eea7c3143dbebcfd182a1c0992d081efc",
+          "size": 4357,
+          "mode": "100644"
+        },
+        {
+          "path": "references/feedback.md",
+          "upstreamPath": "skills/hyperframes-cli/references/feedback.md",
+          "sha": "76e69ed0484fc5fb60f7280a5d365bb162f3a0c2",
+          "size": 2539,
+          "mode": "100644"
+        },
+        {
+          "path": "references/init-and-scaffold.md",
+          "upstreamPath": "skills/hyperframes-cli/references/init-and-scaffold.md",
+          "sha": "37aede0823bafbe80da9e2de2921d09d51e0853d",
+          "size": 6333,
+          "mode": "100644"
+        },
+        {
+          "path": "references/lambda.md",
+          "upstreamPath": "skills/hyperframes-cli/references/lambda.md",
+          "sha": "a1985a2b51fcce224614fb43aaa7cf3588d7c5f0",
+          "size": 17907,
+          "mode": "100644"
+        },
+        {
+          "path": "references/lint-validate-inspect.md",
+          "upstreamPath": "skills/hyperframes-cli/references/lint-validate-inspect.md",
+          "sha": "c972875a7941cadd4bee0ea719f60994e29ae80a",
+          "size": 19739,
+          "mode": "100644"
+        },
+        {
+          "path": "references/preview-render.md",
+          "upstreamPath": "skills/hyperframes-cli/references/preview-render.md",
+          "sha": "ebbb6d2d9a91e712d4ae587b702e7f32d5bea494",
+          "size": 34366,
+          "mode": "100644"
+        },
+        {
+          "path": "references/upgrade-info-misc.md",
+          "upstreamPath": "skills/hyperframes-cli/references/upgrade-info-misc.md",
+          "sha": "67ade4d9540a1bec6f3ea68eafcc33a0dd40bbd7",
+          "size": 11866,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "hyperframes-core",
       "repository": "https://github.com/heygen-com/hyperframes",
       "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
@@ -2161,6 +2331,114 @@
           "upstreamPath": "skills/hyperframes-keyframes/references/keyframe-patterns.md",
           "sha": "5770721d018d7106376766d43614d318f9c7f191",
           "size": 6692,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "hyperframes-registry",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "22b53c011505a4b22fcfa603a1037ebd942087cf",
+      "path": "skills/hyperframes-registry",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/22b53c011505a4b22fcfa603a1037ebd942087cf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hyperframes-registry/SKILL.md",
+          "sha": "7b1bc6a6c95c02ee03319cc8adaba7e54b020cba",
+          "size": 4336,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/add-block.md",
+          "upstreamPath": "skills/hyperframes-registry/examples/add-block.md",
+          "sha": "95bee6ff87928db0f6b3d39008e4f0913600ea79",
+          "size": 1232,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/add-component.md",
+          "upstreamPath": "skills/hyperframes-registry/examples/add-component.md",
+          "sha": "1371289ddfa21b27ec461947686c840f02e3d956",
+          "size": 1473,
+          "mode": "100644"
+        },
+        {
+          "path": "references/component-quality-bar.md",
+          "upstreamPath": "skills/hyperframes-registry/references/component-quality-bar.md",
+          "sha": "c34ec97847059002b7a115b937ab6dfa67495dd3",
+          "size": 16390,
+          "mode": "100644"
+        },
+        {
+          "path": "references/contributing.md",
+          "upstreamPath": "skills/hyperframes-registry/references/contributing.md",
+          "sha": "de02d476611856493d7419eece0537a8a35775dd",
+          "size": 7270,
+          "mode": "100644"
+        },
+        {
+          "path": "references/demo-html-pattern.md",
+          "upstreamPath": "skills/hyperframes-registry/references/demo-html-pattern.md",
+          "sha": "3e53838c10b91dbf5fb196c95cde64bc385d2bc7",
+          "size": 1884,
+          "mode": "100644"
+        },
+        {
+          "path": "references/discovery.md",
+          "upstreamPath": "skills/hyperframes-registry/references/discovery.md",
+          "sha": "55042430f222176f0a8132c87ceb5407f2c254e6",
+          "size": 16593,
+          "mode": "100644"
+        },
+        {
+          "path": "references/install-locations.md",
+          "upstreamPath": "skills/hyperframes-registry/references/install-locations.md",
+          "sha": "65e3d34e57f1e509f82476992c8d72c05a7106ee",
+          "size": 1519,
+          "mode": "100644"
+        },
+        {
+          "path": "references/placeholder-material.md",
+          "upstreamPath": "skills/hyperframes-registry/references/placeholder-material.md",
+          "sha": "d6648aafc463a378dd851c36d6cabd8804b476e4",
+          "size": 9006,
+          "mode": "100644"
+        },
+        {
+          "path": "references/search.md",
+          "upstreamPath": "skills/hyperframes-registry/references/search.md",
+          "sha": "a87d4ccb575edbf05ea21abcb654c2bc4299cdfe",
+          "size": 9416,
+          "mode": "100644"
+        },
+        {
+          "path": "references/templates.md",
+          "upstreamPath": "skills/hyperframes-registry/references/templates.md",
+          "sha": "8834c959e2d1d02d30e44e0c72d5960619a31c3a",
+          "size": 11451,
+          "mode": "100644"
+        },
+        {
+          "path": "references/wiring-blocks.md",
+          "upstreamPath": "skills/hyperframes-registry/references/wiring-blocks.md",
+          "sha": "d3f4474cfa7af80e157c44c51dd6cb0ce6d1d076",
+          "size": 2641,
+          "mode": "100644"
+        },
+        {
+          "path": "references/wiring-components.md",
+          "upstreamPath": "skills/hyperframes-registry/references/wiring-components.md",
+          "sha": "9521a2174a37734efb3de8370224e21647a5655c",
+          "size": 1723,
           "mode": "100644"
         }
       ]
@@ -3543,6 +3821,250 @@
           "upstreamPath": "skills/skill-scout/SKILL.md",
           "sha": "8a55c548ccd47e4f5adf738cf5becf0b8b9ad9e7",
           "size": 4486,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "slideshow",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "22b53c011505a4b22fcfa603a1037ebd942087cf",
+      "path": "skills/slideshow",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/22b53c011505a4b22fcfa603a1037ebd942087cf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/slideshow/SKILL.md",
+          "sha": "3a53c1e211e1a016949bcddc87b4bb09eef2d53f",
+          "size": 4924,
+          "mode": "100644"
+        },
+        {
+          "path": "references/standalone-harness.md",
+          "upstreamPath": "skills/slideshow/references/standalone-harness.md",
+          "sha": "bc429574304b5c10e82c9cb8e62cc25534a368a5",
+          "size": 44277,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "talking-head-recut",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/talking-head-recut",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "NOTICE.md",
+          "upstreamPath": "skills/talking-head-recut/NOTICE.md",
+          "sha": "38712c90e33710ffbb70dae7f91f130115430155",
+          "size": 1826,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/talking-head-recut/SKILL.md",
+          "sha": "e34ff0de6c0afffe507a0be110b414909f8675c2",
+          "size": 65513,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/Caveat-400-latin.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/Caveat-400-latin.woff2",
+          "sha": "5a3423426fccb5d10e0a1cb1ba523e33b95c51bf",
+          "size": 74932,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/Caveat-700-latin.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/Caveat-700-latin.woff2",
+          "sha": "5a3423426fccb5d10e0a1cb1ba523e33b95c51bf",
+          "size": 74932,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/Inter-400-latin.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/Inter-400-latin.woff2",
+          "sha": "33002f12853a3d37d7b7eba39623fae3bca94a3b",
+          "size": 23692,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/Inter-700-latin.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/Inter-700-latin.woff2",
+          "sha": "12b51d7709cff88edbe49b94412d240b90126ee3",
+          "size": 24352,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/LXGWWenKaiTC-400-latin.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/LXGWWenKaiTC-400-latin.woff2",
+          "sha": "7a69197264f760a3b604bd5dc36200a7406e32b3",
+          "size": 19380,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fonts/Virgil.woff2",
+          "upstreamPath": "skills/talking-head-recut/assets/fonts/Virgil.woff2",
+          "sha": "cb222253f5e018cab62d6a05ad407faa1fdd408a",
+          "size": 61248,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/vendor/gsap.min.js",
+          "upstreamPath": "skills/talking-head-recut/assets/vendor/gsap.min.js",
+          "sha": "72c17a8309d252ac398de583319b4276d023317e",
+          "size": 72925,
+          "mode": "100644"
+        },
+        {
+          "path": "media-contract.test.mjs",
+          "upstreamPath": "skills/talking-head-recut/media-contract.test.mjs",
+          "sha": "2ce726ca290d6718d534e54b9dd8ec99e1b94d5a",
+          "size": 912,
+          "mode": "100644"
+        },
+        {
+          "path": "references/DESIGN_INDEX.md",
+          "upstreamPath": "skills/talking-head-recut/references/DESIGN_INDEX.md",
+          "sha": "393bbd1430d473311653c49a5efc0a173167e48d",
+          "size": 10171,
+          "mode": "100644"
+        },
+        {
+          "path": "references/frames/clean.html",
+          "upstreamPath": "skills/talking-head-recut/references/frames/clean.html",
+          "sha": "b87f3c9e1f1a0cdd83de2cb07d71625edcd96713",
+          "size": 2626,
+          "mode": "100644"
+        },
+        {
+          "path": "references/frames/hairline.html",
+          "upstreamPath": "skills/talking-head-recut/references/frames/hairline.html",
+          "sha": "ee831d2d6f4a62d17c729fb7c4e8746c9d0b61b4",
+          "size": 5921,
+          "mode": "100644"
+        },
+        {
+          "path": "references/frames/polaroid.html",
+          "upstreamPath": "skills/talking-head-recut/references/frames/polaroid.html",
+          "sha": "582c0475f0793164b6d2d3cd2bb481f85c40616a",
+          "size": 5349,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layouts/overlay.html",
+          "upstreamPath": "skills/talking-head-recut/references/layouts/overlay.html",
+          "sha": "6a5f0b24a49d69b5965fc73da0a36190165aadbc",
+          "size": 5463,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layouts/pip.html",
+          "upstreamPath": "skills/talking-head-recut/references/layouts/pip.html",
+          "sha": "ee1a30be4531605927bbf09871f94062d340fe03",
+          "size": 4650,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layouts/split.html",
+          "upstreamPath": "skills/talking-head-recut/references/layouts/split.html",
+          "sha": "a93719bf8251ab14a545fb36fff6d6fcf7a538ee",
+          "size": 3805,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layouts/stack.html",
+          "upstreamPath": "skills/talking-head-recut/references/layouts/stack.html",
+          "sha": "06e8b2316bd37a4ff241f6cb2cb5350f371b356e",
+          "size": 3458,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/academic.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/academic.html",
+          "sha": "71f91a0b384391114484154566e747004e12a176",
+          "size": 6043,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/audit.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/audit.html",
+          "sha": "13c090c58d9170d66a7a9a265dff5f4c654cf7c3",
+          "size": 6182,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/editorial.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/editorial.html",
+          "sha": "8652e88a36d46b11318c4f02f0b93f036698147d",
+          "size": 6586,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/geom.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/geom.html",
+          "sha": "b498b08be883ad07b4b639dd7835f65aff91fb51",
+          "size": 5776,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/minimal.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/minimal.html",
+          "sha": "25375498fe824a6cd9f722e3a591b4f1e9f6f784",
+          "size": 4142,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/spotlight.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/spotlight.html",
+          "sha": "4e00702550135ee2a56d166889033dd2007c9c8a",
+          "size": 4941,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/swiss.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/swiss.html",
+          "sha": "e8dd89a035a38e87fa8d68e641bf3cf750536899",
+          "size": 6053,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/terminal.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/terminal.html",
+          "sha": "e5b9f6130f294c2f4b692281541b700b70871764",
+          "size": 6957,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/whiteboard.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/whiteboard.html",
+          "sha": "90d6fb44c16d47db004fa47620bc5e344456a8db",
+          "size": 5829,
+          "mode": "100644"
+        },
+        {
+          "path": "references/styles/xhs.html",
+          "upstreamPath": "skills/talking-head-recut/references/styles/xhs.html",
+          "sha": "dd2deb5703363779e6ee22fbf4eb865f5468a40b",
+          "size": 7210,
           "mode": "100644"
         }
       ]
