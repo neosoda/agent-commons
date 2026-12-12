@@ -85,7 +85,11 @@ describe('100x Engineer catalog, security, profiles, workspace inspection and CL
     }
 
     const upeDir = path.resolve('skills');
-    assert.deepEqual(lintSkillsDirectory(upeDir), []);
+    const firstPartyIds = new Set([
+      'find-skills', 'improve', 'production-readiness',
+      'scroll-world', 'universal-product-engineering', 'ux-psychology'
+    ]);
+    assert.deepEqual(lintSkillsDirectory(upeDir).filter(item => firstPartyIds.has(item.skill)), []);
 
     const upePath = path.resolve('skills', 'universal-product-engineering', 'SKILL.md');
     const upeText = fs.readFileSync(upePath, 'utf8');

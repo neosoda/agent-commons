@@ -8,7 +8,7 @@ import { readPublicCatalog, type PublicSkill } from './public-catalog.js';
 import type { EnvironmentContext } from '../types.js';
 import { readBundledSkill } from './bundled-skills.js';
 
-const MAX_FILES = 150;
+const MAX_FILES = 400;
 const MAX_LIBRARY_FILES = 400;
 const MAX_LIBRARY_BYTES = 16 * 1024 * 1024;
 const fileLimit = (skill: PublicSkill): number => skill.entrypoint ? MAX_LIBRARY_FILES : MAX_FILES;
@@ -74,8 +74,8 @@ function receiptFiles(staging: string, id: string, files: InstallFile[]) {
     : { path: file.relativePath, gitBlobSha1: file.sha });
 }
 
-const MAX_FILE_BYTES = 1024 * 1024;
-const MAX_TOTAL_BYTES = 8 * 1024 * 1024;
+const MAX_FILE_BYTES = 2 * 1024 * 1024;
+const MAX_TOTAL_BYTES = 12 * 1024 * 1024;
 const MAX_TREE_ENTRIES = 20000;
 const RECEIPT_NAME = '.agent-commons-source.json';
 const SEGMENT = /^[A-Za-z0-9_. -]+$/;
