@@ -356,6 +356,68 @@
       ]
     },
     {
+      "id": "context-and-decisions",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/context-and-decisions",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/skills/context-and-decisions/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/context-and-decisions/LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/context-and-decisions/SKILL.md",
+          "sha": "552845e810fd290d712d5074b819bd510223e935",
+          "size": 8318,
+          "mode": "100644"
+        },
+        {
+          "path": "references/source.md",
+          "upstreamPath": "skills/context-and-decisions/references/source.md",
+          "sha": "70f18267c3d9f1a19191aaf6996ecede8ea4b85a",
+          "size": 770,
+          "mode": "100644"
+        },
+        {
+          "path": "templates/context.example.md",
+          "upstreamPath": "skills/context-and-decisions/templates/context.example.md",
+          "sha": "df22552b8f689a9d81e3ca93334ef8743c62b483",
+          "size": 1402,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "context-budget",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/context-budget",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/context-budget/SKILL.md",
+          "sha": "063e29a464e1f7461517569061d14bc31596f10d",
+          "size": 6225,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-skills",
       "repository": "https://github.com/vercel-labs/skills",
       "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
