@@ -1234,6 +1234,898 @@
       ]
     },
     {
+      "id": "anatomy",
+      "repository": "https://github.com/wheresryan22/anatomy",
+      "ref": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "path": ".",
+      "licenseEvidence": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "aa20733917ffc919b6b04834e6a6e22909df7c76",
+          "size": 1061,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "SKILL.md",
+          "sha": "36f22e400814d84e41fa6c0568928d9d5620c47a",
+          "size": 33589,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "agents/openai.yaml",
+          "sha": "dcdc373dcc77b738bfa9c014ba02b93c37dde3e3",
+          "size": 120,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/arcade-cabinet.css",
+          "upstreamPath": "examples/arcade-cabinet/arcade-cabinet.css",
+          "sha": "19a6f6c1dea0ba2628dfa574f691949e8d492d72",
+          "size": 3221,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/build.mjs",
+          "upstreamPath": "examples/arcade-cabinet/build.mjs",
+          "sha": "24cf9243387bc5e0cd455348a1731e3c791bcc5b",
+          "size": 51665,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/live.js",
+          "upstreamPath": "examples/arcade-cabinet/live.js",
+          "sha": "e3d624bd5322212aaf53808292f0ff2bf1c94f25",
+          "size": 21286,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/parts.mjs",
+          "upstreamPath": "examples/arcade-cabinet/parts.mjs",
+          "sha": "31e2975b45cdaddf62536525fa79f0d2ffbcdda7",
+          "size": 4296,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/screen.mjs",
+          "upstreamPath": "examples/arcade-cabinet/screen.mjs",
+          "sha": "84fcaa2e168f858e138452b88781110e3faa7ea7",
+          "size": 6701,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/arcade-cabinet/sheet.mjs",
+          "upstreamPath": "examples/arcade-cabinet/sheet.mjs",
+          "sha": "4720c26395f33b5f11ce8aff7db12e9daaeed267",
+          "size": 5525,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/desk-computer/build.mjs",
+          "upstreamPath": "examples/desk-computer/build.mjs",
+          "sha": "fda078c70a7fbd051936de53b4a4c6a75f277408",
+          "size": 23023,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/dial-indicator/build.mjs",
+          "upstreamPath": "examples/dial-indicator/build.mjs",
+          "sha": "286718a80bad64115bb227429492a1d91158d601",
+          "size": 14973,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/push-button/build.mjs",
+          "upstreamPath": "examples/push-button/build.mjs",
+          "sha": "bf8da36f1561ddecb77b7689afe18a0055f68408",
+          "size": 16283,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/push-button/sheet.mjs",
+          "upstreamPath": "examples/push-button/sheet.mjs",
+          "sha": "2f8ad61b909bb8400f56c3fcc6194b3084b8673c",
+          "size": 4050,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/raptor-engine/build.mjs",
+          "upstreamPath": "examples/raptor-engine/build.mjs",
+          "sha": "9abe804bc0bc090b1e9c30bdda34125d2973850b",
+          "size": 70875,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/raptor-engine/live.js",
+          "upstreamPath": "examples/raptor-engine/live.js",
+          "sha": "c3c6a53d1f57f8e3743fb78dc391c251e19f6660",
+          "size": 30752,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/raptor-engine/raptor.css",
+          "upstreamPath": "examples/raptor-engine/raptor.css",
+          "sha": "f8c2bc1df74b8f3394c16d6d541d448a949bd70e",
+          "size": 6792,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/raptor-engine/sheet.mjs",
+          "upstreamPath": "examples/raptor-engine/sheet.mjs",
+          "sha": "6fca642c638032ef03f9346614040f16e1345919",
+          "size": 6324,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/ripple-tank/build.mjs",
+          "upstreamPath": "examples/ripple-tank/build.mjs",
+          "sha": "6c1ea3ed7eb166436b333c3d86469d6399329cd2",
+          "size": 32062,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/ripple-tank/live.js",
+          "upstreamPath": "examples/ripple-tank/live.js",
+          "sha": "fed67e7db85c4e48ba03e38c60bd57d5dced1071",
+          "size": 21741,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/ripple-tank/model.mjs",
+          "upstreamPath": "examples/ripple-tank/model.mjs",
+          "sha": "88ffe7a6149dd2545113562c32b1163bb1cf3220",
+          "size": 5004,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/ripple-tank/ripple.css",
+          "upstreamPath": "examples/ripple-tank/ripple.css",
+          "sha": "fb93239af325bcdd4b21088f02d2060b9259a6d2",
+          "size": 1675,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/art.tsx",
+          "upstreamPath": "examples/spot-plate/art.tsx",
+          "sha": "fd87899c2420e10f7db11932d6cd206ec2d03504",
+          "size": 4491,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/drops.ts",
+          "upstreamPath": "examples/spot-plate/drops.ts",
+          "sha": "471e86a32aaaf8c3e1fdad009693adee1b89cead",
+          "size": 19131,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/fan.ts",
+          "upstreamPath": "examples/spot-plate/fan.ts",
+          "sha": "122065d0b1801950e6cd099f9346fe504c525d96",
+          "size": 2715,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/figure.tsx",
+          "upstreamPath": "examples/spot-plate/figure.tsx",
+          "sha": "858e99927d63c1f45416ea83eed719d66201c1b4",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/geometry.ts",
+          "upstreamPath": "examples/spot-plate/geometry.ts",
+          "sha": "9b8f969f98f3162cf31a7cccb6b5b5a874d826d6",
+          "size": 10962,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/live.tsx",
+          "upstreamPath": "examples/spot-plate/live.tsx",
+          "sha": "2d164fd2cec53733f7b50706ec072bb1aed9adf8",
+          "size": 11718,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/rig.ts",
+          "upstreamPath": "examples/spot-plate/rig.ts",
+          "sha": "fc6d2b9e06bce9de6f98880b5e403ee3dd92ca0a",
+          "size": 8160,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/spot-plate/spot-plate.css",
+          "upstreamPath": "examples/spot-plate/spot-plate.css",
+          "sha": "c372ac9e4b83fc7e6881c6cd9e42593777fb9923",
+          "size": 1518,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/art.tsx",
+          "upstreamPath": "examples/test-rig/art.tsx",
+          "sha": "f34ae4b8ec31680c672ea3bdef31181bc10b965d",
+          "size": 7372,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/figure.tsx",
+          "upstreamPath": "examples/test-rig/figure.tsx",
+          "sha": "6a064cc020e89aee205c38d777bfe72894174ce6",
+          "size": 850,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/geometry.ts",
+          "upstreamPath": "examples/test-rig/geometry.ts",
+          "sha": "12f841c5b7ff4bf2ba44c32d2ef71576f659085b",
+          "size": 13085,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/live.tsx",
+          "upstreamPath": "examples/test-rig/live.tsx",
+          "sha": "ffc09d313f498cf74a2a29995b1b9e3506628faa",
+          "size": 17463,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/pose.ts",
+          "upstreamPath": "examples/test-rig/pose.ts",
+          "sha": "58bf3032ddb57d28413d64a6daf3fecfa7c0eff7",
+          "size": 3894,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/rig.ts",
+          "upstreamPath": "examples/test-rig/rig.ts",
+          "sha": "74ecd022fc6103020f382f773b90054856353dac",
+          "size": 5604,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/stretch.css",
+          "upstreamPath": "examples/test-rig/stretch.css",
+          "sha": "60bb81bf9c814069cfe0afd928470c292e10c47a",
+          "size": 1210,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/test-rig/view.ts",
+          "upstreamPath": "examples/test-rig/view.ts",
+          "sha": "102b01429927db666ece42591ee1f7cd25eb909b",
+          "size": 3116,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/turning-dial/build.mjs",
+          "upstreamPath": "examples/turning-dial/build.mjs",
+          "sha": "9cf156888377f6ea9aad5e9c98c7f2517c8228aa",
+          "size": 32098,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/turning-dial/dial.css",
+          "upstreamPath": "examples/turning-dial/dial.css",
+          "sha": "1ecfc3a60808fd662779c4aaede9a27fccaea241",
+          "size": 509,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/turning-dial/live.js",
+          "upstreamPath": "examples/turning-dial/live.js",
+          "sha": "c33ba9231ff9111f478b6c3dc731b4859db22762",
+          "size": 12523,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/turning-dial/stress.mjs",
+          "upstreamPath": "examples/turning-dial/stress.mjs",
+          "sha": "0dadd6e5584785e6678ec0a80f7a42be18b50c06",
+          "size": 19414,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audit.mjs",
+          "upstreamPath": "kit/audit.mjs",
+          "sha": "7fc329342210e9130f3dcdac2537cb9022c36e56",
+          "size": 92618,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/canvas-painter.mjs",
+          "upstreamPath": "kit/canvas-painter.mjs",
+          "sha": "782c4b7ead22282b28dbad27bbc15a34e83ca5c3",
+          "size": 27535,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/gl-shared.mjs",
+          "upstreamPath": "kit/gl-shared.mjs",
+          "sha": "4d2a59f282646a062b7ad348519ed13c04dd7f3f",
+          "size": 8863,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/gl.mjs",
+          "upstreamPath": "kit/gl.mjs",
+          "sha": "2f3f0ae05021e9c7facf42e91d583c0998599367",
+          "size": 8763,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/iso-kit.mjs",
+          "upstreamPath": "kit/iso-kit.mjs",
+          "sha": "248ee01cc00dfaeee9d693f49f63e32913f03115",
+          "size": 35175,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/iso-kit.ts",
+          "upstreamPath": "kit/iso-kit.ts",
+          "sha": "232c8e85e5df251c6652d66448b6ba1d2da821a7",
+          "size": 38631,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/iso.css",
+          "upstreamPath": "kit/iso.css",
+          "sha": "aed9811eeee8f17491c7aa7e2c967dfa3d0af236",
+          "size": 7698,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/lathe.mjs",
+          "upstreamPath": "kit/lathe.mjs",
+          "sha": "b2fb74dfda69aa6296152d76ec70f314ce2955f1",
+          "size": 48028,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/pdf-button.mjs",
+          "upstreamPath": "kit/pdf-button.mjs",
+          "sha": "9bf5cc77a2a197b70e412af440000aa36aee9002",
+          "size": 1314,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/react/draw.tsx",
+          "upstreamPath": "kit/react/draw.tsx",
+          "sha": "108cbd405ba8405ee4d4de02d3661cc540656417",
+          "size": 6602,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/react/live.tsx",
+          "upstreamPath": "kit/react/live.tsx",
+          "sha": "58c5cf2491836405761edf93b4134f7c42c7ebb3",
+          "size": 4359,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tube.mjs",
+          "upstreamPath": "kit/tube.mjs",
+          "sha": "94d1c84a7b7a1d1b1000de9ae3c84f53d093901a",
+          "size": 14230,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/turn-audit.mjs",
+          "upstreamPath": "kit/turn-audit.mjs",
+          "sha": "8434d97676d0f0fc5538f23309b5b5635023856e",
+          "size": 57356,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/turn-build.mjs",
+          "upstreamPath": "kit/turn-build.mjs",
+          "sha": "70f2e2f3db70ee3d7c5664ab0674641f045bf11f",
+          "size": 65975,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/turn-fixed.mjs",
+          "upstreamPath": "kit/turn-fixed.mjs",
+          "sha": "c3c78f88032c7ec14743750c2b3525f90ea8347f",
+          "size": 147055,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/turn.mjs",
+          "upstreamPath": "kit/turn.mjs",
+          "sha": "c49fb4b6656b8456acf9e2998613a6d889cff5d7",
+          "size": 139815,
+          "mode": "100644"
+        },
+        {
+          "path": "references/3d.md",
+          "upstreamPath": "references/3d.md",
+          "sha": "e7cd7c69372ec1ee86cf04314233d536a38053ff",
+          "size": 44644,
+          "mode": "100644"
+        },
+        {
+          "path": "references/craft.md",
+          "upstreamPath": "references/craft.md",
+          "sha": "935fa6653cf0dab173055f8396a5a0ee73711e8c",
+          "size": 50299,
+          "mode": "100644"
+        },
+        {
+          "path": "references/kit.md",
+          "upstreamPath": "references/kit.md",
+          "sha": "fee710a6185cc2d9a67d68862a3f70d34e69b90f",
+          "size": 67873,
+          "mode": "100644"
+        },
+        {
+          "path": "references/motion.md",
+          "upstreamPath": "references/motion.md",
+          "sha": "2274ff6a232f197c32e2e9b77c5403db93deb3ea",
+          "size": 22611,
+          "mode": "100644"
+        },
+        {
+          "path": "references/print.md",
+          "upstreamPath": "references/print.md",
+          "sha": "ed403f13c3c5d249710fae3e380304fb0022d351",
+          "size": 7043,
+          "mode": "100644"
+        },
+        {
+          "path": "references/publish.md",
+          "upstreamPath": "references/publish.md",
+          "sha": "c8675ef7f03e2860a28c87d8025d449efd49b6ad",
+          "size": 4113,
+          "mode": "100644"
+        },
+        {
+          "path": "references/react.md",
+          "upstreamPath": "references/react.md",
+          "sha": "02bc04ead7b6d2dbe7b7318eac865614f9f85fe3",
+          "size": 3614,
+          "mode": "100644"
+        },
+        {
+          "path": "references/verify.md",
+          "upstreamPath": "references/verify.md",
+          "sha": "b2cdd2b77509d0557086f04e2cacfc349a029520",
+          "size": 43574,
+          "mode": "100644"
+        },
+        {
+          "path": "references/walkthrough.md",
+          "upstreamPath": "references/walkthrough.md",
+          "sha": "058a88296f22cf0c7c98f898486d54624e288c0b",
+          "size": 5276,
+          "mode": "100644"
+        },
+        {
+          "path": "references/webgl.md",
+          "upstreamPath": "references/webgl.md",
+          "sha": "e50eefe2af98e146cc4c027f884dbd380b9cf71e",
+          "size": 61104,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-affine-bounds.test.mjs",
+          "upstreamPath": "scripts/audit-affine-bounds.test.mjs",
+          "sha": "10d40a10ce8ac7acc1edaad7fac7ce1a6f2b7e97",
+          "size": 4175,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-cache.test.mjs",
+          "upstreamPath": "scripts/audit-cache.test.mjs",
+          "sha": "62488ab9597a19f8c4d377ccef4ec66c6a5f7c13",
+          "size": 1603,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-clearance-envelope.test.mjs",
+          "upstreamPath": "scripts/audit-clearance-envelope.test.mjs",
+          "sha": "5db50b0ef2faecd099578e70dc9a6bc81a908251",
+          "size": 2407,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-empty-clipping.test.mjs",
+          "upstreamPath": "scripts/audit-empty-clipping.test.mjs",
+          "sha": "bce28630bd64eb265bf0a418b7558f92d1a12741",
+          "size": 3936,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-order-convergence.test.mjs",
+          "upstreamPath": "scripts/audit-order-convergence.test.mjs",
+          "sha": "2bbcf6c8efbb28b83c2a3aace1855fadd9c41e7c",
+          "size": 2875,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-path-origin.test.mjs",
+          "upstreamPath": "scripts/audit-path-origin.test.mjs",
+          "sha": "aec7169b598fd72b6c94bcb99fad19c6d3df8312",
+          "size": 1594,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-profile.test.mjs",
+          "upstreamPath": "scripts/audit-profile.test.mjs",
+          "sha": "7543bd1c0efa9c65e548aca3f1cd97e69adabaa4",
+          "size": 2171,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-projection.test.mjs",
+          "upstreamPath": "scripts/audit-projection.test.mjs",
+          "sha": "bbe13afe99cd258cfe00e75638dedc6b817b8496",
+          "size": 1934,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-slide-clearance.test.mjs",
+          "upstreamPath": "scripts/audit-slide-clearance.test.mjs",
+          "sha": "a41b68059c70e0046fe707106867086b8d3c87b7",
+          "size": 2875,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-svg-attributes.test.mjs",
+          "upstreamPath": "scripts/audit-svg-attributes.test.mjs",
+          "sha": "168f3d91b33e15294164ddcabfe6ca5118d64925",
+          "size": 3484,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-taper.test.mjs",
+          "upstreamPath": "scripts/audit-taper.test.mjs",
+          "sha": "ee67ae23a3e8130b6765dc09035f286d9981514b",
+          "size": 1267,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-tube-support.test.mjs",
+          "upstreamPath": "scripts/audit-tube-support.test.mjs",
+          "sha": "c3d3f96951d4e300547fc52dc1101a41612e5b05",
+          "size": 2636,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/capture-current-geometry.test.mjs",
+          "upstreamPath": "scripts/capture-current-geometry.test.mjs",
+          "sha": "01537048a49000809b2e60751f5e53c4a219b9c1",
+          "size": 5109,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/capture-selector.test.mjs",
+          "upstreamPath": "scripts/capture-selector.test.mjs",
+          "sha": "089f02ef95b20a5399c7dea2ecc19aa3b0c0e297",
+          "size": 7665,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/capture.mjs",
+          "upstreamPath": "scripts/capture.mjs",
+          "sha": "715b644f657b4c6063ae20efff90f35d8cf58fa9",
+          "size": 15024,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/capture.test.mjs",
+          "upstreamPath": "scripts/capture.test.mjs",
+          "sha": "fc92ca89fc7f04a8fd1ba71f875af2155d05bf61",
+          "size": 3224,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/chrome-port.mjs",
+          "upstreamPath": "scripts/chrome-port.mjs",
+          "sha": "cb8e224f6cd3389499690ef8e6939895ae5268d2",
+          "size": 1083,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/chrome-startup.test.mjs",
+          "upstreamPath": "scripts/chrome-startup.test.mjs",
+          "sha": "ef9cb5ac3c4520d3ed22ea8225981dc1777269a7",
+          "size": 1838,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/curve-density.test.mjs",
+          "upstreamPath": "scripts/curve-density.test.mjs",
+          "sha": "73fe0da723aa3eebf3f32176948cb3e99103b539",
+          "size": 4196,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive-actions.test.mjs",
+          "upstreamPath": "scripts/drive-actions.test.mjs",
+          "sha": "253c4effc4bcd10c0d1f5c1ecc757206ceabce6d",
+          "size": 3061,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive-async-until.test.mjs",
+          "upstreamPath": "scripts/drive-async-until.test.mjs",
+          "sha": "932513b1f2d64befde3c5dd06bef27362aedf15b",
+          "size": 2743,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive-page-load.test.mjs",
+          "upstreamPath": "scripts/drive-page-load.test.mjs",
+          "sha": "efb3d819fbefcef0e2341205e0fe19a8145992d2",
+          "size": 1318,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive-turn-controller.test.mjs",
+          "upstreamPath": "scripts/drive-turn-controller.test.mjs",
+          "sha": "b5a7878ac97488b75847c3ee916db4554d4ed0b3",
+          "size": 2702,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive.mjs",
+          "upstreamPath": "scripts/drive.mjs",
+          "sha": "825e508407698fbe9e1b5017eb2ed619ce8072c9",
+          "size": 23905,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/drive.test.mjs",
+          "upstreamPath": "scripts/drive.test.mjs",
+          "sha": "676094c82ad94fbf619f3a6cb4dc0dd5d1383659",
+          "size": 3690,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/enter-key.test.mjs",
+          "upstreamPath": "scripts/enter-key.test.mjs",
+          "sha": "a0a32045c77b76fede14665289463a40112841c5",
+          "size": 2560,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fidelity-cut.test.mjs",
+          "upstreamPath": "scripts/fidelity-cut.test.mjs",
+          "sha": "c3bf289351031e5fd1a1ac060ba2daf26298c1c4",
+          "size": 4852,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fidelity-tube-coverage.test.mjs",
+          "upstreamPath": "scripts/fidelity-tube-coverage.test.mjs",
+          "sha": "71cc379126bf83729e654a2b3cec607f0d21bf21",
+          "size": 3223,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fingerprint.mjs",
+          "upstreamPath": "scripts/fingerprint.mjs",
+          "sha": "a641496ced59214665807a96b6293e6021a97876",
+          "size": 1241,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/inline-kit.mjs",
+          "upstreamPath": "scripts/inline-kit.mjs",
+          "sha": "acabd3fd4c5a21d2c93761ed3565a54651ea36f6",
+          "size": 648,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/line-ends.mjs",
+          "upstreamPath": "scripts/line-ends.mjs",
+          "sha": "50c42c1c871cf54d9dbc1731ab8595d47793cd61",
+          "size": 16206,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines-arcs.test.mjs",
+          "upstreamPath": "scripts/lines-arcs.test.mjs",
+          "sha": "1092519d603990fa106c045796669e14dbdf0766",
+          "size": 2059,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines-bezier.test.mjs",
+          "upstreamPath": "scripts/lines-bezier.test.mjs",
+          "sha": "55ff5830705d2fa004e91df592b8656456450d49",
+          "size": 1769,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines-round.test.mjs",
+          "upstreamPath": "scripts/lines-round.test.mjs",
+          "sha": "d451a5fbcdd0daf98ef2d01e1c1165d6775da4de",
+          "size": 2458,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines-rounded-rect.test.mjs",
+          "upstreamPath": "scripts/lines-rounded-rect.test.mjs",
+          "sha": "7fd1df4203e23b3ea972f4388f3e9898510133e0",
+          "size": 2527,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines.mjs",
+          "upstreamPath": "scripts/lines.mjs",
+          "sha": "c95e143d7d8f494adcc3c03880be6f29d2395ace",
+          "size": 1700,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lines.test.mjs",
+          "upstreamPath": "scripts/lines.test.mjs",
+          "sha": "934529ddb7894636945c3d0ab918d4dfb812410a",
+          "size": 1537,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/navigation.test.mjs",
+          "upstreamPath": "scripts/navigation.test.mjs",
+          "sha": "506f04386f6d9619a052b62ae140084cd9d4ea32",
+          "size": 2255,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/orbit-sampling.test.mjs",
+          "upstreamPath": "scripts/orbit-sampling.test.mjs",
+          "sha": "33af2cd9b50690a2fc3f9f83ec7f63877d6b44a3",
+          "size": 2810,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/print-sheet.mjs",
+          "upstreamPath": "scripts/print-sheet.mjs",
+          "sha": "970fa670b3464931218697298d0ab642fba11d7c",
+          "size": 29023,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/print-sheet.test.mjs",
+          "upstreamPath": "scripts/print-sheet.test.mjs",
+          "sha": "d3abdb2392cbab7a38802f25e132d79e4e23a13a",
+          "size": 6734,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/print.mjs",
+          "upstreamPath": "scripts/print.mjs",
+          "sha": "bc2c3558cccfdf80590e9d97dc31d04c9e250cec",
+          "size": 14801,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/publish.mjs",
+          "upstreamPath": "scripts/publish.mjs",
+          "sha": "257c0f5295ac49d92e6a87816242ff1a38da8271",
+          "size": 20276,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/publish.test.mjs",
+          "upstreamPath": "scripts/publish.test.mjs",
+          "sha": "10a1cf6df5057a6510bb32b28b4fe96270775adb",
+          "size": 7780,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/react-dots-opacity.test.mjs",
+          "upstreamPath": "scripts/react-dots-opacity.test.mjs",
+          "sha": "2761a6bbc5a090d155cccec7787693f4fbe3f49d",
+          "size": 2817,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/react-readout-first-write.test.mjs",
+          "upstreamPath": "scripts/react-readout-first-write.test.mjs",
+          "sha": "7b890905fe13268c2c4d540d66d24277e95c5e98",
+          "size": 3846,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/react-readout-target.test.mjs",
+          "upstreamPath": "scripts/react-readout-target.test.mjs",
+          "sha": "757a2b70b57b9f37506ad5aff7faeac08e34efac",
+          "size": 4657,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/react-solid-seamless.test.mjs",
+          "upstreamPath": "scripts/react-solid-seamless.test.mjs",
+          "sha": "b99d16ec4bdd8f9f70e1da3486dc3a9ace883596",
+          "size": 2752,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/react-visibility-target.test.mjs",
+          "upstreamPath": "scripts/react-visibility-target.test.mjs",
+          "sha": "3a4793b065dd7f377b4bfd661ae53a0c59539381",
+          "size": 3844,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/session.mjs",
+          "upstreamPath": "scripts/session.mjs",
+          "sha": "014803d5518a906526cc4c2b857b56556a15e2e3",
+          "size": 4834,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/session.test.mjs",
+          "upstreamPath": "scripts/session.test.mjs",
+          "sha": "ebb10dccd16a5ce9894e6c888468b194b0ffaaf9",
+          "size": 2663,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-audit-samples.test.mjs",
+          "upstreamPath": "scripts/turn-audit-samples.test.mjs",
+          "sha": "52c2cc311f08b33dfbe3365d233c9861c2b7affc",
+          "size": 1370,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-bench.mjs",
+          "upstreamPath": "scripts/turn-bench.mjs",
+          "sha": "cfe425a9c840221effafc45b6aff0cec69e01e60",
+          "size": 3863,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-check.mjs",
+          "upstreamPath": "scripts/turn-check.mjs",
+          "sha": "a3a84bce961757ac3ee31ae65b0f219cb765b572",
+          "size": 38355,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-convex-check.test.mjs",
+          "upstreamPath": "scripts/turn-convex-check.test.mjs",
+          "sha": "c2329bac7bced13da1447b125f43e5506a5ea691",
+          "size": 1875,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-fidelity.mjs",
+          "upstreamPath": "scripts/turn-fidelity.mjs",
+          "sha": "fc4991715cbbaeb6bc138cd0452d91ac5e0404ef",
+          "size": 20340,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-group-reference.test.mjs",
+          "upstreamPath": "scripts/turn-group-reference.test.mjs",
+          "sha": "4f3ca632f9b389ee9eb9ff0d5a8928900051333f",
+          "size": 2174,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-rounded-polygon.test.mjs",
+          "upstreamPath": "scripts/turn-rounded-polygon.test.mjs",
+          "sha": "66ea360d874d510d1b42757fc85d4770b55b111a",
+          "size": 1533,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/turn-split-owner.test.mjs",
+          "upstreamPath": "scripts/turn-split-owner.test.mjs",
+          "sha": "3b4697bc9e09e607b26ca77c41fe836247a82056",
+          "size": 3411,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "animate",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -2683,6 +3575,793 @@
           "upstreamPath": "skills/choreograph/SKILL.md",
           "sha": "965f7b1ee991adbbc301401cf2f6f6890b247572",
           "size": 15666,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "claude-seo",
+      "repository": "https://github.com/AgricIDaniel/claude-seo",
+      "ref": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+      "path": ".",
+      "licenseEvidence": "https://github.com/AgricIDaniel/claude-seo/blob/5d7d85ef32ade08dd4265cb678af8357ca6e6098/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "94fac7465f1e76414fc59f9fd97cdfd2105e030d",
+          "size": 1069,
+          "mode": "100644"
+        },
+        {
+          "path": "data/google-updates.json",
+          "upstreamPath": "data/google-updates.json",
+          "sha": "f330030bd0ace3c9466d07897f4322bfa239e28d",
+          "size": 31602,
+          "mode": "100644"
+        },
+        {
+          "path": "schema/templates.json",
+          "upstreamPath": "schema/templates.json",
+          "sha": "5b831fee55e30539037fd6a9a93c54838b90225f",
+          "size": 9737,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/LICENSE.txt",
+          "upstreamPath": "skills/seo-agentic/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/SKILL.md",
+          "upstreamPath": "skills/seo-agentic/SKILL.md",
+          "sha": "3cddb2f33129040036663fddf62b274d84390da7",
+          "size": 11969,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/access-policy.md",
+          "upstreamPath": "skills/seo-agentic/references/access-policy.md",
+          "sha": "5f53f499c2c79e899a951ac2fafe4a8c2fa61cfc",
+          "size": 6880,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/agent-friendly-pages.md",
+          "upstreamPath": "skills/seo-agentic/references/agent-friendly-pages.md",
+          "sha": "01f8bcbff9ce697ed618ab1ec8b0b4a10610171f",
+          "size": 5637,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/discovery-and-markdown.md",
+          "upstreamPath": "skills/seo-agentic/references/discovery-and-markdown.md",
+          "sha": "742c149b67f95de188a10ef07a805ab6bedfbdbb",
+          "size": 6564,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/lighthouse-agentic-category.md",
+          "upstreamPath": "skills/seo-agentic/references/lighthouse-agentic-category.md",
+          "sha": "927b39190af168498705641c21b801ddb8b5e03e",
+          "size": 6485,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/vendor-matrix.md",
+          "upstreamPath": "skills/seo-agentic/references/vendor-matrix.md",
+          "sha": "bead810b07164d63d47b4a2e3c1e83f5ebd26e6a",
+          "size": 5104,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-agentic/references/webmcp.md",
+          "upstreamPath": "skills/seo-agentic/references/webmcp.md",
+          "sha": "4e80c7b873a7f6c37aaebdd1b4bb5d0bc27a4e96",
+          "size": 6244,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-audit/LICENSE.txt",
+          "upstreamPath": "skills/seo-audit/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-audit/SKILL.md",
+          "upstreamPath": "skills/seo-audit/SKILL.md",
+          "sha": "8b986981fba69cb37da13bba3b4ec55868a36e9f",
+          "size": 11994,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-backlinks/LICENSE.txt",
+          "upstreamPath": "skills/seo-backlinks/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-backlinks/SKILL.md",
+          "upstreamPath": "skills/seo-backlinks/SKILL.md",
+          "sha": "06ea3020514c47fcafdb74d4dbd5713b76d4e888",
+          "size": 17036,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-cluster/SKILL.md",
+          "upstreamPath": "skills/seo-cluster/SKILL.md",
+          "sha": "0ec5bc0df0e9577cdf308ce42f43e5608fce580f",
+          "size": 14499,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-cluster/references/execution-workflow.md",
+          "upstreamPath": "skills/seo-cluster/references/execution-workflow.md",
+          "sha": "c98382fce3d11735fdff6cabf7c65850baeeecb9",
+          "size": 6455,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-cluster/references/hub-spoke-architecture.md",
+          "upstreamPath": "skills/seo-cluster/references/hub-spoke-architecture.md",
+          "sha": "adb07664f7eca7c60a837fce3cd2da1c450c656e",
+          "size": 6291,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-cluster/references/serp-overlap-methodology.md",
+          "upstreamPath": "skills/seo-cluster/references/serp-overlap-methodology.md",
+          "sha": "1c023225a6bafbd4ab68e64ea56bf0e3ebc0f6c7",
+          "size": 4514,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-cluster/templates/cluster-map.html",
+          "upstreamPath": "skills/seo-cluster/templates/cluster-map.html",
+          "sha": "ea142d9a1ae2cbbe9024fd212f2c0155f34ca3b2",
+          "size": 19577,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-competitor-pages/LICENSE.txt",
+          "upstreamPath": "skills/seo-competitor-pages/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-competitor-pages/SKILL.md",
+          "upstreamPath": "skills/seo-competitor-pages/SKILL.md",
+          "sha": "2a5a2a6605d7cd7f215a838a381a3a48a5d24121",
+          "size": 8065,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content-brief/LICENSE.txt",
+          "upstreamPath": "skills/seo-content-brief/LICENSE.txt",
+          "sha": "caa05229439bdb6871543cbad7651a438c4ab9f6",
+          "size": 147,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content-brief/SKILL.md",
+          "upstreamPath": "skills/seo-content-brief/SKILL.md",
+          "sha": "cbd5229371454bf0d61eef7d53ef480bfa259839",
+          "size": 11134,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content-brief/references/excluded-domains.md",
+          "upstreamPath": "skills/seo-content-brief/references/excluded-domains.md",
+          "sha": "1a120ef736ddaa9c62134cf847a2e679b21c8795",
+          "size": 2881,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content-brief/references/keyword-density.md",
+          "upstreamPath": "skills/seo-content-brief/references/keyword-density.md",
+          "sha": "ea759f2247ad8c43fc1ac2361e1f77532dd1a950",
+          "size": 3448,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content-brief/references/page-type-templates.md",
+          "upstreamPath": "skills/seo-content-brief/references/page-type-templates.md",
+          "sha": "ca7b9d5f498a9994f0ffbd4477c80c46c09bfb4c",
+          "size": 7174,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content/LICENSE.txt",
+          "upstreamPath": "skills/seo-content/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-content/SKILL.md",
+          "upstreamPath": "skills/seo-content/SKILL.md",
+          "sha": "f8fcf57fff7463a009f91f25894b3a8c1537938d",
+          "size": 13886,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-drift/SKILL.md",
+          "upstreamPath": "skills/seo-drift/SKILL.md",
+          "sha": "14a7f7c3da33cff8cac8605a0ccc7e69541fed17",
+          "size": 7766,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-drift/references/comparison-rules.md",
+          "upstreamPath": "skills/seo-drift/references/comparison-rules.md",
+          "sha": "86050277ba835606877fa51b5207e168b567af71",
+          "size": 5953,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-ecommerce/SKILL.md",
+          "upstreamPath": "skills/seo-ecommerce/SKILL.md",
+          "sha": "250ed2b73a16cd23095104caf8404b7f378eb5d0",
+          "size": 15738,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-ecommerce/references/marketplace-endpoints.md",
+          "upstreamPath": "skills/seo-ecommerce/references/marketplace-endpoints.md",
+          "sha": "4e60541931addde561ab61aa53de2006a929c641",
+          "size": 4020,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-ecommerce/references/ucp-universal-commerce-protocol.md",
+          "upstreamPath": "skills/seo-ecommerce/references/ucp-universal-commerce-protocol.md",
+          "sha": "90649460fdc123d2ee8abe49c9a4791d94b2382d",
+          "size": 8272,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-geo/LICENSE.txt",
+          "upstreamPath": "skills/seo-geo/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-geo/SKILL.md",
+          "upstreamPath": "skills/seo-geo/SKILL.md",
+          "sha": "b414ccbd947c1f025ae8f1413f39b8b8e79b2292",
+          "size": 23064,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-geo/references/google-ai-optimization-guide.md",
+          "upstreamPath": "skills/seo-geo/references/google-ai-optimization-guide.md",
+          "sha": "d1dbc6c418feb03ed4645f66cc3cf3cfa6ecaa2d",
+          "size": 7224,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-geo/references/llmstxt-evidence.md",
+          "upstreamPath": "skills/seo-geo/references/llmstxt-evidence.md",
+          "sha": "9fa64696e628655ce606936eee3a52ceba2f8810",
+          "size": 3308,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/LICENSE.txt",
+          "upstreamPath": "skills/seo-google/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/SKILL.md",
+          "upstreamPath": "skills/seo-google/SKILL.md",
+          "sha": "69d9cddcff74458a1e37286acde89ee83193bf92",
+          "size": 18774,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/assets/templates/cwv-audit-report.md",
+          "upstreamPath": "skills/seo-google/assets/templates/cwv-audit-report.md",
+          "sha": "0e978893893238602e8632c43895b8876a05e526",
+          "size": 1587,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/assets/templates/gsc-performance-report.md",
+          "upstreamPath": "skills/seo-google/assets/templates/gsc-performance-report.md",
+          "sha": "da1f5fff8a3499b4c2e767066eb03d0286cf20b0",
+          "size": 1441,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/assets/templates/indexation-status-report.md",
+          "upstreamPath": "skills/seo-google/assets/templates/indexation-status-report.md",
+          "sha": "c7d2ec09fcc29777293c89b64dacd502fe3211e7",
+          "size": 1126,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/auth-setup.md",
+          "upstreamPath": "skills/seo-google/references/auth-setup.md",
+          "sha": "4f9b06ada18cc4921e3993abc21cfa1b127dd02b",
+          "size": 8225,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/crux-history-api.md",
+          "upstreamPath": "skills/seo-google/references/crux-history-api.md",
+          "sha": "420a1580c098c18aa0f7437fee427ee5177bd311",
+          "size": 2028,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/dma-consent-mode-v2.md",
+          "upstreamPath": "skills/seo-google/references/dma-consent-mode-v2.md",
+          "sha": "6f6a999a5db74323aa4d491b9fdcf4e742868ba9",
+          "size": 3119,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/ga4-data-api.md",
+          "upstreamPath": "skills/seo-google/references/ga4-data-api.md",
+          "sha": "870a9afd4eb395dedc3e3ef7d0ef7e302bb3a23c",
+          "size": 5364,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/indexing-api.md",
+          "upstreamPath": "skills/seo-google/references/indexing-api.md",
+          "sha": "2c95f291bf4ee9c76fb8f4ddcaafae01e0856f59",
+          "size": 3660,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/keyword-planner-api.md",
+          "upstreamPath": "skills/seo-google/references/keyword-planner-api.md",
+          "sha": "d18bf240d834fdca09c42140bf72d030937122ad",
+          "size": 2489,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/nlp-api.md",
+          "upstreamPath": "skills/seo-google/references/nlp-api.md",
+          "sha": "87c1f9ee7c318a4d5c05c2b63ec51fc88ab79a6c",
+          "size": 2763,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/pagespeed-crux-api.md",
+          "upstreamPath": "skills/seo-google/references/pagespeed-crux-api.md",
+          "sha": "61e38baa90c06bae17707776dd8a24821ab08344",
+          "size": 5208,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/rate-limits-quotas.md",
+          "upstreamPath": "skills/seo-google/references/rate-limits-quotas.md",
+          "sha": "dc6b6da416a45087aa812fc6d4d55ade3b98f26f",
+          "size": 3379,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/search-console-api.md",
+          "upstreamPath": "skills/seo-google/references/search-console-api.md",
+          "sha": "7c8ac00d9c1510751e019f2453a62e51e2d9882e",
+          "size": 5657,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/supplementary-apis.md",
+          "upstreamPath": "skills/seo-google/references/supplementary-apis.md",
+          "sha": "2662f4b3b9f866df3fab9a0cd21c8661553e0b09",
+          "size": 2812,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-google/references/youtube-api.md",
+          "upstreamPath": "skills/seo-google/references/youtube-api.md",
+          "sha": "20381d8ecccc66104c72862d5cd074c63765927c",
+          "size": 1595,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/LICENSE.txt",
+          "upstreamPath": "skills/seo-hreflang/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/SKILL.md",
+          "upstreamPath": "skills/seo-hreflang/SKILL.md",
+          "sha": "ae9905d0561657a3fd4a6657fb7f965e5affd3e8",
+          "size": 14213,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/references/content-parity.md",
+          "upstreamPath": "skills/seo-hreflang/references/content-parity.md",
+          "sha": "189dcf4af5e4cad0e5b8c034a3887153f31ef39e",
+          "size": 4126,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/references/cultural-profiles.md",
+          "upstreamPath": "skills/seo-hreflang/references/cultural-profiles.md",
+          "sha": "361e4809c1ba38974c37fb4dc5d48fc3c4903d2d",
+          "size": 4942,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/references/locale-formats.md",
+          "upstreamPath": "skills/seo-hreflang/references/locale-formats.md",
+          "sha": "6bfb511aeb150945743a91217020eaff08c2248f",
+          "size": 3521,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-hreflang/references/machine-translation-qa.md",
+          "upstreamPath": "skills/seo-hreflang/references/machine-translation-qa.md",
+          "sha": "22087066cdc0c909ff30022f6aa58e8e2242c9a7",
+          "size": 3516,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-images/LICENSE.txt",
+          "upstreamPath": "skills/seo-images/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-images/SKILL.md",
+          "upstreamPath": "skills/seo-images/SKILL.md",
+          "sha": "cfb63a04dd4bb7b6be4e2094e5f2e4dc66db770b",
+          "size": 18994,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-local/LICENSE.txt",
+          "upstreamPath": "skills/seo-local/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-local/SKILL.md",
+          "upstreamPath": "skills/seo-local/SKILL.md",
+          "sha": "e86197de45ff2e997f045fabadb71d548e9606f2",
+          "size": 18562,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-maps/LICENSE.txt",
+          "upstreamPath": "skills/seo-maps/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-maps/SKILL.md",
+          "upstreamPath": "skills/seo-maps/SKILL.md",
+          "sha": "f532b2924acc0705e57d2d54dcceb3654233d887",
+          "size": 13157,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-page/LICENSE.txt",
+          "upstreamPath": "skills/seo-page/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-page/SKILL.md",
+          "upstreamPath": "skills/seo-page/SKILL.md",
+          "sha": "d3301fb2305345cc63608b243bf448348399c92c",
+          "size": 9070,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/LICENSE.txt",
+          "upstreamPath": "skills/seo-plan/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/SKILL.md",
+          "upstreamPath": "skills/seo-plan/SKILL.md",
+          "sha": "23b25b3d1cabd1a93efab5ea271d79112008adee",
+          "size": 4770,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/agency.md",
+          "upstreamPath": "skills/seo-plan/assets/agency.md",
+          "sha": "6d236edc76213dc8d2a41e5e4841de2761d92253",
+          "size": 4522,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/ecommerce.md",
+          "upstreamPath": "skills/seo-plan/assets/ecommerce.md",
+          "sha": "fbcf00114f8c0e44c410cb375bafe0c543a2cab4",
+          "size": 4940,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/generic.md",
+          "upstreamPath": "skills/seo-plan/assets/generic.md",
+          "sha": "8ca27708830eee7b26e16be8c9e9373339e8e213",
+          "size": 4280,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/local-service.md",
+          "upstreamPath": "skills/seo-plan/assets/local-service.md",
+          "sha": "a2c86b166f5d9474172a35111716a3728e8bede5",
+          "size": 5567,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/publisher.md",
+          "upstreamPath": "skills/seo-plan/assets/publisher.md",
+          "sha": "4cc7598da5a60b58b16c08279b65b59b0b99b2f2",
+          "size": 4773,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-plan/assets/saas.md",
+          "upstreamPath": "skills/seo-plan/assets/saas.md",
+          "sha": "a7572f8c181c2f93af703c8a0e508a55f8b4fd2d",
+          "size": 4550,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-programmatic/LICENSE.txt",
+          "upstreamPath": "skills/seo-programmatic/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-programmatic/SKILL.md",
+          "upstreamPath": "skills/seo-programmatic/SKILL.md",
+          "sha": "9fba229ac039247150da4ed79d761d177c466c92",
+          "size": 10111,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-schema/LICENSE.txt",
+          "upstreamPath": "skills/seo-schema/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-schema/SKILL.md",
+          "upstreamPath": "skills/seo-schema/SKILL.md",
+          "sha": "bda6d283107ad1bfa5b5a6bebeb389b0c764f07f",
+          "size": 7942,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-schema/references/deprecated-types-2024-2026.md",
+          "upstreamPath": "skills/seo-schema/references/deprecated-types-2024-2026.md",
+          "sha": "314c345b5a1824aa31bbdf8d8508e38decb71bd0",
+          "size": 5105,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sitemap/LICENSE.txt",
+          "upstreamPath": "skills/seo-sitemap/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sitemap/SKILL.md",
+          "upstreamPath": "skills/seo-sitemap/SKILL.md",
+          "sha": "c824767fe29ee78e89353e2f6087ded9af743569",
+          "size": 8934,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sxo/SKILL.md",
+          "upstreamPath": "skills/seo-sxo/SKILL.md",
+          "sha": "6c3c225dffcaac79e334c4d2ea7232d01359ef39",
+          "size": 10998,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sxo/references/page-type-taxonomy.md",
+          "upstreamPath": "skills/seo-sxo/references/page-type-taxonomy.md",
+          "sha": "5838255199fba6df0fb08d76b83c7d7ea112560d",
+          "size": 7382,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sxo/references/persona-scoring.md",
+          "upstreamPath": "skills/seo-sxo/references/persona-scoring.md",
+          "sha": "90f352ee9bd1affac3eef0b0150d127009c6cbda",
+          "size": 6353,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sxo/references/user-story-framework.md",
+          "upstreamPath": "skills/seo-sxo/references/user-story-framework.md",
+          "sha": "a7c0b63b2dbb662f788b313e5d3dbe7d4bf3610a",
+          "size": 5694,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-sxo/references/wireframe-templates.md",
+          "upstreamPath": "skills/seo-sxo/references/wireframe-templates.md",
+          "sha": "eb87d75dd256b1633911c205d64edc2f528eb067",
+          "size": 6490,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-technical/LICENSE.txt",
+          "upstreamPath": "skills/seo-technical/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-technical/SKILL.md",
+          "upstreamPath": "skills/seo-technical/SKILL.md",
+          "sha": "b9f8b6bde56385967b2bd3eaa21370512b3e09d5",
+          "size": 21422,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo-technical/references/stack-cve-exposure.md",
+          "upstreamPath": "skills/seo-technical/references/stack-cve-exposure.md",
+          "sha": "e11436dfea2de473926d027f33082a986de60536",
+          "size": 5338,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/LICENSE.txt",
+          "upstreamPath": "skills/seo/LICENSE.txt",
+          "sha": "7b87d4d489c81a2b7378ffcb177d209770cfb66e",
+          "size": 143,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/SKILL.md",
+          "upstreamPath": "skills/seo/SKILL.md",
+          "sha": "55a7f85380b97f0e49ebc0623547e367ff76d7fe",
+          "size": 22212,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/backlink-quality.md",
+          "upstreamPath": "skills/seo/references/backlink-quality.md",
+          "sha": "d5fdb070673f8e28b75a47714bbdfccb56730cfe",
+          "size": 3491,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/cwv-thresholds.md",
+          "upstreamPath": "skills/seo/references/cwv-thresholds.md",
+          "sha": "a48216c7c8eecf13684b3cbad52fcfe87acea364",
+          "size": 7914,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/eeat-framework.md",
+          "upstreamPath": "skills/seo/references/eeat-framework.md",
+          "sha": "5ab7bfb12852683ff282dd2c23de49f8559f3318",
+          "size": 7400,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/eeat-scoring-guide.md",
+          "upstreamPath": "skills/seo/references/eeat-scoring-guide.md",
+          "sha": "b1e68d37376d301d45acd6e031ab1ab89e5c9b59",
+          "size": 1519,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/free-backlink-sources.md",
+          "upstreamPath": "skills/seo/references/free-backlink-sources.md",
+          "sha": "03307159288d8615b7878ae0cfdf6026206c7298",
+          "size": 6868,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/local-schema-multilocation.md",
+          "upstreamPath": "skills/seo/references/local-schema-multilocation.md",
+          "sha": "db406f9f54e1a2b79d6e78ea39ec7ac2ba77d83c",
+          "size": 1466,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/local-schema-types.md",
+          "upstreamPath": "skills/seo/references/local-schema-types.md",
+          "sha": "dbeeb63be13f8eca95e66447e0e8587d1559349b",
+          "size": 8214,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/local-search-behavior.md",
+          "upstreamPath": "skills/seo/references/local-search-behavior.md",
+          "sha": "2360a5749d90bbd8859fcfe5135c698c9e3f1047",
+          "size": 2874,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/local-seo-signals.md",
+          "upstreamPath": "skills/seo/references/local-seo-signals.md",
+          "sha": "994b16afc39729fda788ee989d517b7bfdfca81e",
+          "size": 7935,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/maps-api-endpoints.md",
+          "upstreamPath": "skills/seo/references/maps-api-endpoints.md",
+          "sha": "4a1916564efb468627dd94196c87b736ca03f10d",
+          "size": 6451,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/maps-free-apis.md",
+          "upstreamPath": "skills/seo/references/maps-free-apis.md",
+          "sha": "e58f81d37af5ef02a8695adfd6083a4ab223573e",
+          "size": 6191,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/maps-gbp-checklist.md",
+          "upstreamPath": "skills/seo/references/maps-gbp-checklist.md",
+          "sha": "0911608d6b488e30bede16c24394cb6a63e57663",
+          "size": 6695,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/maps-geo-grid.md",
+          "upstreamPath": "skills/seo/references/maps-geo-grid.md",
+          "sha": "52f977624971a90c77773596b358d0d6de9c39c4",
+          "size": 4454,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/quality-gates.md",
+          "upstreamPath": "skills/seo/references/quality-gates.md",
+          "sha": "e0af3c2c14b3d67505998df8a36ef35322c8b8d2",
+          "size": 6170,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/schema-types.md",
+          "upstreamPath": "skills/seo/references/schema-types.md",
+          "sha": "b2e4d699663b6e29e3dbdafecaf77e6bc6aed96b",
+          "size": 9459,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/thinking-framework-validate-act.md",
+          "upstreamPath": "skills/seo/references/thinking-framework-validate-act.md",
+          "sha": "690633a2baddbe15840907f91ebd599ea976d6d6",
+          "size": 3084,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/seo/references/thinking-framework.md",
+          "upstreamPath": "skills/seo/references/thinking-framework.md",
+          "sha": "560246b75282fbbdb1bfc356da18e82ba97dc03d",
+          "size": 6778,
           "mode": "100644"
         }
       ]
@@ -11785,6 +13464,380 @@
       ]
     },
     {
+      "id": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "ref": "63469aab280ac4e0829ef97f85f7a224c85569ca",
+      "path": ".agents/skills/impeccable",
+      "licenseEvidence": "https://github.com/pbakaus/impeccable/blob/63469aab280ac4e0829ef97f85f7a224c85569ca/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+          "size": 10766,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".agents/skills/impeccable/SKILL.md",
+          "sha": "082a05163636913a90babf6d3570075bcb0431a7",
+          "size": 12833,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/adapt.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/adapt.md",
+          "sha": "3719b7fd242d1a152c94975bce5a0dca6a964986",
+          "size": 11375,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/adapt.native.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/adapt.native.md",
+          "sha": "435c40a6f416809d88cef92c09f0331c65fddec8",
+          "size": 3910,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/android.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/android.md",
+          "sha": "32a5cf7ccfd78afe659f10f80cca6bbb3ef7de69",
+          "size": 4203,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/animate.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/animate.md",
+          "sha": "67b29b17ec283febad6d0f2930c180844072c4fe",
+          "size": 8753,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/audit.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/audit.md",
+          "sha": "7907745231b60dceadeac838761787a69d5f0008",
+          "size": 12607,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/audit.native.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/audit.native.md",
+          "sha": "ae5aaed56aac81219bdd82a3a61b67f798017245",
+          "size": 9235,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/bolder.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/bolder.md",
+          "sha": "c11a146b502cb46f6d5ad3f11ba0f6ff75c0e4d7",
+          "size": 3566,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/clarify.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/clarify.md",
+          "sha": "4506a31c95e02b2ad918367a0ef4461643d51532",
+          "size": 4590,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/colorize.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/colorize.md",
+          "sha": "02fa661efac9229d6e869a20ef8ee928d4b986a0",
+          "size": 4537,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/component-review.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/component-review.md",
+          "sha": "a3c35c92999ecde66f53c96fb287d8adaa0e17f3",
+          "size": 8017,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/craft-floor.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/craft-floor.md",
+          "sha": "53e42cc76b6c7d7df7a524f550802296294c669e",
+          "size": 5765,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/craft.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/craft.md",
+          "sha": "dbbc9402c07cdab21f2b6eb69279b8435fecfd7f",
+          "size": 555,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/critique-rubric.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/critique-rubric.md",
+          "sha": "525c60a3ba8b3edbcbcf1fb0de1104eb8168d2cf",
+          "size": 19937,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/critique.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/critique.md",
+          "sha": "df8d33192130e11e2abfe627861912950a6d102d",
+          "size": 32712,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/degraded/asset-producer.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/degraded/asset-producer.md",
+          "sha": "a7c26afe2ceba0cbcfb7c7092e183b26f0b6af81",
+          "size": 8630,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/degraded/documenter.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/degraded/documenter.md",
+          "sha": "2090bd8b11bd51abd6fa37846404986fc886a1d4",
+          "size": 3834,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/degraded/finish-reviewer.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/degraded/finish-reviewer.md",
+          "sha": "ebe8cd18263e3acd8de640081ef444f682504ca7",
+          "size": 16751,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/degraded/manual-edit-applier.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/degraded/manual-edit-applier.md",
+          "sha": "7f2bdb65d1c708e32c56b6dd3c2695208692a901",
+          "size": 7685,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/degraded/motion-reviewer.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/degraded/motion-reviewer.md",
+          "sha": "422b5c0b7effd6ad285a3404989dc907ca4a519c",
+          "size": 6666,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/delight.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/delight.md",
+          "sha": "60a8e83ee48d50901acfa886d3ec4bc72b40ec6f",
+          "size": 3716,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/distill.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/distill.md",
+          "sha": "c667ade7a9b1abc7418d4ee983757a61d5d9317d",
+          "size": 5695,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/doctor.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/doctor.md",
+          "sha": "79e00980ec015e1bea282eb51e75ace75f1d7842",
+          "size": 6034,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/document.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/document.md",
+          "sha": "d9300bf2934eeb5197ed7532320664b738617d26",
+          "size": 28397,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/extract.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/extract.md",
+          "sha": "7c9d009c5a573dd15332b4431f6f0044374d25b7",
+          "size": 3406,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/foundations.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/foundations.md",
+          "sha": "16d609e95b4556be96347413f68124d46628bc93",
+          "size": 8053,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/generate.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/generate.md",
+          "sha": "c8e4625fd46ee25dbe9f9c4d4e485cb8fddfe35f",
+          "size": 13487,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/harden.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/harden.md",
+          "sha": "894f06127525ae2d802e4d73c345031e6076a68f",
+          "size": 10748,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/hooks.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/hooks.md",
+          "sha": "bd2f43f510f944bddc71b61848d4292a352181e9",
+          "size": 17759,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/init.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/init.md",
+          "sha": "4ea4b2980591a308ab53a533b3b3b29b7ae615ff",
+          "size": 12652,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/ios.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/ios.md",
+          "sha": "c6244dfe32176e5718d86211b7d1eb5601eb0860",
+          "size": 3812,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/layout.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/layout.md",
+          "sha": "aa547c742fc373bc459bdbb7977683441aa48ec0",
+          "size": 5161,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/live-setup.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/live-setup.md",
+          "sha": "24620f869c77e14f25015a056f6c439749f8a4bb",
+          "size": 8447,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/live.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/live.md",
+          "sha": "2007b012510408ec920738ddc1a86de3e21f5131",
+          "size": 42592,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mode-operate.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/mode-operate.md",
+          "sha": "833775ba85f03bf65a4c1b23e39192f7653414e6",
+          "size": 4716,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mode-persuade.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/mode-persuade.md",
+          "sha": "9c152d67064fb8453a7eaa89de20c35fc115b085",
+          "size": 3638,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mode-read.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/mode-read.md",
+          "sha": "b30c4c9139e3094bd35c60738decb6109326153f",
+          "size": 4396,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/new-work-comp.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/new-work-comp.md",
+          "sha": "7d485498321d27c8097f56b340a7ada3bf54dae9",
+          "size": 14549,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/new-work-world.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/new-work-world.md",
+          "sha": "40196d4a8cb89f3026b27e7a834c5cf8fd34c393",
+          "size": 20026,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/new-work.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/new-work.md",
+          "sha": "fe0a8183d00a8ff8861593b66117a6d68f002699",
+          "size": 34672,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/onboard.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/onboard.md",
+          "sha": "f53ed67d710adf3e8a29f7ac2bb55ede6abe2d45",
+          "size": 7966,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/operate.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/operate.md",
+          "sha": "524f2c3ae9fa497284e9699f3ca5320cce5d05cf",
+          "size": 4145,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/optimize.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/optimize.md",
+          "sha": "a4e55099ff738571c1fc46c66f27b015dc05339e",
+          "size": 7577,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/overdrive.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/overdrive.md",
+          "sha": "4ac7f17fc7d3a96a08e12d6e915e2108b8fedda5",
+          "size": 9261,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/polish.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/polish.md",
+          "sha": "febfa398009edcc39cbda80d4aad8ba8d008795b",
+          "size": 6728,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/quieter.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/quieter.md",
+          "sha": "2c22e505657e0d2674e1334a09008d9a106202ac",
+          "size": 5065,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/region-map.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/region-map.md",
+          "sha": "7b7685cf59a7ee8fa9361d4f0b986ec0ba5b48ad",
+          "size": 3361,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/routing.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/routing.md",
+          "sha": "21c12a626e7ef084fa6ed5d03b93b91e3eb122ce",
+          "size": 3336,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/shape.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/shape.md",
+          "sha": "90a74ae813331cbce8fff6beb498ced77970fadf",
+          "size": 3547,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/typeset.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/typeset.md",
+          "sha": "9f3dd3edca415dfe64dbfca841543dfb527bbdd2",
+          "size": 7035,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/visualize.md",
+          "upstreamPath": ".agents/skills/impeccable/reference/visualize.md",
+          "sha": "3c84a93878e6150ef409501552acc83bfb13ceca",
+          "size": 14053,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "implement-spec",
       "repository": "https://github.com/mattpocock/skills",
       "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
@@ -13429,6 +15482,289 @@
           "upstreamPath": "skills/module-regression/templates/REGRESSION.example.md",
           "sha": "1d4c7e9c0e866fc0c5b91ff33e9c4db7f0bba631",
           "size": 1665,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "motion-educator",
+      "repository": "https://github.com/zeative/motion-educator",
+      "ref": "c7914463f915e628f41270eae4e77de6a23460e1",
+      "path": ".",
+      "licenseEvidence": "https://github.com/zeative/motion-educator/blob/c7914463f915e628f41270eae4e77de6a23460e1/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "5ca185d7beb890df539bb4e86ccfea86dd1faec3",
+          "size": 1064,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "SKILL.md",
+          "sha": "73b8ff9cdce93a9ec5c1751a205e795b868a8d00",
+          "size": 14227,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/checksums.sha256",
+          "upstreamPath": "kit/audio/checksums.sha256",
+          "sha": "d2c526245872d375ab16e714b09a37d7b456f672",
+          "size": 4601,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/fetch.sh",
+          "upstreamPath": "kit/audio/fetch.sh",
+          "sha": "693232a92de838f042024c2c7cbccd3a91123b48",
+          "size": 5220,
+          "mode": "100755"
+        },
+        {
+          "path": "kit/audio/mix.py",
+          "upstreamPath": "kit/audio/mix.py",
+          "sha": "d92324c02fb6e3527ef0503fd6c6ee9b9839b525",
+          "size": 14105,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/music.mjs",
+          "upstreamPath": "kit/audio/music.mjs",
+          "sha": "e18ae7568d93aca949211b4cd92adbb7c2960719",
+          "size": 6911,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/screen.py",
+          "upstreamPath": "kit/audio/screen.py",
+          "sha": "aecf6beda0762055a4f598ed4c247065011ddbaf",
+          "size": 12487,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/sources.json",
+          "upstreamPath": "kit/audio/sources.json",
+          "sha": "84eb8948ea4d47a0f2e576a650e72b7cf681854f",
+          "size": 59658,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/audio/voice.mjs",
+          "upstreamPath": "kit/audio/voice.mjs",
+          "sha": "436bfa31dc8a6b92f951a8b486f7a9853955eb61",
+          "size": 21283,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/css/film.css",
+          "upstreamPath": "kit/css/film.css",
+          "sha": "a66d40fa78cb23fa3b3f950e482f0b0e8954ca99",
+          "size": 13877,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/body3d.js",
+          "upstreamPath": "kit/engine/body3d.js",
+          "sha": "e7304e9db0eb221816a621b89711a96be7e94b3e",
+          "size": 15292,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/motion.js",
+          "upstreamPath": "kit/engine/motion.js",
+          "sha": "ea9485e460a47370e27abdef1da630145d840c58",
+          "size": 24324,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/parts3d.js",
+          "upstreamPath": "kit/engine/parts3d.js",
+          "sha": "5505b6336db6e28e205926dd15563455fdf38375",
+          "size": 36972,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/stage.js",
+          "upstreamPath": "kit/engine/stage.js",
+          "sha": "eb102d5a95a022eea5a7ebb332e79f7af2710445",
+          "size": 6476,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/stage3d.js",
+          "upstreamPath": "kit/engine/stage3d.js",
+          "sha": "ab8890062c36b2dbeede1597fac512c260a247b7",
+          "size": 20010,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/engine/tissue3d.js",
+          "upstreamPath": "kit/engine/tissue3d.js",
+          "sha": "2e25f25cc386d01af0ded12eb423a6c37bf4cb71",
+          "size": 120929,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/farm/compose.yml",
+          "upstreamPath": "kit/farm/compose.yml",
+          "sha": "81c4971bbec7ddd5648e884fb3abc80f427b1ee3",
+          "size": 1635,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/farm/worker.mjs",
+          "upstreamPath": "kit/farm/worker.mjs",
+          "sha": "b63de3878bfe3570ffb95413062f6233659fbfcb",
+          "size": 7693,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/anatomy.mjs",
+          "upstreamPath": "kit/tools/anatomy.mjs",
+          "sha": "c7eb6ce9c2a11f0b54f86f124f7a586696eaafa2",
+          "size": 19297,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/check.mjs",
+          "upstreamPath": "kit/tools/check.mjs",
+          "sha": "a170fe61072793fe7ab669e14505798264a86b23",
+          "size": 5494,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/doctor.mjs",
+          "upstreamPath": "kit/tools/doctor.mjs",
+          "sha": "9dd015be886e92a3d4d9c03db3e97a7708cef110",
+          "size": 5573,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/farm.mjs",
+          "upstreamPath": "kit/tools/farm.mjs",
+          "sha": "9fcffbde21e5734848ca269e9a9d2fdfb540214d",
+          "size": 4231,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/make.mjs",
+          "upstreamPath": "kit/tools/make.mjs",
+          "sha": "0eb26766084ae83bd0fa8c2175660d762b62e5e4",
+          "size": 3221,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/new.mjs",
+          "upstreamPath": "kit/tools/new.mjs",
+          "sha": "cbf9330e677e84241051d893b5be438e6ae5a4b9",
+          "size": 2660,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/render.mjs",
+          "upstreamPath": "kit/tools/render.mjs",
+          "sha": "b82bef3751a593af9cb550d73e6725c025e07696",
+          "size": 15723,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/sketch.mjs",
+          "upstreamPath": "kit/tools/sketch.mjs",
+          "sha": "d80a907da995ad79ed9fb05eed98ac57d4be5de5",
+          "size": 22855,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/storyboard.mjs",
+          "upstreamPath": "kit/tools/storyboard.mjs",
+          "sha": "876f49cb08a4d597b4c5b1c7be0da1ffd1c7f3a0",
+          "size": 33775,
+          "mode": "100644"
+        },
+        {
+          "path": "kit/tools/test.mjs",
+          "upstreamPath": "kit/tools/test.mjs",
+          "sha": "cd7fc6dadb19105f9b8afdaecc0246a7da4b1e51",
+          "size": 14171,
+          "mode": "100644"
+        },
+        {
+          "path": "package.json",
+          "upstreamPath": "package.json",
+          "sha": "5b743c43fd184c40c33833c0be977f2b026b3915",
+          "size": 949,
+          "mode": "100644"
+        },
+        {
+          "path": "references/detail.md",
+          "upstreamPath": "references/detail.md",
+          "sha": "c8bf9eb8d7682c37bf37a0e8a39a098af727ffe7",
+          "size": 21326,
+          "mode": "100644"
+        },
+        {
+          "path": "references/engine.md",
+          "upstreamPath": "references/engine.md",
+          "sha": "b66e1135e425cb3786b761b7db6f83260e7cd09a",
+          "size": 12966,
+          "mode": "100644"
+        },
+        {
+          "path": "references/look.md",
+          "upstreamPath": "references/look.md",
+          "sha": "2caf3d187d8b4c6937ab77d528f266e7a72f4fdf",
+          "size": 5336,
+          "mode": "100644"
+        },
+        {
+          "path": "references/motion.md",
+          "upstreamPath": "references/motion.md",
+          "sha": "88e6b082d558c830904b07a026ae09fefd267946",
+          "size": 5104,
+          "mode": "100644"
+        },
+        {
+          "path": "references/narration.md",
+          "upstreamPath": "references/narration.md",
+          "sha": "4300155a94d46cc7310d9e8303eedaaa70c28d8a",
+          "size": 14955,
+          "mode": "100644"
+        },
+        {
+          "path": "references/pedagogy.md",
+          "upstreamPath": "references/pedagogy.md",
+          "sha": "80d1f3cc0c411a272a89b8b70cbaad8dbab6115b",
+          "size": 3450,
+          "mode": "100644"
+        },
+        {
+          "path": "references/review.md",
+          "upstreamPath": "references/review.md",
+          "sha": "d9e7aebaeb794d5c781fd7fbbc04b157cfc7147d",
+          "size": 7333,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sound.md",
+          "upstreamPath": "references/sound.md",
+          "sha": "1dcf55f55a4c00521b552aa5299cc658418179b0",
+          "size": 9295,
+          "mode": "100644"
+        },
+        {
+          "path": "references/storyboard.md",
+          "upstreamPath": "references/storyboard.md",
+          "sha": "12b6b1025a8a9868c282b1748e751236965d1cca",
+          "size": 11541,
+          "mode": "100644"
+        },
+        {
+          "path": "references/voice.md",
+          "upstreamPath": "references/voice.md",
+          "sha": "212621ccad5c1659dd2b20200d945af96860b1e2",
+          "size": 9574,
           "mode": "100644"
         }
       ]

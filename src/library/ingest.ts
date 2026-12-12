@@ -7,7 +7,7 @@ import { redactSecrets } from '../security/scrubber.js';
 
 export const MAX_FILE_BYTES = 2 * 1024 * 1024;
 export const MAX_SKILL_BYTES = 8 * 1024 * 1024;
-export const MAX_SKILL_FILES = 350;
+export const MAX_SKILL_FILES = 400;
 export const MAX_CAPTURE_BYTES = 16 * 1024 * 1024;
 const SHA_PATTERN = /^[a-f0-9]{40}$/;
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -54,7 +54,7 @@ export interface BundleEntry {
 }
 export interface CatalogSkill {
   id: string; repository: string; path: string; ref: string;
-  license: string; licenseEvidence: string; entrypoint?: string; lifecycle?: string;
+  license: string; licenseEvidence: string; entrypoint?: string; lifecycle?: string; installPaths?: string[];
 }
 
 export interface IngestOptions {
@@ -439,7 +439,8 @@ function loadCatalog(root: string): CatalogSkill[] {
         typeof s.ref === 'string' && typeof s.license === 'string' && typeof s.licenseEvidence === 'string') {
       out.push({ id: s.id, repository: s.repository, path: s.path, ref: s.ref, license: s.license,
         licenseEvidence: s.licenseEvidence, entrypoint: typeof s.entrypoint === 'string' ? s.entrypoint : undefined,
-        lifecycle: typeof s.lifecycle === 'string' ? s.lifecycle : undefined });
+        lifecycle: typeof s.lifecycle === 'string' ? s.lifecycle : undefined,
+        installPaths: Array.isArray(s.installPaths) ? s.installPaths.filter((p): p is string => typeof p === 'string') : undefined });
     }
   }
   return out;
@@ -508,9 +509,9 @@ export class IngestError extends Error {
   constructor(public code: ExceptionCode, message: string) { super(message); this.name = 'IngestError'; }
 }
 
-function validateSkillMeta(skill: CatalogSkill): { allowed: RegExp; licensePath: string; prefix: string; treePaths: string[] } {
+function validateSkillMeta(skill: CatalogSkill): { allowed: RegExp; licensePath: string; prefix: string; treePaths: string[]; entryLocal: string } {
   if (!ID_PATTERN.test(skill.id)) throw new IngestError('PROVENANCE', 'Invalid skill id.');
-  if (skill.entrypoint) throw new IngestError('ENTRYPOINT_UNSUPPORTED', 'Nested entrypoint skills stay on the explicit network installer during migration.');
+  if (skill.entrypoint && !isSafeRelativePath(skill.entrypoint)) throw new IngestError('UNSAFE_PATH', 'Unsafe entrypoint path.');
   const allowed = ALLOWED_LICENSES.get(skill.license);
   if (!allowed) throw new IngestError('LEGAL_LICENSE', 'License not in the redistribution allowlist: ' + skill.license);
   const evidencePrefix = skill.repository + '/blob/' + skill.ref + '/';
@@ -520,8 +521,25 @@ function validateSkillMeta(skill: CatalogSkill): { allowed: RegExp; licensePath:
   if (!isSafeRelativePath(skill.path) && skill.path !== '.') throw new IngestError('UNSAFE_PATH', 'Unsafe skill path.');
   if (!SHA_PATTERN.test(skill.ref)) throw new IngestError('PROVENANCE', 'Invalid ref.');
   const prefix = skill.path === '.' ? '' : skill.path + '/';
-  const treePaths = prefix && licensePath.startsWith(prefix) ? [skill.path] : [skill.path, licensePath];
-  return { allowed, licensePath, prefix, treePaths };
+  const entryLocal = skill.entrypoint ?? 'SKILL.md';
+  let treePaths: string[];
+  if (skill.installPaths?.length) {
+    const resolved: string[] = [];
+    for (const rel of skill.installPaths) {
+      if (!isSafeRelativePath(rel)) throw new IngestError('UNSAFE_PATH', 'Unsafe installPath: ' + rel);
+      resolved.push(prefix + rel);
+    }
+    if (!resolved.includes(licensePath)) resolved.push(licensePath);
+    treePaths = [...new Set(resolved)];
+  } else {
+    treePaths = prefix && licensePath.startsWith(prefix) ? [skill.path] : [skill.path, licensePath];
+  }
+  return { allowed, licensePath, prefix, treePaths, entryLocal };
+}
+
+function matchesTreePath(entryPath: string, treePath: string): boolean {
+  if (treePath === '.') return true;
+  return entryPath === treePath || entryPath.startsWith(treePath + '/');
 }
 
 async function ingestOne(
@@ -532,8 +550,8 @@ async function ingestOne(
   fullTree: TreeEntry[],
   dryRun: boolean
 ): Promise<{ entry: BundleEntry; bytes: number }> {
-  const { allowed, licensePath, prefix, treePaths } = validateSkillMeta(skill);
-  const tree = fullTree.filter(t => t.path === licensePath || (prefix === '' ? true : t.path === skill.path || t.path.startsWith(prefix)));
+  const { allowed, licensePath, prefix, treePaths, entryLocal } = validateSkillMeta(skill);
+  const tree = fullTree.filter(t => treePaths.some(tp => matchesTreePath(t.path, tp)));
   const blobs = tree.filter(t => t.type === 'blob');
   if (tree.some(t => !t.safe)) throw new IngestError('UNSAFE_PATH', 'Unsafe upstream path in skill tree.');
   if (tree.some(t => t.type === 'commit')) throw new IngestError('SYMLINK_UNSUPPORTED', 'Submodule entry in skill tree.');
@@ -542,8 +560,8 @@ async function ingestOne(
   const total = blobs.reduce((n, b) => n + b.size, 0);
   if (total > MAX_SKILL_BYTES) throw new IngestError('OVERSIZED', 'Total bytes ' + total + ' above cap.');
   if (blobs.some(b => b.size > MAX_FILE_BYTES)) throw new IngestError('OVERSIZED', 'A single upstream file exceeds the per-file cap.');
-  const skillMd = blobs.find(b => b.path === prefix + 'SKILL.md');
-  if (!skillMd) throw new IngestError('MISSING_SKILL_MD', 'Upstream tree has no SKILL.md at the skill path.');
+  const skillMd = blobs.find(b => b.path === prefix + entryLocal);
+  if (!skillMd) throw new IngestError('MISSING_SKILL_MD', 'Upstream tree has no ' + entryLocal + ' at the skill path.');
   const licenseBlob = blobs.find(b => b.path === licensePath);
   if (!licenseBlob) throw new IngestError('LEGAL_LICENSE', 'License evidence file missing at pinned ref.');
   const byUpstream = new Map(blobs.map(b => [b.path, b]));
@@ -592,8 +610,8 @@ async function ingestOne(
     if (files.length !== blobs.length) throw new IngestError('INTEGRITY_MISMATCH', 'Archived file count differs from upstream tree.');
     files.sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
     const licenseLocal = licensePath.startsWith(prefix) ? licensePath.slice(prefix.length) : licensePath;
-    if (!files.some(f => f.path === 'SKILL.md') || !files.some(f => f.path === licenseLocal)) {
-      throw new IngestError('MISSING_SKILL_MD', 'SKILL.md or license file missing after extraction.');
+    if (!files.some(f => f.path === entryLocal) || !files.some(f => f.path === licenseLocal)) {
+      throw new IngestError('MISSING_SKILL_MD', entryLocal + ' or license file missing after extraction.');
     }
     const licenseText = fs.readFileSync(path.join(staging, licenseLocal), 'utf8');
     if (!allowed.test(licenseText)) throw new IngestError('LICENSE_MISMATCH', 'License file content does not match declared license ' + skill.license);
