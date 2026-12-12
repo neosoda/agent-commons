@@ -3935,6 +3935,30 @@
       ]
     },
     {
+      "id": "knowledge-agent",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/knowledge-agent",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/knowledge-agent/SKILL.md",
+          "sha": "2a3e9a6ff0d848f221e9bfcc221d3993782294a4",
+          "size": 2488,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "knowledge-ops",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -3985,6 +4009,30 @@
           "upstreamPath": "skills/lean-build/agents/openai.yaml",
           "sha": "2dc1f0f0496807aa06cd3ad166b57289c75ea515",
           "size": 190,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "learn-codebase",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/learn-codebase",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/learn-codebase/SKILL.md",
+          "sha": "0697397bc76bbfadd8d336e9028739a968d0f11f",
+          "size": 901,
           "mode": "100644"
         }
       ]
@@ -4047,6 +4095,30 @@
           "upstreamPath": "skills/local-inference-tuning/agents/openai.yaml",
           "sha": "c9309a4d8a3cb1129c85d22ad48f690c656c7dad",
           "size": 340,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "make-plan",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/make-plan",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/make-plan/SKILL.md",
+          "sha": "2e26d6a7f3c828bca92ca9639a85eb9fa6d2501b",
+          "size": 4888,
           "mode": "100644"
         }
       ]
@@ -4157,6 +4229,30 @@
           "upstreamPath": "skills/megacave/SKILL.md",
           "sha": "e26ef7305706dbc4ae4fe8a1c14a6f9fdce574bc",
           "size": 2858,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mem-search",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/mem-search",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/mem-search/SKILL.md",
+          "sha": "454af79b69e9b20d1194c9d0a35dd75ec2e029ee",
+          "size": 7923,
           "mode": "100644"
         }
       ]
@@ -4546,6 +4642,30 @@
       ]
     },
     {
+      "id": "oh-my-issues",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/oh-my-issues",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/oh-my-issues/SKILL.md",
+          "sha": "17d068819e886f9ab8b72a421f8d240f1fa12b69",
+          "size": 11662,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "parallel-execution-optimizer",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -4565,6 +4685,30 @@
           "upstreamPath": "skills/parallel-execution-optimizer/SKILL.md",
           "sha": "5b30ecb5064eff51c02e9d2232870cccffc7302a",
           "size": 8598,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "pathfinder",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/pathfinder",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/pathfinder/SKILL.md",
+          "sha": "7bd7270a94979510163b8a3cc247a41d9de6db77",
+          "size": 6195,
           "mode": "100644"
         }
       ]
@@ -4809,6 +4953,30 @@
           "upstreamPath": "skills/react-patterns/SKILL.md",
           "sha": "66acd2a6c84eb0bbcf72eaeb43ba4be37e8dddff",
           "size": 11466,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/release",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/release/SKILL.md",
+          "sha": "7c3bc883a6b1ebb1117ffa061f77b0cc01ff1ed8",
+          "size": 284,
           "mode": "100644"
         }
       ]
