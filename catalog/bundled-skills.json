@@ -418,6 +418,161 @@
       ]
     },
     {
+      "id": "database-migrations",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/database-migrations",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/database-migrations/SKILL.md",
+          "sha": "92d6d693066783cb00c225244a690e851fdab8c1",
+          "size": 12034,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "delivery-gate",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/delivery-gate",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/delivery-gate/SKILL.md",
+          "sha": "bfd4e254257bc39d486b36d0efd051fb2cc407e0",
+          "size": 6129,
+          "mode": "100644"
+        },
+        {
+          "path": "hooks/quality-gate.py",
+          "upstreamPath": "skills/delivery-gate/hooks/quality-gate.py",
+          "sha": "90d3b96b679950df55453a4f8d7573187b989118",
+          "size": 8110,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "docs-governance",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/docs-governance",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/docs-governance/SKILL.md",
+          "sha": "384764872f9c4f32ad4f441567feee3ec80218c0",
+          "size": 6016,
+          "mode": "100644"
+        },
+        {
+          "path": "references/artifact-role-contract.md",
+          "upstreamPath": "skills/docs-governance/references/artifact-role-contract.md",
+          "sha": "907e25f9329208a067633ce9530bf36cb1cd9e5a",
+          "size": 4567,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audit-docs.py",
+          "upstreamPath": "skills/docs-governance/scripts/audit-docs.py",
+          "sha": "2caec25e78bd5858e8bba5654b57c2d91e55b828",
+          "size": 27677,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/markdown_links.py",
+          "upstreamPath": "skills/docs-governance/scripts/markdown_links.py",
+          "sha": "bb461246998f9caa67eeb9d35174fb8fbcbff70f",
+          "size": 6527,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/module_audit.py",
+          "upstreamPath": "skills/docs-governance/scripts/module_audit.py",
+          "sha": "dd34d388ab6a57a468d90331ae9ca9f8c62fcc6e",
+          "size": 3719,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "e2e-testing",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/e2e-testing",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/e2e-testing/SKILL.md",
+          "sha": "f9ca797a1badc3a85352e14d31e6262dfde535bc",
+          "size": 8170,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ecc-design-system",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/design-system",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/design-system/SKILL.md",
+          "sha": "c041ed8ab627ebad68c00d062603963fc179fae9",
+          "size": 2815,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-skills",
       "repository": "https://github.com/vercel-labs/skills",
       "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
