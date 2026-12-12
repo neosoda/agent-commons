@@ -1143,6 +1143,44 @@
       ]
     },
     {
+      "id": "bounded-orchestration-contract",
+      "repository": "https://github.com/markoblogo/abvx-agent-skills",
+      "ref": "d4af8c3a5596ed055f5be5bbbd4c36b37d535530",
+      "path": "skills/bounded-orchestration-contract",
+      "licenseEvidence": "https://github.com/markoblogo/abvx-agent-skills/blob/d4af8c3a5596ed055f5be5bbbd4c36b37d535530/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "eb9ec2c66ed87fd2ecdbae39288d175de6eedeb7",
+          "size": 1079,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/bounded-orchestration-contract/SKILL.md",
+          "sha": "d805031aec16542af1b2d7efcd00b981d9e2598e",
+          "size": 5758,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL_CARD.md",
+          "upstreamPath": "skills/bounded-orchestration-contract/SKILL_CARD.md",
+          "sha": "cdb56f52bca26d1722e6e0d7523abd0cc95cb907",
+          "size": 2458,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/bounded-orchestration-contract/agents/openai.yaml",
+          "sha": "c7b82681c282d88302d1052cf4637c5aa249e5e0",
+          "size": 270,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "break-ui",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -1620,6 +1658,44 @@
           "upstreamPath": "skills/coding-standards/SKILL.md",
           "sha": "051cccec47d1191129207aeadaf2a749c0b7c4e4",
           "size": 12866,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "compaction-survival",
+      "repository": "https://github.com/markoblogo/abvx-agent-skills",
+      "ref": "d4af8c3a5596ed055f5be5bbbd4c36b37d535530",
+      "path": "skills/compaction-survival",
+      "licenseEvidence": "https://github.com/markoblogo/abvx-agent-skills/blob/d4af8c3a5596ed055f5be5bbbd4c36b37d535530/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "eb9ec2c66ed87fd2ecdbae39288d175de6eedeb7",
+          "size": 1079,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/compaction-survival/SKILL.md",
+          "sha": "38b8d4e1e7a9294ee08a0680d5bc659a84b32f6b",
+          "size": 2178,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL_CARD.md",
+          "upstreamPath": "skills/compaction-survival/SKILL_CARD.md",
+          "sha": "ecc5235bade993275475689dcaa312014a044b58",
+          "size": 1397,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/compaction-survival/agents/openai.yaml",
+          "sha": "e07363f6e2a3852877994b909ac25084a616555a",
+          "size": 217,
           "mode": "100644"
         }
       ]
@@ -3105,6 +3181,37 @@
       ]
     },
     {
+      "id": "implement-spec",
+      "repository": "https://github.com/mattpocock/skills",
+      "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "path": "skills/engineering/implement-spec",
+      "licenseEvidence": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/engineering/implement-spec/SKILL.md",
+          "sha": "73d36c23958bd04423ba3ded1c90ff0d0b858b72",
+          "size": 2835,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/engineering/implement-spec/agents/openai.yaml",
+          "sha": "f5e91af21e38eb1a167ea5aa93dfc7da3c4637b4",
+          "size": 168,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "improve",
       "repository": "https://github.com/shadcn/improve",
       "ref": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
@@ -3317,6 +3424,44 @@
           "upstreamPath": "skills/learn-taste/SKILL.md",
           "sha": "9ea9da36bf557e063723df8641ce6b56594170d4",
           "size": 9251,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "local-inference-tuning",
+      "repository": "https://github.com/markoblogo/abvx-agent-skills",
+      "ref": "d4af8c3a5596ed055f5be5bbbd4c36b37d535530",
+      "path": "skills/local-inference-tuning",
+      "licenseEvidence": "https://github.com/markoblogo/abvx-agent-skills/blob/d4af8c3a5596ed055f5be5bbbd4c36b37d535530/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "eb9ec2c66ed87fd2ecdbae39288d175de6eedeb7",
+          "size": 1079,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/local-inference-tuning/SKILL.md",
+          "sha": "914d385df1eeb5cc8dc1b482b25d7b453c2f113f",
+          "size": 5768,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL_CARD.md",
+          "upstreamPath": "skills/local-inference-tuning/SKILL_CARD.md",
+          "sha": "77071ebe49242a4fba3e5ee373b7db930319df80",
+          "size": 2989,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/local-inference-tuning/agents/openai.yaml",
+          "sha": "c9309a4d8a3cb1129c85d22ad48f690c656c7dad",
+          "size": 340,
           "mode": "100644"
         }
       ]
@@ -4570,6 +4715,44 @@
       ]
     },
     {
+      "id": "skill-health-audit",
+      "repository": "https://github.com/markoblogo/abvx-agent-skills",
+      "ref": "d4af8c3a5596ed055f5be5bbbd4c36b37d535530",
+      "path": "skills/skill-health-audit",
+      "licenseEvidence": "https://github.com/markoblogo/abvx-agent-skills/blob/d4af8c3a5596ed055f5be5bbbd4c36b37d535530/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "eb9ec2c66ed87fd2ecdbae39288d175de6eedeb7",
+          "size": 1079,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/skill-health-audit/SKILL.md",
+          "sha": "98dc980e027d7fc5668d99795080f368b91d02a9",
+          "size": 3214,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL_CARD.md",
+          "upstreamPath": "skills/skill-health-audit/SKILL_CARD.md",
+          "sha": "0f5030929076dd40f60b2fb157240b677bbbddf6",
+          "size": 2219,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/skill-health-audit/agents/openai.yaml",
+          "sha": "b77dfaa893222a075e691433f4690192def8fccd",
+          "size": 284,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "skill-host-compat",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -4644,6 +4827,37 @@
           "upstreamPath": "skills/slideshow/references/standalone-harness.md",
           "sha": "bc429574304b5c10e82c9cb8e62cc25534a368a5",
           "size": 44277,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "surgical-patch",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/surgical-patch",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/surgical-patch/SKILL.md",
+          "sha": "1c06cb1436efd87f5641270cef3c2a27a71442ed",
+          "size": 664,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/surgical-patch/agents/openai.yaml",
+          "sha": "d539722c01c4f1c5d6468a30e6dcac64aa721a86",
+          "size": 194,
           "mode": "100644"
         }
       ]
@@ -5006,6 +5220,37 @@
       ]
     },
     {
+      "id": "ultracave",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/ultracave",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/ultracave/README.md",
+          "sha": "6813d00af0e2454b061223a6ecb414df4e4c9905",
+          "size": 885,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ultracave/SKILL.md",
+          "sha": "136db7e5c8804043c5329df8f767789b7d30228f",
+          "size": 2513,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "unified-memory",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -5101,6 +5346,37 @@
           "upstreamPath": "skills/verification-loop/SKILL.md",
           "sha": "32c1c5da8b6a6bb504396874c750cf34c98ad15c",
           "size": 3972,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "verify-and-stop",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/verify-and-stop",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/verify-and-stop/SKILL.md",
+          "sha": "58a9cd7bbf500bc2905260f908dbcd03f107fa93",
+          "size": 704,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/verify-and-stop/agents/openai.yaml",
+          "sha": "bf3a9261d09db5a01157643537519347dbf0f4ce",
+          "size": 197,
           "mode": "100644"
         }
       ]
