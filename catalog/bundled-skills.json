@@ -4376,6 +4376,30 @@
       ]
     },
     {
+      "id": "kubernetes-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/kubernetes-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/kubernetes-patterns/SKILL.md",
+          "sha": "fdd0eba6883e14a1f82688acf9ef5a96ddc6180f",
+          "size": 20099,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "lean-build",
       "repository": "https://github.com/JuliusBrussee/caveman",
       "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
@@ -4450,6 +4474,30 @@
           "upstreamPath": "skills/learn-taste/SKILL.md",
           "sha": "9ea9da36bf557e063723df8641ce6b56594170d4",
           "size": 9251,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "living-docs-governance",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/living-docs-governance",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/living-docs-governance/SKILL.md",
+          "sha": "f25b4934a8a3323731442b74815eb0a4a4b73389",
+          "size": 9042,
           "mode": "100644"
         }
       ]
@@ -4543,6 +4591,93 @@
           "upstreamPath": "skills/marketing-psychology/evals/evals.json",
           "sha": "09bda2f99b77dc9953e61b9b2368392334b5e7e2",
           "size": 6036,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mcp-builder",
+      "repository": "https://github.com/anthropics/skills",
+      "ref": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/mcp-builder",
+      "licenseEvidence": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/mcp-builder/LICENSE.txt",
+      "licensePath": "LICENSE.txt",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstreamPath": "skills/mcp-builder/LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "size": 11345,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/mcp-builder/SKILL.md",
+          "sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+          "size": 11129,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/evaluation.md",
+          "upstreamPath": "skills/mcp-builder/reference/evaluation.md",
+          "sha": "87e9bb78840fac113d93b4a27ab5b229a18cf226",
+          "size": 21663,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mcp_best_practices.md",
+          "upstreamPath": "skills/mcp-builder/reference/mcp_best_practices.md",
+          "sha": "b9d343cc3ae89b1fc139dae96bdb2b7e29ba3648",
+          "size": 7330,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/node_mcp_server.md",
+          "upstreamPath": "skills/mcp-builder/reference/node_mcp_server.md",
+          "sha": "738ec1fb8b1a41661b0bb5d32a26234a14c4e3f0",
+          "size": 28745,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/node_mcp_server_v2.md",
+          "upstreamPath": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+          "sha": "5d61f896d9707c8797c33ac8ac03c5aebf9b163f",
+          "size": 35171,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/python_mcp_server.md",
+          "upstreamPath": "skills/mcp-builder/reference/python_mcp_server.md",
+          "sha": "cf7ec996d2e6e3655bc75ff6902738d03a37334e",
+          "size": 25099,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/connections.py",
+          "upstreamPath": "skills/mcp-builder/scripts/connections.py",
+          "sha": "ffcd0da3fbe1539320d022017ae83b61a9587a5c",
+          "size": 4875,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/evaluation.py",
+          "upstreamPath": "skills/mcp-builder/scripts/evaluation.py",
+          "sha": "41778569c45a458e0eea839b8917692ad65be2d5",
+          "size": 12579,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/example_evaluation.xml",
+          "upstreamPath": "skills/mcp-builder/scripts/example_evaluation.xml",
+          "sha": "41e4459b5af861e61f1ca87d2f8f5ab5543dc054",
+          "size": 1194,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "upstreamPath": "skills/mcp-builder/scripts/requirements.txt",
+          "sha": "e73e5d1e356edafadb9dc9243e6f300f2c5529b3",
+          "size": 29,
           "mode": "100644"
         }
       ]
@@ -4939,6 +5074,30 @@
       ]
     },
     {
+      "id": "netmiko-ssh-automation",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/netmiko-ssh-automation",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/netmiko-ssh-automation/SKILL.md",
+          "sha": "d0aea7db85f3cb2b0cec2675684a1ff984be2deb",
+          "size": 6046,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "network-bgp-diagnostics",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -5059,6 +5218,44 @@
       ]
     },
     {
+      "id": "operator-approval-loop",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/operator-approval-loop",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/operator-approval-loop/SKILL.md",
+          "sha": "5c97fa8381df307236f989afc1c1498bcf622de3",
+          "size": 13126,
+          "mode": "100644"
+        },
+        {
+          "path": "references/approval-ledger.sql",
+          "upstreamPath": "skills/operator-approval-loop/references/approval-ledger.sql",
+          "sha": "d56e0d76adb0452955a38ccf243c4e6f067a4de8",
+          "size": 14330,
+          "mode": "100644"
+        },
+        {
+          "path": "references/approval_claims.py",
+          "upstreamPath": "skills/operator-approval-loop/references/approval_claims.py",
+          "sha": "48c464d7ea05039b6c7684a6e50d7381b867f72c",
+          "size": 7629,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "parallel-execution-optimizer",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -5174,6 +5371,30 @@
           "upstreamPath": "skills/postgres-patterns/SKILL.md",
           "sha": "12a3a4a05c2278c7fe1316d9403b5ca037dadf69",
           "size": 3914,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "prisma-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/prisma-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/prisma-patterns/SKILL.md",
+          "sha": "9ea78b8eb5debae24782e372f21e4c30c58a4f55",
+          "size": 15281,
           "mode": "100644"
         }
       ]
@@ -5887,6 +6108,197 @@
           "upstreamPath": "skills/security-audit/validate-findings.test.cjs",
           "sha": "8d245b226bbe2fdf28b46b3203b99c2824039d2d",
           "size": 26384,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "security-review",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/security-review",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/security-review/SKILL.md",
+          "sha": "3f26b0df65661425de4e5c40c295e04edcad7a83",
+          "size": 12955,
+          "mode": "100644"
+        },
+        {
+          "path": "cloud-infrastructure-security.md",
+          "upstreamPath": "skills/security-review/cloud-infrastructure-security.md",
+          "sha": "12634421765e25f961913dd380190ebfa970dd64",
+          "size": 10171,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "security-scan",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/security-scan",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/security-scan/SKILL.md",
+          "sha": "9026c08e024ce2a9ffcb1db0b999b9957cee6bf0",
+          "size": 4592,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "skill-creator",
+      "repository": "https://github.com/anthropics/skills",
+      "ref": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/skill-creator",
+      "licenseEvidence": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/skill-creator/LICENSE.txt",
+      "licensePath": "LICENSE.txt",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstreamPath": "skills/skill-creator/LICENSE.txt",
+          "sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "size": 11345,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/skill-creator/SKILL.md",
+          "sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+          "size": 33168,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/analyzer.md",
+          "upstreamPath": "skills/skill-creator/agents/analyzer.md",
+          "sha": "14e41d6068635f4dd3fb878fd1626312395dda63",
+          "size": 10376,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/comparator.md",
+          "upstreamPath": "skills/skill-creator/agents/comparator.md",
+          "sha": "80e00eb45db3ee53a132fc2ba97fd59a7339e563",
+          "size": 7287,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/grader.md",
+          "upstreamPath": "skills/skill-creator/agents/grader.md",
+          "sha": "558ab05c0a9a8bb062ef4c51823d4d76c3acf7c4",
+          "size": 9049,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/eval_review.html",
+          "upstreamPath": "skills/skill-creator/assets/eval_review.html",
+          "sha": "938ff32aed9bffabf723bd5492d720f4736c8e4d",
+          "size": 7058,
+          "mode": "100644"
+        },
+        {
+          "path": "eval-viewer/generate_review.py",
+          "upstreamPath": "skills/skill-creator/eval-viewer/generate_review.py",
+          "sha": "7fa5978631fed1ed545591dbb2b0eb21ce3f3d08",
+          "size": 16365,
+          "mode": "100644"
+        },
+        {
+          "path": "eval-viewer/viewer.html",
+          "upstreamPath": "skills/skill-creator/eval-viewer/viewer.html",
+          "sha": "6d8e96348a02e66c3363d2ff3b3ae58ac11e6382",
+          "size": 44998,
+          "mode": "100644"
+        },
+        {
+          "path": "references/schemas.md",
+          "upstreamPath": "skills/skill-creator/references/schemas.md",
+          "sha": "b6eeaa2d4a34c1653069585c6c5603da39a5bdbe",
+          "size": 12061,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/__init__.py",
+          "upstreamPath": "skills/skill-creator/scripts/__init__.py",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "size": 0,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/aggregate_benchmark.py",
+          "upstreamPath": "skills/skill-creator/scripts/aggregate_benchmark.py",
+          "sha": "3e66e8c105be9bab9f0e9c61f0d1482619401580",
+          "size": 14386,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/generate_report.py",
+          "upstreamPath": "skills/skill-creator/scripts/generate_report.py",
+          "sha": "959e30a0014ec165c41a2bb7420b7dfe1416bbac",
+          "size": 12847,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/improve_description.py",
+          "upstreamPath": "skills/skill-creator/scripts/improve_description.py",
+          "sha": "06bcec76122446986e3610c20a39c466de36f495",
+          "size": 11116,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/package_skill.py",
+          "upstreamPath": "skills/skill-creator/scripts/package_skill.py",
+          "sha": "f48eac444656ddc41204aac1760a217951ce609e",
+          "size": 4234,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "upstreamPath": "skills/skill-creator/scripts/quick_validate.py",
+          "sha": "ed8e1dddce77b16af13c6f36b3fe86c4ac7c590c",
+          "size": 3972,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/run_eval.py",
+          "upstreamPath": "skills/skill-creator/scripts/run_eval.py",
+          "sha": "e58c70bea39d5b252a1e819f242bbdcdf20e8b87",
+          "size": 11464,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/run_loop.py",
+          "upstreamPath": "skills/skill-creator/scripts/run_loop.py",
+          "sha": "30a263d674ef19de11c756d6f7537f91a421909e",
+          "size": 13605,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/utils.py",
+          "upstreamPath": "skills/skill-creator/scripts/utils.py",
+          "sha": "51b6a07dd57174197a937034b7eecebd5768ff8a",
+          "size": 1661,
           "mode": "100644"
         }
       ]
