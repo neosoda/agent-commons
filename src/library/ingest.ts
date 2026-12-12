@@ -631,6 +631,10 @@ export async function runIngest(opts: IngestOptions = {}): Promise<IngestSummary
         summary.skipped.push({ id: skill.id, status: 'skipped' });
         continue;
       }
+      if (opts.resume && !wanted && prior?.status === 'exception') {
+        summary.skipped.push({ id: skill.id, status: 'skipped', code: prior.code, reason: prior.reason });
+        continue;
+      }
       if (candidates.length < limit) candidates.push(skill);
     }
 
