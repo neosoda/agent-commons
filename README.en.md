@@ -15,9 +15,9 @@
 
 Agent Commons centralizes your **skills**, **MCP** servers and synchronization for Codex, Claude Code, Gemini CLI, Antigravity, OpenCode and other clients. A local interface, discoverable catalog, previewed operations and backups make repetitive setup unnecessary.
 
-**Verified baseline, November 28, 2026:** 21 recognized AI environments, 225 skill **references** (34 repositories, including 13 pinned [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 modes), 11 MCP **references** (including XERJ and Sellbird). Catalog entries are not installed packages. Release baseline: all 11 required GitHub checks (6 OS/Node, 3 live XERJ, Chromium and Windows portable) succeeded on `main` `2570fabf`, published as [v0.6.1](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) (check open PRs on GitHub for any subsequent commits).
+**Verified baseline, December 12, 2026:** 21 recognized AI environments, 253 skill **references** (36 repositories, including **248** bundled offline under `skills/` and 13 pinned [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 modes), 11 MCP **references** (including XERJ and Sellbird). The 5 remaining exceptions are documented in [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Release reference: [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
 
-> **Release status:** [v0.6.1](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) ships the Windows 8.3 security fix and the **experimental mission runtime** from `main` (`2570fabf`). The mission runtime remains **experimental** (no strong OS sandbox and no completed LM Studio/RTX hardware acceptance); the Windows portable ZIP is **unsigned**, and no npm publication is claimed. See [capabilities and evidence](docs/CAPABILITIES.md).
+> **Release status:** [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2) aligns the package version with tag `v0.6.2` and ships the **248 / 253** offline bundled skill library and hardened ingestion engine. The mission runtime remains **experimental** (no strong OS sandbox and no completed LM Studio/RTX hardware acceptance); the Windows portable ZIP is **unsigned**, and npm publication depends on OIDC Trusted Publisher bootstrap (`NPM_PUBLISH_ENABLED=true`). See [capabilities and evidence](docs/CAPABILITIES.md).
 
 ## Install
 

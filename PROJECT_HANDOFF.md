@@ -5,7 +5,7 @@
 ## État prouvé
 
 - Dépôt [neosoda/agent-commons](https://github.com/neosoda/agent-commons), branche `main`.
-- Dernière release publique : [`v0.6.1`](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) publiée le 28/11/2026 sur le tag `v0.6.1` → `2570fabf772548ec678156347525c5eb513c4da4` (PR #129), avec `AgentCommons-win-x64-portable.zip` et `.sha256` vérifiés ([preuve de livraison](docs/releases/v0.6.1.md)). Aucune publication npm.
+- Release cible : `v0.6.2` (`package.json` et `package-lock.json` alignés sur `0.6.2`, `main` contient les **248 / 253 skills** hors ligne depuis la PR #142 `c058b55`). La publication npm via `.github/workflows/publish.yml` reste conditionnée au bootstrap OIDC Trusted Publisher + variable `NPM_PUBLISH_ENABLED=true`.
 - `main` est protégé par un ruleset : **11 contrôles requis** (6 tests OS/Node, 3 XERJ réels, Chromium, Windows portable) sur une branche à jour avec `main`. L'auto-merge GitHub est désactivé : fusionner à la main avec `gh pr merge --squash --match-head-commit <sha>`.
 - 21 environnements IA reconnus, 253 skills et 11 MCP **référencés** (dont 13 compétences optionnelles 100x Engineer v0.1.1, XERJ et Sellbird) ; référencé ≠ installé ≠ opérationnel.
 - **Bibliothèque autonome hors ligne (`catalog/bundled-skills.json`) :** **248 / 253 skills** physiquement intégrés sous `skills/` avec provenance épinglée, licence vérifiée et empreintes blob SHA-1 validées par le moteur `src/library/ingest.ts` (`GitRunner.withStream`, récupération mutualisée par `(repository, ref)`, `GIT_NO_LAZY_FETCH=1`, vidange EOF tar, support `installPaths`/`entrypoint`). **5 exceptions documentées :** `lemo-opuscar` (`LEGAL_LICENSE` : `CC-BY-NC-4.0`, redistribution commerciale non autorisée), `agent-cost-report` (`SECRET_DETECTED` : fixture de test `sk-or-...`), `video-shotcraft` (`SYMLINK_UNSUPPORTED` : lien symbolique `workbench/demosrc`), `3dviz-pro-max` (`OVERSIZED` : 805 fichiers / `.glb`), `brag` (`OVERSIZED` : 15,82 Mo / `.mp3`).
@@ -21,7 +21,7 @@ La CI et les tests simulés ne prouvent **pas** une recette complète Windows 11
 
 ## Prochaine action concrète
 
-Valider les 11 contrôles requis de la PR #142 sur le SHA exact, fusionner sur `main`, recontrôler `main`, puis publier la release suivante (`v0.6.2`) si demandée ; la recette matérielle de la [roadmap](docs/ROADMAP.md) et le déploiement SentinelBrain restent à prouver.
+Recréer la release `v0.6.2` après fusion de l'alignement de version pour déclencher `release-assets.yml` et attacher `AgentCommons-win-x64-portable.zip` + `.sha256` ; pour npm, configurer le Trusted Publisher OIDC sur npmjs.com et activer la variable GitHub `NPM_PUBLISH_ENABLED=true`.
 
 ## Reprise rapide pour un agent neuf
 
