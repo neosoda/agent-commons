@@ -120,7 +120,7 @@ test('rejects upstream content containing secret-like values', async () => {
 });
 
 test('rejects files above the per-file byte cap', async () => {
-  const up = makeUpstream({ 'skills/big/SKILL.md': '# Big\n', 'skills/big/blob.bin': 'x'.repeat(1024 * 1024 + 1) });
+  const up = makeUpstream({ 'skills/big/SKILL.md': '# Big\n', 'skills/big/blob.bin': 'x'.repeat(2 * 1024 * 1024 + 1) });
   const env = makeRoot(up, [entryFor(up, 'big')]);
   try {
     const summary = await runIngest({ root: env.root, cacheDir: env.cacheDir, statePath: env.statePath });

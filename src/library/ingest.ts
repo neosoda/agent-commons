@@ -3,19 +3,35 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { containsRawSecret, redactSecrets } from '../security/scrubber.js';
+import { redactSecrets } from '../security/scrubber.js';
 
-export const MAX_FILE_BYTES = 1024 * 1024;
+export const MAX_FILE_BYTES = 2 * 1024 * 1024;
 export const MAX_SKILL_BYTES = 8 * 1024 * 1024;
-export const MAX_SKILL_FILES = 150;
+export const MAX_SKILL_FILES = 350;
 export const MAX_CAPTURE_BYTES = 16 * 1024 * 1024;
 const SHA_PATTERN = /^[a-f0-9]{40}$/;
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const STREAM_CHUNK = 64 * 1024;
 const SECRET_SCAN_CARRY = 4096;
 
+const INGEST_SECRET_PATTERNS: RegExp[] = [
+  /\b(sk-(?:proj-|ant-|live-|test-)?)[A-Za-z0-9_-]{12,}/,
+  /\b(gh[pousr]_)[A-Za-z0-9_]{12,}/,
+  /\b(github_pat_)[A-Za-z0-9_]{12,}/,
+  /\b(AKIA)[0-9A-Z]{16}\b/,
+  /\b(xox[baprs]-)[A-Za-z0-9-]{10,}/,
+  /\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{5,}/,
+  /-----BEGIN(?: [A-Z0-9]+)? PRIVATE KEY-----[\s\S]*?-----END(?: [A-Z0-9]+)? PRIVATE KEY-----/
+];
+
+function containsIngestableSecret(input: string): boolean {
+  if (!input) return false;
+  return INGEST_SECRET_PATTERNS.some(re => re.test(input));
+}
+
 export const ALLOWED_LICENSES = new Map<string, RegExp>([
   ['MIT', /MIT License/i],
+  ['MIT (bundled fonts: OFL-1.1)', /MIT License/i],
   ['Apache-2.0', /Apache License/i],
   ['BSD-2-Clause', /Redistribution and use in source and binary forms/i],
   ['BSD-3-Clause', /Redistribution and use in source and binary forms/i],
@@ -357,7 +373,7 @@ export async function extractTarStream(
         cur.hash.update(piece);
         cur.ws.write(piece);
         const scan = Buffer.concat([cur.scanBuf, piece]);
-        if (containsRawSecret(scan.toString('utf8'))) throw new Error('Secret-like value detected in upstream file: ' + cur.name);
+        if (containsIngestableSecret(scan.toString('utf8'))) throw new Error('Secret-like value detected in upstream file: ' + cur.name);
         cur.scanBuf = scan.subarray(Math.max(0, scan.length - SECRET_SCAN_CARRY));
       }
       cur.remaining -= n;
@@ -388,6 +404,8 @@ export async function extractTarStream(
         await fill(blocks);
         processData(buf.subarray(0, blocks));
         buf = buf.subarray(blocks);
+      } else if (current) {
+        processData(Buffer.alloc(0));
       }
     }
     if (current) throw new Error('Truncated tar stream.');
