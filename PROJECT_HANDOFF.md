@@ -15,6 +15,8 @@
 
 - Marketplace Claude native : six packs optionnels, sélection initiale de 51 skills embarqués, générés depuis le catalogue ; XERJ local préinstallé uniquement dans le pack MCP. Contrôle de dérive `npm run marketplace:check` ; recette réelle Claude Code/Cowork et handshake MCP non attestés. [Guide](docs/CLAUDE_MARKETPLACE.md).
 
+- Maintenance : Dependabot cible uniquement les dépendances propres au dépôt et les GitHub Actions. Les dépendances embarquées sous `skills/` et `plugins/` sont mises à jour par réingestion amont épinglée, pas par modification directe des snapshots.
+
 ## Validation et limites
 
 La CI et les tests simulés ne prouvent **pas** une recette complète Windows 11 + LM Studio + RTX 5070 Ti ni l'exécution d'une relecture par un second modèle payant réel. Sur branche `feat/100x-engineer-integration` : tests locaux et recette isolée `100x-engineer-skill-0.1.1.tgz` passés sur Windows 11 (Node v24.22.2) ; Linux/macOS et `web-visual-smoke` Chromium restent à valider par la CI GitHub de la PR. Pas de sandbox OS forte : une mission avec `--allow-write` **et** `--allow-tests` peut exécuter du code arbitraire (voir [SECURITY](SECURITY.md)). L'archive Windows portable reste **non signée** (SmartScreen, NVDA et VoiceOver non certifiés). Pas de délégation multi-agent mutante, pas d'interface LAN authentifiée. Aucun déploiement AGENTS01/SentinelBrain n'est attesté par ce dépôt, même si des PR (#121, #122) préparent ce déploiement.
