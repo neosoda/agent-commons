@@ -51,6 +51,7 @@ export interface IngestOptions {
   dryRun?: boolean;
   timeoutMs?: number;
   retries?: number;
+  runner?: GitRunner;
   log?: (line: string) => void;
 }
 export interface SkillOutcome {
@@ -84,6 +85,7 @@ export class GitRunner {
   }
 
   private killTree(child: ChildProcess): void {
+    this.children.delete(child);
     try {
       if (process.platform === 'win32') {
         if (child.pid) spawn('taskkill', ['/pid', String(child.pid), '/T', '/F'], { stdio: 'ignore' });
@@ -93,13 +95,23 @@ export class GitRunner {
     } catch { /* already exited */ }
   }
 
+  private gitEnv(): NodeJS.ProcessEnv {
+    return {
+      ...process.env,
+      GIT_TERMINAL_PROMPT: '0',
+      GIT_ASKPASS: 'true',
+      GIT_CONFIG_NOSYSTEM: '1',
+      GIT_NO_LAZY_FETCH: '1'
+    };
+  }
+
   private execOnce(args: string[], opts: { cwd?: string; timeoutMs: number }): Promise<{ code: number; stdout: Buffer; stderr: string }> {
     return new Promise((resolve, reject) => {
       const child = spawn('git', args, {
         cwd: opts.cwd,
         detached: process.platform !== 'win32',
         stdio: ['ignore', 'pipe', 'pipe'],
-        env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GIT_ASKPASS: 'true', GIT_CONFIG_NOSYSTEM: '1' }
+        env: this.gitEnv()
       });
       this.children.add(child);
       const stdout: Buffer[] = [];
@@ -107,17 +119,32 @@ export class GitRunner {
       let stderr = '';
       let settled = false;
       const timer = setTimeout(() => {
-        if (!settled) { settled = true; this.killTree(child); reject(new Error('git timed out after ' + opts.timeoutMs + 'ms: ' + args[0])); }
+        if (!settled) {
+          settled = true;
+          this.killTree(child);
+          reject(new Error('git timed out after ' + opts.timeoutMs + 'ms: ' + args[0]));
+        }
       }, opts.timeoutMs);
       child.stdout!.on('data', (chunk: Buffer) => {
         stdoutBytes += chunk.length;
         if (stdoutBytes <= MAX_CAPTURE_BYTES) stdout.push(chunk);
       });
-      child.stderr!.on('data', (chunk: Buffer) => { stderr += chunk.toString('utf8').slice(0, 4096); });
-      child.on('error', (err) => { if (!settled) { settled = true; clearTimeout(timer); this.children.delete(child); reject(err); } });
+      child.stderr!.on('data', (chunk: Buffer) => {
+        if (stderr.length < 4096) stderr += chunk.toString('utf8').slice(0, 4096 - stderr.length);
+      });
+      child.on('error', (err) => {
+        if (!settled) {
+          settled = true;
+          clearTimeout(timer);
+          this.children.delete(child);
+          reject(err);
+        }
+      });
       child.on('close', (code) => {
         if (!settled) {
-          settled = true; clearTimeout(timer); this.children.delete(child);
+          settled = true;
+          clearTimeout(timer);
+          this.children.delete(child);
           resolve({ code: code ?? -1, stdout: Buffer.concat(stdout), stderr });
         }
       });
@@ -146,29 +173,56 @@ export class GitRunner {
     });
   }
 
-  spawnStreaming(args: string[], opts: { cwd?: string; timeoutMs?: number }): Promise<ChildProcess> {
-    return this.serialize(() => new Promise((resolve, reject) => {
+  withStream<T>(
+    args: string[],
+    opts: { cwd?: string; timeoutMs?: number },
+    consumer: (stdout: NodeJS.ReadableStream) => Promise<T>
+  ): Promise<T> {
+    return this.serialize(async () => {
+      const timeoutMs = opts.timeoutMs ?? this.defaultTimeoutMs;
       const child = spawn('git', args, {
         cwd: opts.cwd,
         detached: process.platform !== 'win32',
         stdio: ['ignore', 'pipe', 'pipe'],
-        env: { ...process.env, GIT_TERMINAL_PROMPT: '0', GIT_ASKPASS: 'true', GIT_CONFIG_NOSYSTEM: '1' }
+        env: this.gitEnv()
       });
       this.children.add(child);
       let stderr = '';
-      const timer = setTimeout(() => { this.killTree(child); }, opts.timeoutMs ?? this.defaultTimeoutMs);
-      child.stderr!.on('data', (chunk: Buffer) => { stderr += chunk.toString('utf8').slice(0, 4096); });
-      child.on('error', (err) => { clearTimeout(timer); this.children.delete(child); reject(err); });
-      child.on('spawn', () => { clearTimeout(timer); resolve(child); });
-      child.on('close', (code) => {
-        clearTimeout(timer); this.children.delete(child);
-        if (code !== 0 && code !== null) reject(new Error('git ' + args[0] + ' exited ' + code + ': ' + stderr.trim().slice(0, 500)));
+      let timedOut = false;
+      child.stderr!.on('data', (chunk: Buffer) => {
+        if (stderr.length < 4096) stderr += chunk.toString('utf8').slice(0, 4096 - stderr.length);
       });
-    }));
+      const exitPromise = new Promise<{ code: number | null; err?: Error }>((resolve) => {
+        child.once('error', (err) => { this.children.delete(child); resolve({ code: null, err }); });
+        child.once('close', (code) => { this.children.delete(child); resolve({ code }); });
+      });
+      const timer = setTimeout(() => {
+        timedOut = true;
+        this.killTree(child);
+      }, timeoutMs);
+      try {
+        if (!child.stdout) throw new Error('git ' + args[0] + ' produced no stream.');
+        const value = await consumer(child.stdout);
+        const exit = await exitPromise;
+        if (timedOut) throw new Error('git timed out after ' + timeoutMs + 'ms: ' + args[0]);
+        if (exit.err) throw exit.err;
+        if (exit.code !== 0) {
+          throw new Error('git ' + args[0] + ' exited ' + String(exit.code) + ': ' + stderr.trim().slice(0, 500));
+        }
+        return value;
+      } catch (err) {
+        this.killTree(child);
+        await exitPromise;
+        if (timedOut) throw new Error('git timed out after ' + timeoutMs + 'ms: ' + args[0]);
+        throw err;
+      } finally {
+        clearTimeout(timer);
+        this.children.delete(child);
+      }
+    });
   }
 
   kill(child: ChildProcess): void {
-    this.children.delete(child);
     this.killTree(child);
   }
 
@@ -177,7 +231,7 @@ export class GitRunner {
   }
 }
 
-interface TreeEntry { mode: string; type: string; sha: string; size: number; path: string }
+interface TreeEntry { mode: string; type: string; sha: string; size: number; path: string; safe: boolean }
 
 async function listTree(runner: GitRunner, mirror: string, ref: string, paths: string[]): Promise<TreeEntry[]> {
   const res = await runner.run(['-C', mirror, 'ls-tree', '-r', '-l', '-z', '--full-tree', ref, '--', ...paths]);
@@ -190,8 +244,8 @@ async function listTree(runner: GitRunner, mirror: string, ref: string, paths: s
     const p = rec.slice(tab + 1);
     const mode = meta[0] ?? '', type = meta[1] ?? '', sha = meta[2] ?? '';
     const size = Number(meta[3] ?? '0');
-    if (!SHA_PATTERN.test(sha) || !isSafeRelativePath(p)) throw new Error('Unsafe or unparsable upstream tree entry.');
-    out.push({ mode, type, sha, size: type === 'blob' ? size : 0, path: p });
+    if (!SHA_PATTERN.test(sha)) throw new Error('Unparsable upstream tree entry sha.');
+    out.push({ mode, type, sha, size: type === 'blob' ? size : 0, path: p, safe: isSafeRelativePath(p) });
   }
   return out;
 }
@@ -393,29 +447,42 @@ async function ensureMirror(runner: GitRunner, repoUrl: string, cacheDir: string
   const key = repoUrl.replace(/[^A-Za-z0-9_.-]+/g, '_');
   const dir = path.join(cacheDir, key + '.git');
   if (fs.existsSync(path.join(dir, 'HEAD'))) {
-    await runner.run(['-C', dir, 'remote', 'set-url', 'origin', repoUrl], { retries: 1 });
-    await runner.run(['-C', dir, 'fetch', 'origin', '+refs/*:refs/*', '--prune'], { timeoutMs: 600000 });
-  } else {
-    await runner.run(['clone', '--mirror', '--filter=blob:none', repoUrl, dir], { timeoutMs: 900000 });
+    const promisor = await runner.run(
+      ['-C', dir, 'config', '--get', 'remote.origin.promisor'],
+      { allowNonZero: true, retries: 0 }
+    );
+    if (promisor.code === 0 && promisor.stdout.trim().toLowerCase() === 'true') {
+      fs.rmSync(dir, { recursive: true, force: true });
+    } else {
+      await runner.run(['-C', dir, 'remote', 'set-url', 'origin', repoUrl], { retries: 1 });
+      return dir;
+    }
   }
+  fs.mkdirSync(dir, { recursive: true });
+  await runner.run(['init', '--bare', '-q', dir], { retries: 0 });
+  await runner.run(['-C', dir, 'remote', 'add', 'origin', repoUrl], { retries: 0 });
   return dir;
 }
 
 async function ensureCommit(runner: GitRunner, mirror: string, ref: string): Promise<void> {
   const probe = await runner.run(['-C', mirror, 'cat-file', '-e', ref + '^{commit}'], { allowNonZero: true, retries: 0 });
   if (probe.code === 0) return;
-  await runner.run(['-C', mirror, 'fetch', '--depth', '1', 'origin', ref], { timeoutMs: 600000 });
+  try {
+    await runner.run(['-C', mirror, 'fetch', '--depth', '1', '--no-tags', 'origin', ref], { timeoutMs: 300000, retries: 2 });
+  } catch {
+    await runner.run(['-C', mirror, 'fetch', '--no-tags', 'origin', '+refs/*:refs/*'], { timeoutMs: 300000, retries: 1 });
+  }
   const again = await runner.run(['-C', mirror, 'cat-file', '-e', ref + '^{commit}'], { allowNonZero: true, retries: 0 });
-  if (again.code !== 0) await runner.run(['-C', mirror, 'fetch', 'origin', ref], { timeoutMs: 600000 });
+  if (again.code !== 0) {
+    await runner.run(['-C', mirror, 'fetch', '--no-tags', 'origin', ref], { timeoutMs: 300000, retries: 1 });
+  }
 }
 
 export class IngestError extends Error {
   constructor(public code: ExceptionCode, message: string) { super(message); this.name = 'IngestError'; }
 }
 
-async function ingestOne(
-  runner: GitRunner, root: string, skill: CatalogSkill, cacheDir: string, dryRun: boolean
-): Promise<{ entry: BundleEntry; bytes: number }> {
+function validateSkillMeta(skill: CatalogSkill): { allowed: RegExp; licensePath: string; prefix: string; treePaths: string[] } {
   if (!ID_PATTERN.test(skill.id)) throw new IngestError('PROVENANCE', 'Invalid skill id.');
   if (skill.entrypoint) throw new IngestError('ENTRYPOINT_UNSUPPORTED', 'Nested entrypoint skills stay on the explicit network installer during migration.');
   const allowed = ALLOWED_LICENSES.get(skill.license);
@@ -426,13 +493,23 @@ async function ingestOne(
   if (!isSafeRelativePath(licensePath)) throw new IngestError('UNSAFE_PATH', 'Unsafe license path.');
   if (!isSafeRelativePath(skill.path) && skill.path !== '.') throw new IngestError('UNSAFE_PATH', 'Unsafe skill path.');
   if (!SHA_PATTERN.test(skill.ref)) throw new IngestError('PROVENANCE', 'Invalid ref.');
-
-  const mirror = await ensureMirror(runner, skill.repository, cacheDir);
-  await ensureCommit(runner, mirror, skill.ref);
   const prefix = skill.path === '.' ? '' : skill.path + '/';
   const treePaths = prefix && licensePath.startsWith(prefix) ? [skill.path] : [skill.path, licensePath];
-  const tree = await listTree(runner, mirror, skill.ref, treePaths);
+  return { allowed, licensePath, prefix, treePaths };
+}
+
+async function ingestOne(
+  runner: GitRunner,
+  root: string,
+  skill: CatalogSkill,
+  mirror: string,
+  fullTree: TreeEntry[],
+  dryRun: boolean
+): Promise<{ entry: BundleEntry; bytes: number }> {
+  const { allowed, licensePath, prefix, treePaths } = validateSkillMeta(skill);
+  const tree = fullTree.filter(t => t.path === licensePath || (prefix === '' ? true : t.path === skill.path || t.path.startsWith(prefix)));
   const blobs = tree.filter(t => t.type === 'blob');
+  if (tree.some(t => !t.safe)) throw new IngestError('UNSAFE_PATH', 'Unsafe upstream path in skill tree.');
   if (tree.some(t => t.type === 'commit')) throw new IngestError('SYMLINK_UNSUPPORTED', 'Submodule entry in skill tree.');
   if (tree.some(t => t.mode === '120000')) throw new IngestError('SYMLINK_UNSUPPORTED', 'Symlink entry in skill tree.');
   if (blobs.length < 1 || blobs.length > MAX_SKILL_FILES) throw new IngestError('OVERSIZED', 'File count ' + blobs.length + ' outside 1..' + MAX_SKILL_FILES);
@@ -451,14 +528,14 @@ async function ingestOne(
   fs.rmSync(raw, { recursive: true, force: true });
   fs.mkdirSync(raw, { recursive: true });
   try {
-    const child = await runner.spawnStreaming(
-      ['-C', mirror, 'archive', '--format=tar', skill.ref, '--', ...treePaths], { timeoutMs: 600000 });
-    if (!child.stdout) throw new IngestError('NETWORK', 'git archive produced no stream.');
-    let extracted;
+    let extracted: Extracted[];
     try {
-      extracted = await extractTarStream(child.stdout, raw);
+      extracted = await runner.withStream(
+        ['-C', mirror, 'archive', '--format=tar', skill.ref, '--', ...treePaths],
+        { timeoutMs: 120000 },
+        (stdout) => extractTarStream(stdout, raw)
+      );
     } catch (err) {
-      runner.kill(child);
       const msg = (err as Error).message;
       if (msg.includes('Secret-like value')) throw new IngestError('SECRET_DETECTED', msg);
       if (msg.includes('Unsafe tar entry path')) throw new IngestError('UNSAFE_PATH', msg);
@@ -487,10 +564,10 @@ async function ingestOne(
     }
     if (files.length !== blobs.length) throw new IngestError('INTEGRITY_MISMATCH', 'Archived file count differs from upstream tree.');
     files.sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
-    if (!files.some(f => f.path === 'SKILL.md') || !files.some(f => f.path === (licensePath.startsWith(prefix) ? licensePath.slice(prefix.length) : licensePath))) {
+    const licenseLocal = licensePath.startsWith(prefix) ? licensePath.slice(prefix.length) : licensePath;
+    if (!files.some(f => f.path === 'SKILL.md') || !files.some(f => f.path === licenseLocal)) {
       throw new IngestError('MISSING_SKILL_MD', 'SKILL.md or license file missing after extraction.');
     }
-    const licenseLocal = licensePath.startsWith(prefix) ? licensePath.slice(prefix.length) : licensePath;
     const licenseText = fs.readFileSync(path.join(staging, licenseLocal), 'utf8');
     if (!allowed.test(licenseText)) throw new IngestError('LICENSE_MISMATCH', 'License file content does not match declared license ' + skill.license);
     const entry: BundleEntry = {
@@ -515,20 +592,36 @@ export async function runIngest(opts: IngestOptions = {}): Promise<IngestSummary
   const statePath = opts.statePath ?? path.join(root, '.agents', 'library-ingest-state.json');
   const limit = opts.limit ?? Infinity;
   const log = opts.log ?? (() => undefined);
-  const runner = new GitRunner(opts.timeoutMs ?? 180000, opts.retries ?? 3);
+  const ownsRunner = !opts.runner;
+  const runner = opts.runner ?? new GitRunner(opts.timeoutMs ?? 180000, opts.retries ?? 3);
   const summary: IngestSummary = { ingested: [], skipped: [], exceptions: [], failed: [] };
+  const recordOutcome = (state: StateFile, skillId: string, outcome: SkillOutcome): void => {
+    if (!opts.dryRun) {
+      state.skills[skillId] = {
+        status: outcome.status,
+        ...(outcome.code ? { code: outcome.code } : {}),
+        ...(outcome.reason ? { reason: outcome.reason } : {}),
+        ...(outcome.files !== undefined ? { files: outcome.files } : {}),
+        ...(outcome.bytes !== undefined ? { bytes: outcome.bytes } : {}),
+        at: new Date().toISOString()
+      };
+      state.updatedAt = new Date().toISOString();
+      fs.mkdirSync(path.dirname(statePath), { recursive: true });
+      writeJsonAtomic(statePath, state);
+    }
+  };
   try {
     const catalog = loadCatalog(root);
     const manifest = loadManifest(root);
     const state = loadState(statePath, opts.resume ?? false);
     const bundledIds = new Set(manifest.skills.map(s => s.id));
     const wanted = opts.ids ? new Set(opts.ids) : null;
-    const pending = catalog
+    const ordered = catalog
       .filter(s => !wanted || wanted.has(s.id))
-      .sort((a, b) => (a.repository + '/' + a.path + '/' + a.id).localeCompare(b.repository + '/' + b.path + '/' + b.id, 'en'));
-    let done = 0;
-    for (const skill of pending) {
-      if (done >= limit) break;
+      .sort((a, b) => (a.repository + '@' + a.ref + '/' + a.path + '/' + a.id).localeCompare(b.repository + '@' + b.ref + '/' + b.path + '/' + b.id, 'en'));
+
+    const candidates: CatalogSkill[] = [];
+    for (const skill of ordered) {
       if (bundledIds.has(skill.id)) {
         summary.skipped.push({ id: skill.id, status: 'skipped' });
         continue;
@@ -538,39 +631,90 @@ export async function runIngest(opts: IngestOptions = {}): Promise<IngestSummary
         summary.skipped.push({ id: skill.id, status: 'skipped' });
         continue;
       }
+      if (candidates.length < limit) candidates.push(skill);
+    }
+
+    // Group candidates by (repository, ref) so each repo is mirrored once, each ref fetched once, and ls-tree run once per group.
+    const groups = new Map<string, CatalogSkill[]>();
+    for (const skill of candidates) {
+      const key = skill.repository + '\0' + skill.ref;
+      const list = groups.get(key) ?? [];
+      list.push(skill);
+      groups.set(key, list);
+    }
+
+    const mirrors = new Map<string, string>();
+    for (const [, group] of groups) {
+      const repo = group[0]!.repository;
+      const ref = group[0]!.ref;
+      const valid: Array<{ skill: CatalogSkill; treePaths: string[] }> = [];
+      for (const skill of group) {
+        try {
+          const meta = validateSkillMeta(skill);
+          valid.push({ skill, treePaths: meta.treePaths });
+        } catch (err) {
+          const code = err instanceof IngestError ? err.code : 'PROVENANCE';
+          const reason = redactSecrets((err as Error).message).slice(0, 300);
+          const outcome: SkillOutcome = { id: skill.id, status: 'exception', code, reason };
+          recordOutcome(state, skill.id, outcome);
+          summary.exceptions.push(outcome);
+          log('skip ' + skill.id + ' [' + code + '] ' + reason);
+        }
+      }
+      if (!valid.length) continue;
+
+      let mirror: string;
+      let fullTree: TreeEntry[];
       try {
-        log('ingesting ' + skill.id + ' <- ' + skill.repository + '@' + skill.ref.slice(0, 8) + ':' + skill.path);
-        const { entry, bytes } = await ingestOne(runner, root, skill, cacheDir, opts.dryRun ?? false);
-        if (!opts.dryRun) {
-          manifest.skills.push(entry);
-          manifest.skills.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-          writeJsonAtomic(path.join(root, 'catalog', 'bundled-skills.json'), manifest);
-          state.skills[skill.id] = { status: 'ingested', files: entry.files.length, bytes, at: new Date().toISOString() };
-          state.updatedAt = new Date().toISOString();
-          fs.mkdirSync(path.dirname(statePath), { recursive: true });
-          writeJsonAtomic(statePath, state);
+        mirror = mirrors.get(repo) ?? '';
+        if (!mirror) {
+          log('mirror ' + repo);
+          mirror = await ensureMirror(runner, repo, cacheDir);
+          mirrors.set(repo, mirror);
         }
-        summary.ingested.push({ id: skill.id, status: 'ingested', files: entry.files.length, bytes });
-        done++;
-        log('ok ' + skill.id + ' (' + entry.files.length + ' files, ' + bytes + ' bytes)');
+        log('fetch ' + repo + '@' + ref.slice(0, 8) + ' (' + valid.length + ' skills)');
+        await ensureCommit(runner, mirror, ref);
+        const uniquePaths = [...new Set(valid.flatMap(v => v.treePaths))];
+        fullTree = uniquePaths.includes('.')
+          ? await listTree(runner, mirror, ref, ['.'])
+          : await listTree(runner, mirror, ref, uniquePaths);
       } catch (err) {
-        const code = err instanceof IngestError ? err.code : 'NETWORK';
         const reason = redactSecrets((err as Error).message).slice(0, 300);
-        if (!opts.dryRun) {
-          state.skills[skill.id] = { status: code === 'NETWORK' ? 'failed' : 'exception', code, reason, at: new Date().toISOString() };
-          state.updatedAt = new Date().toISOString();
-          fs.mkdirSync(path.dirname(statePath), { recursive: true });
-          writeJsonAtomic(statePath, state);
+        for (const { skill } of valid) {
+          const outcome: SkillOutcome = { id: skill.id, status: 'failed', code: 'NETWORK', reason };
+          recordOutcome(state, skill.id, outcome);
+          summary.failed.push(outcome);
+          log('fail ' + skill.id + ' [NETWORK] ' + reason);
         }
-        const outcome: SkillOutcome = { id: skill.id, status: code === 'NETWORK' ? 'failed' : 'exception', code, reason };
-        (code === 'NETWORK' ? summary.failed : summary.exceptions).push(outcome);
-        done++;
-        log('skip ' + skill.id + ' [' + code + '] ' + reason);
+        continue;
+      }
+
+      for (const { skill } of valid) {
+        try {
+          log('ingesting ' + skill.id + ' <- ' + skill.repository + '@' + skill.ref.slice(0, 8) + ':' + skill.path);
+          const { entry, bytes } = await ingestOne(runner, root, skill, mirror, fullTree, opts.dryRun ?? false);
+          if (!opts.dryRun) {
+            manifest.skills.push(entry);
+            manifest.skills.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+            writeJsonAtomic(path.join(root, 'catalog', 'bundled-skills.json'), manifest);
+          }
+          const outcome: SkillOutcome = { id: skill.id, status: 'ingested', files: entry.files.length, bytes };
+          recordOutcome(state, skill.id, outcome);
+          summary.ingested.push(outcome);
+          log('ok ' + skill.id + ' (' + entry.files.length + ' files, ' + bytes + ' bytes)');
+        } catch (err) {
+          const code = err instanceof IngestError ? err.code : 'NETWORK';
+          const reason = redactSecrets((err as Error).message).slice(0, 300);
+          const outcome: SkillOutcome = { id: skill.id, status: code === 'NETWORK' ? 'failed' : 'exception', code, reason };
+          recordOutcome(state, skill.id, outcome);
+          (code === 'NETWORK' ? summary.failed : summary.exceptions).push(outcome);
+          log('skip ' + skill.id + ' [' + code + '] ' + reason);
+        }
       }
     }
     return summary;
   } finally {
-    await runner.dispose();
+    if (ownsRunner) await runner.dispose();
   }
 }
 
@@ -608,7 +752,7 @@ async function main(argv: string[]): Promise<number> {
   const stop = async (): Promise<void> => { await runner.dispose(); process.exit(130); };
   process.once('SIGINT', () => void stop());
   process.once('SIGTERM', () => void stop());
-  const summary = await runIngest({ ...opts, log: line => console.log(line) });
+  const summary = await runIngest({ ...opts, runner, log: line => console.log(line) });
   console.log(JSON.stringify({
     ingested: summary.ingested.length, skipped: summary.skipped.length,
     exceptions: summary.exceptions.length, failed: summary.failed.length
