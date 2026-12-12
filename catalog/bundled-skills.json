@@ -2,6 +2,268 @@
   "schemaVersion": 1,
   "skills": [
     {
+      "id": "100x",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x/SKILL.md",
+          "sha": "c405fb97eaf65574acb921f3cc96e59b2d086197",
+          "size": 21046,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/asset-check.mjs",
+          "upstreamPath": "skills/100x/assets/asset-check.mjs",
+          "sha": "8ebda1f04c082534ca08b9ed309236892911ba3e",
+          "size": 6115,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/economy-simulator.mjs",
+          "upstreamPath": "skills/100x/assets/economy-simulator.mjs",
+          "sha": "5b43a7de88c0d4b9e6022b13d1696b79b24f08c7",
+          "size": 7325,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/fresh-data-check.mjs",
+          "upstreamPath": "skills/100x/assets/fresh-data-check.mjs",
+          "sha": "6d3d1e52f7341f95a5cd3dc852dcb75f59eb9ec1",
+          "size": 2549,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/money-checks.test.mjs",
+          "upstreamPath": "skills/100x/assets/money-checks.test.mjs",
+          "sha": "1bd161523eb2ea891ce12aaac22bdabf7d456ecc",
+          "size": 3599,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/property-checker.mjs",
+          "upstreamPath": "skills/100x/assets/property-checker.mjs",
+          "sha": "50a8c8323a204ab66b9be46518698efdfd5a9847",
+          "size": 18752,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/seed-localstorage.js",
+          "upstreamPath": "skills/100x/assets/seed-localstorage.js",
+          "sha": "ac74455c0f93c6823553a6da821964f119e11d91",
+          "size": 989,
+          "mode": "100644"
+        },
+        {
+          "path": "references/apps.md",
+          "upstreamPath": "skills/100x/references/apps.md",
+          "sha": "fc63e0a1d4dd90f528d107d72738dc510fd87c26",
+          "size": 12297,
+          "mode": "100644"
+        },
+        {
+          "path": "references/build.md",
+          "upstreamPath": "skills/100x/references/build.md",
+          "sha": "ce2a8238295b3e719f06e4bd3ea4ce1438958f9d",
+          "size": 1978,
+          "mode": "100644"
+        },
+        {
+          "path": "references/core.md",
+          "upstreamPath": "skills/100x/references/core.md",
+          "sha": "a45dc674489b95d384f9ecde6cc4f7d9af135a6e",
+          "size": 3831,
+          "mode": "100644"
+        },
+        {
+          "path": "references/decisions.md",
+          "upstreamPath": "skills/100x/references/decisions.md",
+          "sha": "f39362b966331b7a8a26c9187de1d8685c445667",
+          "size": 1962,
+          "mode": "100644"
+        },
+        {
+          "path": "references/depth.md",
+          "upstreamPath": "skills/100x/references/depth.md",
+          "sha": "509e1de0ec2d183341e75c18915b524af7e13e80",
+          "size": 2228,
+          "mode": "100644"
+        },
+        {
+          "path": "references/fill.md",
+          "upstreamPath": "skills/100x/references/fill.md",
+          "sha": "70f883eab941b042c12dc67d2ae5eec41b470649",
+          "size": 4488,
+          "mode": "100644"
+        },
+        {
+          "path": "references/finish.md",
+          "upstreamPath": "skills/100x/references/finish.md",
+          "sha": "fe0ca88ff1e2212fae519f57b2812a74abf3fdae",
+          "size": 7711,
+          "mode": "100644"
+        },
+        {
+          "path": "references/kinds.md",
+          "upstreamPath": "skills/100x/references/kinds.md",
+          "sha": "2d271676b2d8cda5b52439dad2ea34c20f7cdd69",
+          "size": 9181,
+          "mode": "100644"
+        },
+        {
+          "path": "references/looks.md",
+          "upstreamPath": "skills/100x/references/looks.md",
+          "sha": "d13e92dd29ce7df41643f2b7b6f7cf356337b37e",
+          "size": 10097,
+          "mode": "100644"
+        },
+        {
+          "path": "references/mobile-web.md",
+          "upstreamPath": "skills/100x/references/mobile-web.md",
+          "sha": "95e09903d1c45637a6dd049771661ba13fccd758",
+          "size": 2837,
+          "mode": "100644"
+        },
+        {
+          "path": "references/must-not-break.md",
+          "upstreamPath": "skills/100x/references/must-not-break.md",
+          "sha": "253cebf2c5b239189654acb2c8917cbc42d9d1fc",
+          "size": 6867,
+          "mode": "100644"
+        },
+        {
+          "path": "references/open.md",
+          "upstreamPath": "skills/100x/references/open.md",
+          "sha": "45d0edddfa4f1836b9b4a6f07dfce566801cfa94",
+          "size": 4545,
+          "mode": "100644"
+        },
+        {
+          "path": "references/plans.md",
+          "upstreamPath": "skills/100x/references/plans.md",
+          "sha": "dd36d39eed426fad4605b2c994f638e064df8edd",
+          "size": 5616,
+          "mode": "100644"
+        },
+        {
+          "path": "references/polish.md",
+          "upstreamPath": "skills/100x/references/polish.md",
+          "sha": "9366987f3b8b39c180888218489aef446ddbbbc6",
+          "size": 7546,
+          "mode": "100644"
+        },
+        {
+          "path": "references/principles.md",
+          "upstreamPath": "skills/100x/references/principles.md",
+          "sha": "5db25643490622477538a26df7fad4cda5dcf00c",
+          "size": 2587,
+          "mode": "100644"
+        },
+        {
+          "path": "references/profile.default.md",
+          "upstreamPath": "skills/100x/references/profile.default.md",
+          "sha": "056c23f35111ea1ba56cd74d56c8f5fcfb0fa95b",
+          "size": 1565,
+          "mode": "100644"
+        },
+        {
+          "path": "references/prompt-example.md",
+          "upstreamPath": "skills/100x/references/prompt-example.md",
+          "sha": "6607aa69c7aebd2a605afdf4ce2b93f47d14a331",
+          "size": 11747,
+          "mode": "100644"
+        },
+        {
+          "path": "references/prompt.md",
+          "upstreamPath": "skills/100x/references/prompt.md",
+          "sha": "5d670a2387430c50e39f176f83c5e2e26f77ca53",
+          "size": 8886,
+          "mode": "100644"
+        },
+        {
+          "path": "references/properties.md",
+          "upstreamPath": "skills/100x/references/properties.md",
+          "sha": "3c510f70c86518fa6a9a6999211279c5e18454ad",
+          "size": 10464,
+          "mode": "100644"
+        },
+        {
+          "path": "references/rules.md",
+          "upstreamPath": "skills/100x/references/rules.md",
+          "sha": "5e76302b80483f33c9cab61a6a6532929e6cc18b",
+          "size": 2996,
+          "mode": "100644"
+        },
+        {
+          "path": "references/ship.md",
+          "upstreamPath": "skills/100x/references/ship.md",
+          "sha": "2aa43d23c0be6cbde2092cfa959706ad8f95fe67",
+          "size": 1732,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shots.md",
+          "upstreamPath": "skills/100x/references/shots.md",
+          "sha": "f6cfdd543c74b9586d39da6837b09cff15046983",
+          "size": 5344,
+          "mode": "100644"
+        },
+        {
+          "path": "references/solo.md",
+          "upstreamPath": "skills/100x/references/solo.md",
+          "sha": "e8ed65d610d9a629c963dd4371ec0df99cf55357",
+          "size": 15343,
+          "mode": "100644"
+        },
+        {
+          "path": "references/unattended.md",
+          "upstreamPath": "skills/100x/references/unattended.md",
+          "sha": "0e1d7f15652ebc30719dc8762403105a8237dcf6",
+          "size": 3202,
+          "mode": "100644"
+        },
+        {
+          "path": "references/variants.md",
+          "upstreamPath": "skills/100x/references/variants.md",
+          "sha": "157cdc63eb3bf8317fcd8ae55bb33c29e7947b6f",
+          "size": 2946,
+          "mode": "100644"
+        },
+        {
+          "path": "references/voice.md",
+          "upstreamPath": "skills/100x/references/voice.md",
+          "sha": "c3d57ef133ffc5ac886e9580f1f8cf6e73a18c6f",
+          "size": 4723,
+          "mode": "100644"
+        },
+        {
+          "path": "references/watchdog.md",
+          "upstreamPath": "skills/100x/references/watchdog.md",
+          "sha": "1926b2038e578fbfe43ff81f1ec87f027d3dc78e",
+          "size": 3227,
+          "mode": "100644"
+        },
+        {
+          "path": "references/words.md",
+          "upstreamPath": "skills/100x/references/words.md",
+          "sha": "7b3373c9c98012acca0caeef3242323e3cae4b64",
+          "size": 6819,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "100x-adhd",
       "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
@@ -117,6 +379,222 @@
           "upstreamPath": "skills/100x-judge/SKILL.md",
           "sha": "ab244e94b7bd24fff5cf2bf85b9d6cdec29705f7",
           "size": 11755,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-mockup",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-mockup",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-mockup/SKILL.md",
+          "sha": "55fd331269e610c1b89089df77309b24ee2d70ea",
+          "size": 6280,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-overnight",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-overnight",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-overnight/SKILL.md",
+          "sha": "c09534240d800a5969d295d3c59f4a92fd7559a3",
+          "size": 5720,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-report",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-report",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-report/SKILL.md",
+          "sha": "20d7ad5c5372509ea7309a3581552b57a5194e52",
+          "size": 5820,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-setup",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-setup",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-setup/SKILL.md",
+          "sha": "40745b31c437527e82ec94e04b82d04bb52d4677",
+          "size": 10130,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-solo",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-solo",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-solo/SKILL.md",
+          "sha": "af2213b27909094d389b0f12b667474df330a660",
+          "size": 7197,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-status",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-status",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-status/SKILL.md",
+          "sha": "03353b47dbc815286011c748eb6afce93ca758b4",
+          "size": 1986,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "100x-wrapup",
+      "repository": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "ref": "8b43a726e3114882061f4b0b5dc1887bb96cefa3",
+      "path": "skills/100x-wrapup",
+      "licenseEvidence": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/8b43a726e3114882061f4b0b5dc1887bb96cefa3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "04a90fcf78edaca0a86c62b77d4fa638042fe582",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/100x-wrapup/SKILL.md",
+          "sha": "b78b69d25baf50a75c2fa6f739953f436b4272ba",
+          "size": 4614,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "add-captions",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/add-captions",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/add-captions/SKILL.md",
+          "sha": "f4443f4c6650b5a6ece255bff4c832b8852dbe2c",
+          "size": 5573,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "add-music",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/add-music",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/add-music/SKILL.md",
+          "sha": "fef35c28ae4b1e0c272567dd0a5957682519d8e0",
+          "size": 4506,
           "mode": "100644"
         }
       ]
