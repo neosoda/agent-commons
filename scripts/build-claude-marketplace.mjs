@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
@@ -11,8 +12,9 @@ const catalog = new Map(read('catalog/skills.json').skills.map(s=>[s.id,s]));
 const locked = new Map(read('catalog/bundled-skills.json').skills.map(s=>[s.id,s]));
 const write = process.argv.includes('--write');
 const expected = new Map();
+const modes = new Map();
 const seen = new Set();
-const register = (p,b) => { assert(!expected.has(p),'Duplicate path: '+p); expected.set(p,Buffer.isBuffer(b)?b:Buffer.from(b)); };
+const register = (p,b,mode='100644') => { assert(!expected.has(p),'Duplicate path: '+p); expected.set(p,Buffer.isBuffer(b)?b:Buffer.from(b)); modes.set(p,mode); };
 function walk(dir, base='') {
   const full = path.join(root,dir,base);
   const st = fs.lstatSync(full);
@@ -42,7 +44,15 @@ for(const pack of packs) {
     const files=walk(source);
     assert(files.includes('SKILL.md')&&files.includes(l.licensePath),'Missing skill or license: '+id);
     assert.deepEqual(files.slice().sort(),l.files.map(f=>f.path).sort(),'Untracked bundled files: '+id);
-    for(const file of files) register(dir+'/skills/'+id+'/'+file,fs.readFileSync(path.join(root,source,file)));
+    const byPath = new Map(l.files.map(f=>[f.path,f]));
+    for(const file of files) {
+      const record = byPath.get(file);
+      const bytes = fs.readFileSync(path.join(root,source,file));
+      const sha = createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
+      assert(sha===record.sha,'Bundled blob mismatch: '+id+'/'+file);
+      assert(['100644','100755'].includes(record.mode),'Unsupported Git mode: '+id+'/'+file);
+      register(dir+'/skills/'+id+'/'+file,bytes,record.mode);
+    }
     credits+='- '+id+': '+c.author+' — '+c.repository+' ('+c.license+'); pinned ref '+c.ref+'. License: '+c.licenseEvidence+'\n';
   }
   register(dir+'/CREDITS.md',credits);
@@ -56,7 +66,14 @@ if(fs.existsSync(path.join(root,'.claude-plugin'))) {
 }
 for(const [p,bytes] of expected) {
   const dest=path.join(root,p);
-  if(write) {fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,bytes);}
-  else assert(fs.existsSync(dest)&&fs.readFileSync(dest).equals(bytes),'Marketplace drift: '+p+'; run npm run marketplace:generate');
+  const executable = modes.get(p)==='100755';
+  if(write) {
+    fs.mkdirSync(path.dirname(dest),{recursive:true});
+    fs.writeFileSync(dest,bytes);
+    if(process.platform!=='win32') fs.chmodSync(dest,executable?0o755:0o644);
+  } else {
+    assert(fs.existsSync(dest)&&fs.readFileSync(dest).equals(bytes),'Marketplace drift: '+p+'; run npm run marketplace:generate');
+    if(process.platform!=='win32') assert(Boolean(fs.statSync(dest).mode & 0o100)===executable,'Marketplace executable mode drift: '+p);
+  }
 }
 console.log('Claude marketplace: '+packs.length+' packs, '+seen.size+' bundled skills, '+expected.size+' files '+(write?'generated':'verified')+'.');

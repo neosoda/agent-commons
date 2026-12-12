@@ -3,3 +3,7 @@ skills/production-readiness/**/*.md text eol=lf
 
 # Bundled resources are verified against immutable upstream Git blob hashes.
 skills/** -text
+
+# Native marketplace copies must preserve exact upstream bytes on every OS.
+plugins/** -text
+.claude-plugin/** text eol=lf
