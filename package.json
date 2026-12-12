@@ -38,6 +38,7 @@
   "types": "./dist/index.d.ts",
   "files": [
     "catalog",
+    "skills",
     "dist/agents",
     "dist/extensions",
     "dist/mcp",

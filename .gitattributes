@@ -1,2 +1,5 @@
 # Preserve pinned Production Readiness Markdown blobs and token budgets on every OS.
 skills/production-readiness/**/*.md text eol=lf
+
+# Bundled resources are verified against immutable upstream Git blob hashes.
+skills/** -text
