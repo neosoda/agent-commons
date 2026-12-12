@@ -1,0 +1,89 @@
+[
+  {
+    "name": "agent-commons-core",
+    "description": "Autonomous workflows, Loop Engineering, context budgeting and approval gates.",
+    "skills": [
+      "universal-product-engineering",
+      "verification-loop",
+      "context-budget",
+      "bounded-orchestration-contract",
+      "operator-approval-loop",
+      "find-skills",
+      "prompt-optimizer",
+      "compaction-survival"
+    ]
+  },
+  {
+    "name": "agent-commons-dev",
+    "description": "Development, architecture, tests, release readiness and DevOps.",
+    "skills": [
+      "production-readiness",
+      "improve",
+      "coding-standards",
+      "tdd-workflow",
+      "e2e-testing",
+      "safe-refactor",
+      "typescript-patterns",
+      "api-design",
+      "git-workflow",
+      "docker-patterns",
+      "docs-governance",
+      "browser-qa"
+    ]
+  },
+  {
+    "name": "agent-commons-design",
+    "description": "UX/UI, visual design systems, accessibility, motion and anti-slop review.",
+    "skills": [
+      "ux-psychology",
+      "impeccable",
+      "anti-ui-slop",
+      "frontend-design",
+      "frontend-design-direction",
+      "frontend-a11y",
+      "design-system",
+      "ui-design",
+      "ui-ux-pro-max",
+      "emil-design-eng",
+      "image-to-ui",
+      "animation-performance",
+      "improve-animations",
+      "review-animations",
+      "uizze-ui",
+      "scroll-world"
+    ]
+  },
+  {
+    "name": "agent-commons-security",
+    "description": "Defensive security, threat modeling and dependency review.",
+    "skills": [
+      "security-audit",
+      "security-review",
+      "security-scan",
+      "threat-model",
+      "agent-security-hardening",
+      "skill-inspector",
+      "mcp-dependency-review"
+    ]
+  },
+  {
+    "name": "agent-commons-marketing",
+    "description": "SEO/GEO, marketing psychology, positioning and launch planning.",
+    "skills": [
+      "claude-seo",
+      "marketing-psychology",
+      "founder-marketing",
+      "founder-brand",
+      "founder-launch"
+    ]
+  },
+  {
+    "name": "agent-commons-mcp",
+    "description": "MCP development skills and optional local XERJ connector (preinstalled executable required).",
+    "skills": [
+      "mcp-builder",
+      "mcp-server-patterns",
+      "skill-host-compat"
+    ]
+  }
+]
