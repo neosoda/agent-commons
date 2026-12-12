@@ -597,6 +597,188 @@
       ]
     },
     {
+      "id": "frontend-design-direction",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/frontend-design-direction",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/frontend-design-direction/SKILL.md",
+          "sha": "6139c73ec7de85b33d62f121cb263f95dfd69f8c",
+          "size": 8820,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/check-evidence.js",
+          "upstreamPath": "skills/frontend-design-direction/scripts/check-evidence.js",
+          "sha": "a45d0f2b34b6385c24afcaa24e906f7976b86ff6",
+          "size": 3715,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "frontend-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/frontend-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/frontend-patterns/SKILL.md",
+          "sha": "a63977a8b0a8896217a884cdf9e6d49fc8771be6",
+          "size": 15432,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "git-workflow",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/git-workflow",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/git-workflow/SKILL.md",
+          "sha": "81a858d3a79344a6879fa60322b5a36cdf758206",
+          "size": 15308,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "github-ops",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/github-ops",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/github-ops/SKILL.md",
+          "sha": "dbbe7b129d9d722e8f0e622c3d8f045fc97bd855",
+          "size": 6202,
+          "mode": "100644"
+        },
+        {
+          "path": "references/ecc-release-checklist.md",
+          "upstreamPath": "skills/github-ops/references/ecc-release-checklist.md",
+          "sha": "b9929d62bf0ddb79d34d3b0271458434a7da357d",
+          "size": 6940,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "homelab-network-readiness",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/homelab-network-readiness",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/homelab-network-readiness/SKILL.md",
+          "sha": "8e41e52177231f6866eacb9c939ce202abe67e02",
+          "size": 7782,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "homelab-network-setup",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/homelab-network-setup",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/homelab-network-setup/SKILL.md",
+          "sha": "b4cbbef8272ca12aa3de0d27002f078ec43b66c8",
+          "size": 4432,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "homelab-pihole-dns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/homelab-pihole-dns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/homelab-pihole-dns/SKILL.md",
+          "sha": "3dfa5b1b2ce6940f27f98df244f6d978d2aca0f9",
+          "size": 9592,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "improve",
       "repository": "https://github.com/shadcn/improve",
       "ref": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
