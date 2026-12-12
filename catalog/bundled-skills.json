@@ -2,6 +2,126 @@
   "schemaVersion": 1,
   "skills": [
     {
+      "id": "agent-architecture-audit",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-architecture-audit",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-architecture-audit/SKILL.md",
+          "sha": "a3c2caa67b0ca7e5323d4e853d898f599694ff10",
+          "size": 10278,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "agent-eval",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-eval",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-eval/SKILL.md",
+          "sha": "c082704f19ad58e8f0aa986a25f1da0b29809922",
+          "size": 4696,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "agent-harness-construction",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-harness-construction",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-harness-construction/SKILL.md",
+          "sha": "6f828f92298e9c534c9af1e7f0e9832ef7443a2d",
+          "size": 2100,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "agent-introspection-debugging",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-introspection-debugging",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-introspection-debugging/SKILL.md",
+          "sha": "7f40c4579f09b15884e7e4e22635ccd41e1ba1a7",
+          "size": 5627,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "agent-security-hardening",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-security-hardening",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-security-hardening/SKILL.md",
+          "sha": "726cd3e2e01e7b03103c98639585868dd3afc392",
+          "size": 10678,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-skills",
       "repository": "https://github.com/vercel-labs/skills",
       "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
