@@ -672,6 +672,58 @@
       ]
     },
     {
+      "id": "agent-desktop",
+      "repository": "https://github.com/vercel-labs/agent-desktop",
+      "ref": "8ffecc1d3d088727f8d84baf4dde0224aab2e8ad",
+      "path": "skills/agent-desktop",
+      "licenseEvidence": "https://github.com/vercel-labs/agent-desktop/blob/8ffecc1d3d088727f8d84baf4dde0224aab2e8ad/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-desktop/SKILL.md",
+          "sha": "54019181f8d676a2a0581262dd175b21f367e711",
+          "size": 10118,
+          "mode": "100644"
+        },
+        {
+          "path": "references/commands-interaction.md",
+          "upstreamPath": "skills/agent-desktop/references/commands-interaction.md",
+          "sha": "983d621594b72f287c1fe1c977040971703c9a67",
+          "size": 22477,
+          "mode": "100644"
+        },
+        {
+          "path": "references/commands-observation.md",
+          "upstreamPath": "skills/agent-desktop/references/commands-observation.md",
+          "sha": "9afed7ab368f1aa9ec44452442f78fe4912e9357",
+          "size": 12069,
+          "mode": "100644"
+        },
+        {
+          "path": "references/commands-system.md",
+          "upstreamPath": "skills/agent-desktop/references/commands-system.md",
+          "sha": "4f5901577a37abbdc50b7e9db0e4f944d5d975fc",
+          "size": 24921,
+          "mode": "100644"
+        },
+        {
+          "path": "references/workflows.md",
+          "upstreamPath": "skills/agent-desktop/references/workflows.md",
+          "sha": "22157384a2bb1b95016d373499201ae05fd2d552",
+          "size": 9078,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "agent-eval",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -6376,6 +6428,44 @@
           "upstreamPath": "skills/ui-radar/SKILL.md",
           "sha": "77de69c7ad9db38331b52d59d47b2ad15f215357",
           "size": 4739,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "uizze-ui",
+      "repository": "https://github.com/uizze/uizze",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "path": "skills/uizze-ui",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/uizze-ui/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/uizze-ui/LICENSE",
+          "sha": "ac602842d08afe0af4da9d926ce6994fb668526e",
+          "size": 1062,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/uizze-ui/README.md",
+          "sha": "45b1eb55d8c2005e2588c5d2e30347b3e66502a3",
+          "size": 1533,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/uizze-ui/SKILL.md",
+          "sha": "05cd0e6e01ec2c3a9a3e8678a85cd5d5385dabfc",
+          "size": 4729,
+          "mode": "100644"
+        },
+        {
+          "path": "references/workflow.md",
+          "upstreamPath": "skills/uizze-ui/references/workflow.md",
+          "sha": "926fcb1913b2bb1adf8bc107bcb6b53cf28f872f",
+          "size": 4508,
           "mode": "100644"
         }
       ]
