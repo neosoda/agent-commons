@@ -1198,6 +1198,268 @@
       ]
     },
     {
+      "id": "cavecrew",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/cavecrew",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/cavecrew/README.md",
+          "sha": "0801ba0d144100f22dc6f2f522aad7dfc6325b4f",
+          "size": 2873,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/cavecrew/SKILL.md",
+          "sha": "71cb6254e00f59e2f167b15d14f1450af2dbc251",
+          "size": 3777,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-commit",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-commit",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/caveman-commit/README.md",
+          "sha": "d5aee01395009525d3b4f68e80764cbc3de6bf57",
+          "size": 1226,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-commit/SKILL.md",
+          "sha": "e13d6afc293d3bdebbefe8b23a9d09144595e874",
+          "size": 2371,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-discover",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-discover",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-discover/SKILL.md",
+          "sha": "22e7e27433b40dc811a34f94e5213a4941ef7dd2",
+          "size": 5276,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-evidence-review",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-evidence-review",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-evidence-review/SKILL.md",
+          "sha": "451447e385bb7f4e0ce21d92d6e9827fa028e4c8",
+          "size": 3734,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-explore",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-explore",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-explore/SKILL.md",
+          "sha": "5bc2aa79833d34c411b5680ed0e7c60496982426",
+          "size": 1970,
+          "mode": "100644"
+        },
+        {
+          "path": "package.json",
+          "upstreamPath": "skills/caveman-explore/package.json",
+          "sha": "8de8abf9b4fcd054f1ad97d81e0d7e15c0dd88a4",
+          "size": 354,
+          "mode": "100644"
+        },
+        {
+          "path": "tests/skill-file.test.mjs",
+          "upstreamPath": "skills/caveman-explore/tests/skill-file.test.mjs",
+          "sha": "85b78e30025658748f783fec7a1b65f65e4c0a23",
+          "size": 2157,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-help",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-help",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/caveman-help/README.md",
+          "sha": "1ee3b4e499c6ef0605aa28a94b80284b15ed4b95",
+          "size": 1085,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-help/SKILL.md",
+          "sha": "7805b3748cb95baca18a8be324f8d8597216e947",
+          "size": 2771,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-learn",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-learn",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "CLAUDE.md",
+          "upstreamPath": "skills/caveman-learn/CLAUDE.md",
+          "sha": "44a1110753444879e942994450ef01d457de584b",
+          "size": 1886,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "skills/caveman-learn/README.md",
+          "sha": "ccecb9abd3e60e04a203f56c6c1d17f63d59c0e3",
+          "size": 1829,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-learn/SKILL.md",
+          "sha": "8dc2c2d4a6cc9e4f3c5a1184af02a2f349477110",
+          "size": 11515,
+          "mode": "100644"
+        },
+        {
+          "path": "package.json",
+          "upstreamPath": "skills/caveman-learn/package.json",
+          "sha": "9f03489b6b7b80fbe257e17de1f9e810c031cfb2",
+          "size": 530,
+          "mode": "100644"
+        },
+        {
+          "path": "tests/index.js",
+          "upstreamPath": "skills/caveman-learn/tests/index.js",
+          "sha": "2c85b56e0d2901b7a6e1d3eb66cfbd981f4f21d9",
+          "size": 32,
+          "mode": "100644"
+        },
+        {
+          "path": "tests/skill-file.test.mjs",
+          "upstreamPath": "skills/caveman-learn/tests/skill-file.test.mjs",
+          "sha": "838351b360e19a63627a97179b1e8d6c6aeeb4e9",
+          "size": 2847,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "caveman-manage",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
+      "path": "skills/caveman-manage",
+      "licenseEvidence": "https://github.com/JuliusBrussee/caveman/blob/9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/caveman-manage/SKILL.md",
+          "sha": "a1395b535fd9cb0a03dd3ce099a6b56a2f6a9076",
+          "size": 3916,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "change-impact",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
