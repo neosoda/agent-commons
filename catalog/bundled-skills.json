@@ -1745,6 +1745,295 @@
       ]
     },
     {
+      "id": "founder-brand",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-brand",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-brand/SKILL.md",
+          "sha": "80bbd98ed0de42e695b09c065377e089868bc366",
+          "size": 3149,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-cfo",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-cfo",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-cfo/SKILL.md",
+          "sha": "4f58c502465f3a32aab45b0aff3c9d07287aa3d7",
+          "size": 4567,
+          "mode": "100644"
+        },
+        {
+          "path": "example.json",
+          "upstreamPath": "skills/founder-cfo/example.json",
+          "sha": "456e7f2bff9c3547bc59c8181b05f749eee51ad5",
+          "size": 865,
+          "mode": "100644"
+        },
+        {
+          "path": "unit_economics.py",
+          "upstreamPath": "skills/founder-cfo/unit_economics.py",
+          "sha": "2221d37b0352b818995e885f893397b63249e556",
+          "size": 12065,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-competitors",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-competitors",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-competitors/SKILL.md",
+          "sha": "8bb02d09f19d106048f9789defaf971f037c5125",
+          "size": 3373,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-consumer",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-consumer",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-consumer/SKILL.md",
+          "sha": "790de6c3f4a7c5fec9d794c4f528c450dcdd6638",
+          "size": 5767,
+          "mode": "100644"
+        },
+        {
+          "path": "customer.example.json",
+          "upstreamPath": "skills/founder-consumer/customer.example.json",
+          "sha": "beaaad3a40722aa6fe57a3fe65e0b15ec1870b15",
+          "size": 1702,
+          "mode": "100644"
+        },
+        {
+          "path": "panel.py",
+          "upstreamPath": "skills/founder-consumer/panel.py",
+          "sha": "b59d0a7f88687911e62b7ff221a3757ed5d65eb9",
+          "size": 19194,
+          "mode": "100644"
+        },
+        {
+          "path": "pitch.example.md",
+          "upstreamPath": "skills/founder-consumer/pitch.example.md",
+          "sha": "eb91908a2713430e3708498cf217ae6050d91a8b",
+          "size": 238,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-launch",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-launch",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-launch/SKILL.md",
+          "sha": "81342f836aa5493718de40946e169f3a38402c18",
+          "size": 2844,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-marketing",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-marketing",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-marketing/SKILL.md",
+          "sha": "c61a4544b07c72071b7028dcc22ed22d6a8ca4cc",
+          "size": 3356,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-offer",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-offer",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-offer/SKILL.md",
+          "sha": "d5e12c9b9400493cce2cfec74827578f873a2255",
+          "size": 3576,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-ops",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-ops",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-ops/SKILL.md",
+          "sha": "649d56cd238e37f4d2faa408e1a3be4fa189cbe1",
+          "size": 3035,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-plan",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-plan",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-plan/SKILL.md",
+          "sha": "a774c944dfcefd5c0f4c450ee8a89aec2d8a8207",
+          "size": 3430,
+          "mode": "100644"
+        },
+        {
+          "path": "compile.py",
+          "upstreamPath": "skills/founder-plan/compile.py",
+          "sha": "dd8b60b0ff98a811829d129127640f744313ace7",
+          "size": 7785,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "founder-pricing",
+      "repository": "https://github.com/Jakeschincariol/founder-skill",
+      "ref": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "path": "skills/founder-pricing",
+      "licenseEvidence": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/founder-pricing/SKILL.md",
+          "sha": "3f8ba70a47e9dc3665c509f258b1cfa8cd52b012",
+          "size": 3528,
+          "mode": "100644"
+        },
+        {
+          "path": "van_westendorp.py",
+          "upstreamPath": "skills/founder-pricing/van_westendorp.py",
+          "sha": "618e605a8926e72b597d5451a6788a18a7457c37",
+          "size": 6952,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "frontend-design",
       "repository": "https://github.com/anthropics/skills",
       "ref": "ca45fc496a3436251f191354091d557da31c15b5",
