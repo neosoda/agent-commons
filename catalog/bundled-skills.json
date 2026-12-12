@@ -3766,6 +3766,30 @@
       ]
     },
     {
+      "id": "image-to-ui",
+      "repository": "https://github.com/uizze/uizze",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "path": "skills/image-to-ui",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/image-to-ui/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/image-to-ui/LICENSE",
+          "sha": "ac602842d08afe0af4da9d926ce6994fb668526e",
+          "size": 1062,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/image-to-ui/SKILL.md",
+          "sha": "6d1ab9dd98b9f0b228911b6bd91d61fd529c43ab",
+          "size": 3153,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "implement-spec",
       "repository": "https://github.com/mattpocock/skills",
       "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
@@ -5699,6 +5723,44 @@
       ]
     },
     {
+      "id": "standup",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/standup",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/standup/SKILL.md",
+          "sha": "0a640508adc074cb134f8769e531ed5bcb0881b2",
+          "size": 6694,
+          "mode": "100644"
+        },
+        {
+          "path": "agent-brief.md",
+          "upstreamPath": "plugin/skills/standup/agent-brief.md",
+          "sha": "70e46bbfb6194fb37535613cd0a546ecc09f997a",
+          "size": 2173,
+          "mode": "100644"
+        },
+        {
+          "path": "standup.mjs",
+          "upstreamPath": "plugin/skills/standup/standup.mjs",
+          "sha": "88567b5ff77540836b1bf0c74acf6f68ec25e17f",
+          "size": 22168,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "surgical-patch",
       "repository": "https://github.com/JuliusBrussee/caveman",
       "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
@@ -6015,6 +6077,30 @@
       ]
     },
     {
+      "id": "timeline-report",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/timeline-report",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/timeline-report/SKILL.md",
+          "sha": "5e240e8680fe708b6b266407d9c345268518ab87",
+          "size": 12571,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "to-spec",
       "repository": "https://github.com/mattpocock/skills",
       "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
@@ -6144,6 +6230,152 @@
           "upstreamPath": "skills/typescript-patterns/SKILL.md",
           "sha": "e05cc05809fa0e8d74bf86b6295172539743f3a2",
           "size": 23655,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ui-design",
+      "repository": "https://github.com/uizze/uizze",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "path": "skills/ui-design",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-design/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "CHECKSUMS.sha256",
+          "upstreamPath": "skills/ui-design/CHECKSUMS.sha256",
+          "sha": "4e3594ac65ff700fe43f50186291e839b563aa55",
+          "size": 1263,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/ui-design/LICENSE",
+          "sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+          "size": 10766,
+          "mode": "100644"
+        },
+        {
+          "path": "MANIFEST.json",
+          "upstreamPath": "skills/ui-design/MANIFEST.json",
+          "sha": "ed56695ca8841895d7fe9a17537c7e9e656f7383",
+          "size": 6180,
+          "mode": "100644"
+        },
+        {
+          "path": "MODIFICATIONS.md",
+          "upstreamPath": "skills/ui-design/MODIFICATIONS.md",
+          "sha": "9ac4dca2d96c3b4295a2f34cb783c616e264690a",
+          "size": 1761,
+          "mode": "100644"
+        },
+        {
+          "path": "NOTICE",
+          "upstreamPath": "skills/ui-design/NOTICE",
+          "sha": "7b07db580415fbda6dd417d9ffdfba64ae764a0c",
+          "size": 1835,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ui-design/SKILL.md",
+          "sha": "32c51b8d03e8bae52c0094b6ae04b2b5f45a4413",
+          "size": 3629,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/ui-design/agents/openai.yaml",
+          "sha": "e2235b39b9aa444214f1b260d05ff5eee37b7443",
+          "size": 245,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/audit.md",
+          "upstreamPath": "skills/ui-design/reference/audit.md",
+          "sha": "feadf1b68b8ed699b62a56ab0a41438e29cd91b2",
+          "size": 979,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/craft.md",
+          "upstreamPath": "skills/ui-design/reference/craft.md",
+          "sha": "35e4817d068e3746f8fa363d6663104e9f555dfb",
+          "size": 3276,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/distill.md",
+          "upstreamPath": "skills/ui-design/reference/distill.md",
+          "sha": "53d9ab65d377426e1810e6b4ee0a61b82fb8e870",
+          "size": 1103,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/ios.md",
+          "upstreamPath": "skills/ui-design/reference/ios.md",
+          "sha": "927af7ed235c32617c86323c7c7d8b5e3c759381",
+          "size": 1641,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/new-work.md",
+          "upstreamPath": "skills/ui-design/reference/new-work.md",
+          "sha": "ec5b7e9380eea3f93b351d738c079a52e1d66038",
+          "size": 4941,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/operate.md",
+          "upstreamPath": "skills/ui-design/reference/operate.md",
+          "sha": "bc05cb8d038cb6926dcc11b66ace1e22374a558c",
+          "size": 1341,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/overdrive.md",
+          "upstreamPath": "skills/ui-design/reference/overdrive.md",
+          "sha": "40f49a5399702c0c7465ebdba5e5966c3eda2992",
+          "size": 5848,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/polish.md",
+          "upstreamPath": "skills/ui-design/reference/polish.md",
+          "sha": "7604d1a6901ee4aaf493727cdb2f239ec64b7a43",
+          "size": 1095,
+          "mode": "100644"
+        },
+        {
+          "path": "references/uizze-reference-policy.md",
+          "upstreamPath": "skills/ui-design/references/uizze-reference-policy.md",
+          "sha": "b3b098d258b06ccfb668a72eb15eaaabe542fa44",
+          "size": 2233,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ui-radar",
+      "repository": "https://github.com/uizze/uizze",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "path": "skills/ui-radar",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-radar/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/ui-radar/LICENSE",
+          "sha": "ac602842d08afe0af4da9d926ce6994fb668526e",
+          "size": 1062,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ui-radar/SKILL.md",
+          "sha": "77de69c7ad9db38331b52d59d47b2ad15f215357",
+          "size": 4739,
           "mode": "100644"
         }
       ]
@@ -6335,6 +6567,37 @@
       ]
     },
     {
+      "id": "version-bump",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/version-bump",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/version-bump/SKILL.md",
+          "sha": "9b722ea617869055a88ffd7d76fccd1d700d1427",
+          "size": 6657,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/generate_changelog.js",
+          "upstreamPath": "plugin/skills/version-bump/scripts/generate_changelog.js",
+          "sha": "c01472e1db4123b33dda60342d18ec39d95be313",
+          "size": 803,
+          "mode": "100755"
+        }
+      ]
+    },
+    {
       "id": "webapp-testing",
       "repository": "https://github.com/anthropics/skills",
       "ref": "ca45fc496a3436251f191354091d557da31c15b5",
@@ -6387,6 +6650,54 @@
       ]
     },
     {
+      "id": "weekly-digests",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/weekly-digests",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/weekly-digests/SKILL.md",
+          "sha": "9e687bd02b819b363129e8246d901701986f9f5f",
+          "size": 14236,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "what-the",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/what-the",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/what-the/SKILL.md",
+          "sha": "125af8aab5c5d0792cce5d4a9e21a8a504abf5a2",
+          "size": 248,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "windows-desktop-e2e",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -6406,6 +6717,30 @@
           "upstreamPath": "skills/windows-desktop-e2e/SKILL.md",
           "sha": "f965b043cee51ed1c464088c08b91cf05710d65f",
           "size": 30577,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "wowerpoint",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/wowerpoint",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/wowerpoint/SKILL.md",
+          "sha": "c0fc27f8105268ff1dc1a1347a26ace53f6b810e",
+          "size": 3776,
           "mode": "100644"
         }
       ]
