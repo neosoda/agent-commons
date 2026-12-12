@@ -174,7 +174,7 @@ export function renderPublicCatalogMarkdown(): string {
     catalog.generatedAt + '**; this does **not** certify code safety or grant additional redistribution rights.\n\n' +
     '| Skill | What it does | Category | Upstream / maintainer | Upstream license |\n' +
     '|:--|:--|:--|:--|:--|\n' + rows.join('\n') + '\n\n' +
-    'The links identify upstream files pinned to a reviewed Git commit. The bundled-skills manifest identifies the locally available subset; other entries remain references during migration.\n\n' +
+    'The links target upstream files pinned to a reviewed Git commit. The bundled-skills manifest identifies the locally available subset; other entries remain references during migration.\n\n' +
     'Browse locally: `agent-commons catalog list`, `agent-commons catalog search <query>`, ' +
     '`agent-commons catalog info <id>`.\n\n' +
     '> Source and license metadata have been checked, but individual executable scripts have not been security-audited. ' +
