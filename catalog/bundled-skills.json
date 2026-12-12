@@ -600,6 +600,54 @@
       ]
     },
     {
+      "id": "add-transitions",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/add-transitions",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/add-transitions/SKILL.md",
+          "sha": "2c0069ad4e287d10dda4111670297f8cf21489f3",
+          "size": 4493,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "add-voiceover",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/add-voiceover",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/add-voiceover/SKILL.md",
+          "sha": "ddb1ff1852236fe1b68c0bbb628a526c223d99aa",
+          "size": 4326,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "agent-architecture-audit",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -834,6 +882,30 @@
       ]
     },
     {
+      "id": "analyze-footage",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/analyze-footage",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/analyze-footage/SKILL.md",
+          "sha": "a0eebcb12ea5b3bc0a940d0ba29767577e05184d",
+          "size": 5317,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "architecture-decision-records",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1016,6 +1088,54 @@
       ]
     },
     {
+      "id": "create-short",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/create-short",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/create-short/SKILL.md",
+          "sha": "de7e12b6d451a6d68eb9c96402f81df4e523d84b",
+          "size": 7966,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "create-video",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/create-video",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/create-video/SKILL.md",
+          "sha": "1d33c277ae693ed30ecd7abd417eccf9e388281d",
+          "size": 8918,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "database-migrations",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1171,6 +1291,30 @@
       ]
     },
     {
+      "id": "find-footage",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/find-footage",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/find-footage/SKILL.md",
+          "sha": "3544e93fe33bc1bfcb95bf97e68e0a09ac969cd8",
+          "size": 3341,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-skills",
       "repository": "https://github.com/vercel-labs/skills",
       "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
@@ -1269,6 +1413,54 @@
           "upstreamPath": "skills/frontend-patterns/SKILL.md",
           "sha": "a63977a8b0a8896217a884cdf9e6d49fc8771be6",
           "size": 15432,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "generate-clip",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/generate-clip",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/generate-clip/SKILL.md",
+          "sha": "2867fd7e02165f2f460ccc330fd906f9bab5e13b",
+          "size": 6460,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "generate-image",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/generate-image",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/generate-image/SKILL.md",
+          "sha": "86896860aeb3e96da272ab60b8e5fc3acc794bfb",
+          "size": 5916,
           "mode": "100644"
         }
       ]
@@ -1937,6 +2129,149 @@
       ]
     },
     {
+      "id": "remotion-production",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/remotion-production",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/remotion-production/SKILL.md",
+          "sha": "f7eeb3d0112238fc98bacfd0a174a56f0dfeb5a9",
+          "size": 8827,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/animation-presets.md",
+          "upstreamPath": "skills/remotion-production/rules/animation-presets.md",
+          "sha": "0c80c3769143fabe6864d784dc93e741ec2e18ff",
+          "size": 4977,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/asset-management.md",
+          "upstreamPath": "skills/remotion-production/rules/asset-management.md",
+          "sha": "c94c36f4983a10e20667dc3f3871fb037b0a13ff",
+          "size": 7720,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/audio-integration.md",
+          "upstreamPath": "skills/remotion-production/rules/audio-integration.md",
+          "sha": "561962be1e893ce62c190e429dbdde8bfbe29fff",
+          "size": 7758,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/captions-workflow.md",
+          "upstreamPath": "skills/remotion-production/rules/captions-workflow.md",
+          "sha": "58afc6e1c599d37da2e82e1b080aca9d06d2a408",
+          "size": 8194,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/ci-rendering.md",
+          "upstreamPath": "skills/remotion-production/rules/ci-rendering.md",
+          "sha": "99a93f9f8197c1bf08019ada3fecd72d97944875",
+          "size": 5359,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/data-visualization.md",
+          "upstreamPath": "skills/remotion-production/rules/data-visualization.md",
+          "sha": "78abb3eaafd836ce42e4a70b2e4143018ec3b44d",
+          "size": 6265,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/elevenlabs-advanced.md",
+          "upstreamPath": "skills/remotion-production/rules/elevenlabs-advanced.md",
+          "sha": "74b4ce00516f2ad04e206f5d3d70fa0def980dfa",
+          "size": 9717,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/image-generation.md",
+          "upstreamPath": "skills/remotion-production/rules/image-generation.md",
+          "sha": "85d0f4376a255fa122fd0fb9e71d09dc505382df",
+          "size": 7382,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/music-scoring.md",
+          "upstreamPath": "skills/remotion-production/rules/music-scoring.md",
+          "sha": "f13475ce5dd7c5764540c5541233ffe36b6401c9",
+          "size": 5061,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/production-pipeline.md",
+          "upstreamPath": "skills/remotion-production/rules/production-pipeline.md",
+          "sha": "34240a20ad9e7fc0612e1e02504349f775d4f5eb",
+          "size": 9423,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/replicate-models.md",
+          "upstreamPath": "skills/remotion-production/rules/replicate-models.md",
+          "sha": "7fa8ef174d4b72f83d2a5d937746f7989a61ae16",
+          "size": 7042,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/sound-effects.md",
+          "upstreamPath": "skills/remotion-production/rules/sound-effects.md",
+          "sha": "d42014cafd6225660c2718da61f9d3d57736e353",
+          "size": 7420,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/stock-footage-workflow.md",
+          "upstreamPath": "skills/remotion-production/rules/stock-footage-workflow.md",
+          "sha": "f8f7af678a737981eea2e8bc86e712030ee43175",
+          "size": 5915,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/video-analysis.md",
+          "upstreamPath": "skills/remotion-production/rules/video-analysis.md",
+          "sha": "95d6f5b898430cbe6b406bdedc9fd71d258574ac",
+          "size": 9423,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/video-generation.md",
+          "upstreamPath": "skills/remotion-production/rules/video-generation.md",
+          "sha": "182e85c82ca8749050272b51a82c26a998073232",
+          "size": 9658,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/visual-effects.md",
+          "upstreamPath": "skills/remotion-production/rules/visual-effects.md",
+          "sha": "744d06cc109b28cc7578a657bdef1656120d682a",
+          "size": 5565,
+          "mode": "100644"
+        },
+        {
+          "path": "rules/voiceover-sync.md",
+          "upstreamPath": "skills/remotion-production/rules/voiceover-sync.md",
+          "sha": "d71a2024fe3d4c4bbeaf153c79c663dddebdd57c",
+          "size": 5256,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "repo-scan",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1956,6 +2291,30 @@
           "upstreamPath": "skills/repo-scan/SKILL.md",
           "sha": "c2f40eee7ae20da55f5b9e60b658d0574e5cf18d",
           "size": 7242,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "review-video",
+      "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
+      "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
+      "path": "skills/review-video",
+      "licenseEvidence": "https://github.com/DojoCodingLabs/remotion-superpowers/blob/970efd2d2f4ce2492231a31ee684c2ead883f4bc/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "914f6aea20a00a4da7a218e6c58b577334ca3a0a",
+          "size": 1073,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/review-video/SKILL.md",
+          "sha": "8eddbe086a5869e59c31b705053ffce3b002290d",
+          "size": 8352,
           "mode": "100644"
         }
       ]
