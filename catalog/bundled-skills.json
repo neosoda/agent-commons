@@ -932,13 +932,6 @@
           "mode": "100644"
         },
         {
-          "path": ".gitignore",
-          "upstreamPath": ".gitignore",
-          "sha": "78c4755ae314d137147e015fcbcedb22ae82aeb7",
-          "size": 502,
-          "mode": "100644"
-        },
-        {
           "path": "AGENTS.md",
           "upstreamPath": "AGENTS.md",
           "sha": "1465a7700ec7befef9d147d08784b8469c7bfe4b",
@@ -7482,13 +7475,6 @@
       "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
       "licensePath": "LICENSE",
       "files": [
-        {
-          "path": ".gitignore",
-          "upstreamPath": "skills/embedded-captions/.gitignore",
-          "sha": "8700818eef217cd3e5f483c27d2611e932d53eea",
-          "size": 516,
-          "mode": "100644"
-        },
         {
           "path": "CATALOG.md",
           "upstreamPath": "skills/embedded-captions/CATALOG.md",
@@ -14418,13 +14404,6 @@
       "licensePath": "LICENSE",
       "files": [
         {
-          "path": ".gitignore",
-          "upstreamPath": "skills/media-use/.gitignore",
-          "sha": "17df1e2dbcfacf1e381b6153b10eac6002151231",
-          "size": 17,
-          "mode": "100644"
-        },
-        {
           "path": "LICENSE",
           "upstreamPath": "LICENSE",
           "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
@@ -18380,25 +18359,11 @@
           "mode": "100644"
         },
         {
-          "path": "assets/test-corpus/.gitignore",
-          "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/.gitignore",
-          "sha": "89d8102e436a750c6c2fa436ff0eae9c1cf21a11",
-          "size": 16,
-          "mode": "100644"
-        },
-        {
           "path": "assets/test-corpus/run.sh",
           "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/run.sh",
           "sha": "50920be7a7ba17a779304fd7c89f6ebb39214172",
           "size": 8421,
           "mode": "100755"
-        },
-        {
-          "path": "assets/test-corpus/tier-1-title-card/.gitignore",
-          "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/.gitignore",
-          "sha": "d45877158704c5d5ba94f6ab4cb3011aa3c376b8",
-          "size": 128,
-          "mode": "100644"
         },
         {
           "path": "assets/test-corpus/tier-1-title-card/README.md",
@@ -18468,13 +18433,6 @@
           "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/tsconfig.json",
           "sha": "eb6f0f806538ff0e3cd203d339f52f836c6040ab",
           "size": 337,
-          "mode": "100644"
-        },
-        {
-          "path": "assets/test-corpus/tier-2-multi-scene/.gitignore",
-          "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/.gitignore",
-          "sha": "def72ea0190faeb1b758f0e213d7f7399ea36f05",
-          "size": 215,
           "mode": "100644"
         },
         {
@@ -18567,13 +18525,6 @@
           "sha": "918212337d447e5cbb20b8c2066b726a6b9f58fb",
           "size": 1244,
           "mode": "100755"
-        },
-        {
-          "path": "assets/test-corpus/tier-3-data-driven/.gitignore",
-          "upstreamPath": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/.gitignore",
-          "sha": "d45877158704c5d5ba94f6ab4cb3011aa3c376b8",
-          "size": 128,
-          "mode": "100644"
         },
         {
           "path": "assets/test-corpus/tier-3-data-driven/README.md",
@@ -19200,13 +19151,6 @@
           "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/scene-brief.md",
           "sha": "122b394304206f7274e37701ca8a595106bcb21d",
           "size": 6435,
-          "mode": "100644"
-        },
-        {
-          "path": "assets/scaffold/.gitignore",
-          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/.gitignore",
-          "sha": "ef0961bde7b8be50f8bfb0940c57838fdb54fe07",
-          "size": 45,
           "mode": "100644"
         },
         {
@@ -20097,13 +20041,6 @@
       "licenseEvidence": "https://github.com/ecapri-dev/simulab-skill/blob/a0561f868d9c642d92c667294d98b98c367a45ab/LICENSE",
       "licensePath": "LICENSE",
       "files": [
-        {
-          "path": ".gitignore",
-          "upstreamPath": ".gitignore",
-          "sha": "0f6690d369a629f4644d323d35fad17f16c6b8b5",
-          "size": 131,
-          "mode": "100644"
-        },
         {
           "path": "CATALOGO.md",
           "upstreamPath": "CATALOGO.md",
@@ -25485,9 +25422,9 @@
     {
       "id": "universal-product-engineering",
       "repository": "https://github.com/neosoda/agent-commons",
-      "ref": "e120def63e34a90fa8720f645980d9f189f4339b",
+      "ref": "36ae5b051402df1cfd1b0e913fe47cca414ffb01",
       "path": "skills/universal-product-engineering",
-      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/e120def63e34a90fa8720f645980d9f189f4339b/LICENSE",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/36ae5b051402df1cfd1b0e913fe47cca414ffb01/LICENSE",
       "licensePath": "LICENSE",
       "files": [
         {
@@ -25500,8 +25437,8 @@
         {
           "path": "SKILL.md",
           "upstreamPath": "skills/universal-product-engineering/SKILL.md",
-          "sha": "8076dc46f0ef17dee2c0232f0c8810e500136a10",
-          "size": 15869,
+          "sha": "da4918fc236652156fa21e66f8462c71f03a20a0",
+          "size": 18174,
           "mode": "100644"
         }
       ]
@@ -25652,13 +25589,6 @@
       "licenseEvidence": "https://github.com/ninjasweb/video-engine-skill/blob/cf35b05a9ecf3e878eff30c9ffaa8a911248d7c5/LICENSE",
       "licensePath": "LICENSE",
       "files": [
-        {
-          "path": ".gitignore",
-          "upstreamPath": ".gitignore",
-          "sha": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
-          "size": 10,
-          "mode": "100644"
-        },
         {
           "path": "CHANGELOG.md",
           "upstreamPath": "CHANGELOG.md",

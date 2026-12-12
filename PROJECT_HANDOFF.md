@@ -1,6 +1,6 @@
 # Agent Commons — reprise opérationnelle
 
-**État de référence : 28 novembre 2026.** Vérifier les commits, PR et workflows **en direct** avant toute modification ; aucun SHA de ce fichier ne remplace GitHub.
+**État de référence : 12 décembre 2026.** Vérifier les commits, PR et workflows **en direct** avant toute modification ; aucun SHA de ce fichier ne remplace GitHub.
 
 ## État prouvé
 
@@ -8,6 +8,7 @@
 - Dernière release publique : [`v0.6.1`](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) publiée le 28/11/2026 sur le tag `v0.6.1` → `2570fabf772548ec678156347525c5eb513c4da4` (PR #129), avec `AgentCommons-win-x64-portable.zip` et `.sha256` vérifiés ([preuve de livraison](docs/releases/v0.6.1.md)). Aucune publication npm.
 - `main` est protégé par un ruleset : **11 contrôles requis** (6 tests OS/Node, 3 XERJ réels, Chromium, Windows portable) sur une branche à jour avec `main`. L'auto-merge GitHub est désactivé : fusionner à la main avec `gh pr merge --squash --match-head-commit <sha>`.
 - 21 environnements IA reconnus, 253 skills et 11 MCP **référencés** (dont 13 compétences optionnelles 100x Engineer v0.1.1, XERJ et Sellbird) ; référencé ≠ installé ≠ opérationnel.
+- **Bibliothèque autonome hors ligne (`catalog/bundled-skills.json`) :** **248 / 253 skills** physiquement intégrés sous `skills/` avec provenance épinglée, licence vérifiée et empreintes blob SHA-1 validées par le moteur `src/library/ingest.ts` (`GitRunner.withStream`, récupération mutualisée par `(repository, ref)`, `GIT_NO_LAZY_FETCH=1`, vidange EOF tar, support `installPaths`/`entrypoint`). **5 exceptions documentées :** `lemo-opuscar` (`LEGAL_LICENSE` : `CC-BY-NC-4.0`, redistribution commerciale non autorisée), `agent-cost-report` (`SECRET_DETECTED` : fixture de test `sk-or-...`), `video-shotcraft` (`SYMLINK_UNSUPPORTED` : lien symbolique `workbench/demosrc`), `3dviz-pro-max` (`OVERSIZED` : 805 fichiers / `.glb`), `brag` (`OVERSIZED` : 15,82 Mo / `.mp3`).
 - Gestion/synchronisation skills et MCP, snapshots, Extension Manager (incluant CLI/skills 100x Engineer avec profils `lite`/`standard`/`deep` et garde-fous SHA-256) et Skill Hub local. Runtime de missions local **expérimental** : correctif Windows 8.3 (PR #117), outils MCP autorisés un par un (environnement par liste blanche), plan/checkpoints, interruption d'outil sur perte de bail/pause/annulation, mémoire SQLite FTS5, file/worker avec état et preuves 100x visibles dans Mission Control, drain de maintenance transactionnel, avis CLI consultatifs.
 
 - Skill original `production-readiness` v1.1 : 93 contrôles, catalogue épinglé, installation/synchronisation explicites ; aucun nouveau moteur, aucun déploiement implicite. La recette sur un projet réel reste à effectuer.
@@ -20,7 +21,7 @@ La CI et les tests simulés ne prouvent **pas** une recette complète Windows 11
 
 ## Prochaine action concrète
 
-**P0 bibliothèque autonome :** valider le premier lot via les 11 contrôles requis, puis réaligner le pin de `universal-product-engineering` et intégrer les ressources restantes par lots avec provenance, licences, intégrité et tests hors ligne. Le manifeste `catalog/bundled-skills.json` contient cinq entrées ; les autres restent à intégrer. La recette matérielle de la [roadmap](docs/ROADMAP.md) et le déploiement SentinelBrain restent à prouver.
+Valider les 11 contrôles requis de la PR #142 sur le SHA exact, fusionner sur `main`, recontrôler `main`, puis publier la release suivante (`v0.6.2`) si demandée ; la recette matérielle de la [roadmap](docs/ROADMAP.md) et le déploiement SentinelBrain restent à prouver.
 
 ## Reprise rapide pour un agent neuf
 

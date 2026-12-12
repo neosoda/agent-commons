@@ -51,10 +51,11 @@ export function readBundledManifest(): BundleEntry[] {
 export function readBundledSkill(skill: PublicSkill): { fetchJson: FetchJson; licensePath: string } | null {
   const entry = readBundledManifest().find(s => s.id === skill.id);
   if (!entry) return null;
+  const entryPoint = skill.entrypoint ?? 'SKILL.md';
   if (entry.repository !== skill.repository || entry.ref !== skill.ref || entry.path !== skill.path ||
-      entry.licenseEvidence !== skill.licenseEvidence || skill.entrypoint ||
+      entry.licenseEvidence !== skill.licenseEvidence || !safePath(entryPoint) ||
       !safePath(entry.licensePath) || !Array.isArray(entry.files) ||
-      entry.files.length < 1 || entry.files.length > 150) {
+      entry.files.length < 1 || entry.files.length > 400) {
     throw new Error('Bundled skill provenance mismatch: ' + skill.id);
   }
   const prefix = skill.path === '.' ? '' : skill.path + '/';
@@ -71,7 +72,7 @@ export function readBundledSkill(skill: PublicSkill): { fetchJson: FetchJson; li
   }
   for (const f of entry.files) {
     if (!f || !safePath(f.path) || !safePath(f.upstreamPath) || !shaPattern.test(f.sha) ||
-        !Number.isSafeInteger(f.size) || f.size < 0 || f.size > 1024 * 1024 ||
+        !Number.isSafeInteger(f.size) || f.size < 0 || f.size > 2 * 1024 * 1024 ||
         !['100644', '100755'].includes(f.mode) || names.has(f.path.toLowerCase()) ||
         (f.path === entry.licensePath ? f.upstreamPath !== upstreamLicense : f.upstreamPath !== prefix + f.path)) {
       throw new Error('Unsafe or unpinned bundled skill entry: ' + skill.id);
@@ -91,13 +92,13 @@ export function readBundledSkill(skill: PublicSkill): { fetchJson: FetchJson; li
       throw new Error('Bundled skill file missing or size mismatch: ' + f.path);
     }
     total += f.size;
-    if (total > 8 * 1024 * 1024) throw new Error('Bundled skill exceeds safe byte limit.');
+    if (total > 12 * 1024 * 1024) throw new Error('Bundled skill exceeds safe byte limit.');
     const data = fs.readFileSync(filename);
     const hash = crypto.createHash('sha1').update('blob ' + data.length + '\0').update(data).digest('hex');
     if (hash !== f.sha) throw new Error('Bundled skill blob hash mismatch: ' + f.path);
     bytes.set(f.sha, data);
   }
-  if (!expectedFiles.has('SKILL.md') || !expectedFiles.has(entry.licensePath)) {
+  if (!expectedFiles.has(entryPoint) || !expectedFiles.has(entry.licensePath)) {
     throw new Error('Bundled skill entrypoint or license missing.');
   }
   const walk = (folder: string, relative = ''): void => {
