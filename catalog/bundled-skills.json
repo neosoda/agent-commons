@@ -597,6 +597,30 @@
       ]
     },
     {
+      "id": "frontend-design",
+      "repository": "https://github.com/anthropics/skills",
+      "ref": "ca45fc496a3436251f191354091d557da31c15b5",
+      "path": "skills/frontend-design",
+      "licenseEvidence": "https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/frontend-design/LICENSE.txt",
+      "licensePath": "LICENSE.txt",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstreamPath": "skills/frontend-design/LICENSE.txt",
+          "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+          "size": 10174,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/frontend-design/SKILL.md",
+          "sha": "a5333457c414d20d625f307df945842c0952ecc3",
+          "size": 9390,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "frontend-design-direction",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1480,6 +1504,54 @@
       ]
     },
     {
+      "id": "typescript-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/typescript-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/typescript-patterns/SKILL.md",
+          "sha": "e05cc05809fa0e8d74bf86b6295172539743f3a2",
+          "size": 23655,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "unified-memory",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/unified-memory",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/unified-memory/SKILL.md",
+          "sha": "2eb70c775d90ed081530f9eeb419cc5ba81be147",
+          "size": 7871,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "ux-psychology",
       "repository": "https://github.com/neosoda/agent-commons",
       "ref": "e09aea36e135a7341739231e4bdd567680f9dbe0",
@@ -1527,6 +1599,54 @@
           "upstreamPath": "skills/ux-psychology/references/sources.md",
           "sha": "80178eb24d328039134ab67a8c0ac27851b6e5ff",
           "size": 1489,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "verification-loop",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/verification-loop",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/verification-loop/SKILL.md",
+          "sha": "32c1c5da8b6a6bb504396874c750cf34c98ad15c",
+          "size": 3972,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "windows-desktop-e2e",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/windows-desktop-e2e",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/windows-desktop-e2e/SKILL.md",
+          "sha": "f965b043cee51ed1c464088c08b91cf05710d65f",
+          "size": 30577,
           "mode": "100644"
         }
       ]
