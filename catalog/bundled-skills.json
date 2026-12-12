@@ -1344,6 +1344,212 @@
       ]
     },
     {
+      "id": "anti-ui-slop",
+      "repository": "https://github.com/uizze/uizze",
+      "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
+      "path": "skills/anti-ui-slop",
+      "licenseEvidence": "https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/anti-ui-slop/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "CHECKSUMS.sha256",
+          "upstreamPath": "skills/anti-ui-slop/CHECKSUMS.sha256",
+          "sha": "df51f6824fc764d32d58dae3d94e4c46673c1b59",
+          "size": 2419,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/anti-ui-slop/LICENSE",
+          "sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+          "size": 10766,
+          "mode": "100644"
+        },
+        {
+          "path": "MANIFEST.json",
+          "upstreamPath": "skills/anti-ui-slop/MANIFEST.json",
+          "sha": "af14441b865ce52573a2d2b7b6a834339b76c4f5",
+          "size": 14206,
+          "mode": "100644"
+        },
+        {
+          "path": "MODIFICATIONS.md",
+          "upstreamPath": "skills/anti-ui-slop/MODIFICATIONS.md",
+          "sha": "f41feb0bfaaab52929bcc93acfea85a8b3acb651",
+          "size": 5723,
+          "mode": "100644"
+        },
+        {
+          "path": "NOTICE",
+          "upstreamPath": "skills/anti-ui-slop/NOTICE",
+          "sha": "b49f048e90bdbbf44763dbbad8e1a25037291ad1",
+          "size": 3286,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/anti-ui-slop/SKILL.md",
+          "sha": "e60b72bd1b990a6a0fce5a2fb6ea2e957713a833",
+          "size": 10281,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/anti-ui-slop/agents/openai.yaml",
+          "sha": "fd06ef7ac1548e3302393a8576f1ea6c68b79b90",
+          "size": 251,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/anti-slop-craft.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/anti-slop-craft.md",
+          "sha": "745fb1c92fb821b6670b6067b7580058e8c1d017",
+          "size": 9495,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/audit.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/audit.md",
+          "sha": "a097a73f1f59c219e48593bd8a4b6a76a2f9e1ab",
+          "size": 8991,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/audit.native.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/audit.native.md",
+          "sha": "340888471c29a2f5be0d6cb892a65ac40c500f8d",
+          "size": 11518,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/craft.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/craft.md",
+          "sha": "da282462b56cf3b6ba47f2cd838891744f20d14a",
+          "size": 9318,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/distill.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/distill.md",
+          "sha": "53d9ab65d377426e1810e6b4ee0a61b82fb8e870",
+          "size": 1103,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/image-assets.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/image-assets.md",
+          "sha": "8ff7c66df4abb40ca1a7fc25e725ed26a41f1bd4",
+          "size": 3515,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/ios.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/ios.md",
+          "sha": "8d0965ee5a157de2c8db9b5819efbe5dc9c176f0",
+          "size": 4636,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mobile-controls.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/mobile-controls.md",
+          "sha": "45ee5d7c43c77b797a57c91f0747c0fb4f758585",
+          "size": 3745,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/mobile-state-performance.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/mobile-state-performance.md",
+          "sha": "c0d703046fa73c142c54a06c7058d196b2bac70f",
+          "size": 4555,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/native-verification.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/native-verification.md",
+          "sha": "6a39221ae73564216e35f74863668b81a53747e2",
+          "size": 4191,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/new-work.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/new-work.md",
+          "sha": "dc01ec2bdeda2e39192ec1d2b2be879313f1d894",
+          "size": 15316,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/operate.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/operate.md",
+          "sha": "f7ee65de28302cadd2ebaf2032095c58ffd7ac37",
+          "size": 3921,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/overdrive.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/overdrive.md",
+          "sha": "7fb7b90f2118614469f4f462a8a2c3b559e94c2d",
+          "size": 11011,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/polish.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/polish.md",
+          "sha": "4aa3a58bed7f944ea2ce696dcc26284a657cc74d",
+          "size": 8903,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/research.md",
+          "upstreamPath": "skills/anti-ui-slop/reference/research.md",
+          "sha": "40cf6f215925339d8c1981f2a932c05cdc1a20b4",
+          "size": 7424,
+          "mode": "100644"
+        },
+        {
+          "path": "references/uizze-critique.md",
+          "upstreamPath": "skills/anti-ui-slop/references/uizze-critique.md",
+          "sha": "b84e44f3d04f64be5499643a62b9308139bc79e7",
+          "size": 2641,
+          "mode": "100644"
+        },
+        {
+          "path": "references/uizze-image-to-ui.md",
+          "upstreamPath": "skills/anti-ui-slop/references/uizze-image-to-ui.md",
+          "sha": "97d95d593b3cd9c1e58a68d367ed28635ad9bb79",
+          "size": 10974,
+          "mode": "100644"
+        },
+        {
+          "path": "references/uizze-reference-policy.md",
+          "upstreamPath": "skills/anti-ui-slop/references/uizze-reference-policy.md",
+          "sha": "47f59d998a42d20804019f9bc6e6301151ad936f",
+          "size": 2722,
+          "mode": "100644"
+        },
+        {
+          "path": "references/uizze-visual-verification.md",
+          "upstreamPath": "skills/anti-ui-slop/references/uizze-visual-verification.md",
+          "sha": "3dd7740f1fef01cfc356c40b2d9fe5877af95937",
+          "size": 5862,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/count-finish.mjs",
+          "upstreamPath": "skills/anti-ui-slop/scripts/count-finish.mjs",
+          "sha": "9a3831e3fdadd987e35b2db258651ee729419695",
+          "size": 13015,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/verify-visual-evidence.mjs",
+          "upstreamPath": "skills/anti-ui-slop/scripts/verify-visual-evidence.mjs",
+          "sha": "d3547aa970de6749c902d969f6614f8d4dbf3669",
+          "size": 7263,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "api-design",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -7654,6 +7860,1290 @@
       ]
     },
     {
+      "id": "hallmark",
+      "repository": "https://github.com/nutlope/hallmark",
+      "ref": "8f6969f8922caabde9de1784959eae11ddf68073",
+      "path": "skills/hallmark",
+      "licenseEvidence": "https://github.com/nutlope/hallmark/blob/8f6969f8922caabde9de1784959eae11ddf68073/skills/hallmark/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/hallmark/LICENSE",
+          "sha": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa",
+          "size": 1078,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/hallmark/SKILL.md",
+          "sha": "d27771723e827baa5e2b34d01492783a42df9174",
+          "size": 18239,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/hallmark/agents/openai.yaml",
+          "sha": "559441fa41d60f33d67f7d5a78613ee72989bf30",
+          "size": 386,
+          "mode": "100644"
+        },
+        {
+          "path": "references/anatomy.md",
+          "upstreamPath": "skills/hallmark/references/anatomy.md",
+          "sha": "d9f7de0d901536456de4da736649bae2288fb3a9",
+          "size": 7037,
+          "mode": "100644"
+        },
+        {
+          "path": "references/brand-truth.md",
+          "upstreamPath": "skills/hallmark/references/brand-truth.md",
+          "sha": "5f0f5dd0c40de9e599897fa08d052c7987fca502",
+          "size": 3685,
+          "mode": "100644"
+        },
+        {
+          "path": "references/comp.md",
+          "upstreamPath": "skills/hallmark/references/comp.md",
+          "sha": "cc4a77e61ecf505476af0e50b09f8a04786dc6cd",
+          "size": 7669,
+          "mode": "100644"
+        },
+        {
+          "path": "references/craft.md",
+          "upstreamPath": "skills/hallmark/references/craft.md",
+          "sha": "8f7d1101b33845302b5a3b9015752166df1c54a2",
+          "size": 19279,
+          "mode": "100644"
+        },
+        {
+          "path": "references/dark-mode.md",
+          "upstreamPath": "skills/hallmark/references/dark-mode.md",
+          "sha": "1391d8aacdbf4921650ed4a7c162e5f53e6f5ebe",
+          "size": 3919,
+          "mode": "100644"
+        },
+        {
+          "path": "references/data-viz.md",
+          "upstreamPath": "skills/hallmark/references/data-viz.md",
+          "sha": "3149ce3de5f7872b4f79664ea6a154cd60458083",
+          "size": 3398,
+          "mode": "100644"
+        },
+        {
+          "path": "references/design-md.md",
+          "upstreamPath": "skills/hallmark/references/design-md.md",
+          "sha": "31491105043400ed1e6f8ca1c5473e6adc153473",
+          "size": 3061,
+          "mode": "100644"
+        },
+        {
+          "path": "references/direction.md",
+          "upstreamPath": "skills/hallmark/references/direction.md",
+          "sha": "b7fc330d79b93fb35e63979da14438057b63da3e",
+          "size": 7525,
+          "mode": "100644"
+        },
+        {
+          "path": "references/export-formats.md",
+          "upstreamPath": "skills/hallmark/references/export-formats.md",
+          "sha": "0e4957fb03d74aa6fd19e4cea705598a99d79831",
+          "size": 6294,
+          "mode": "100644"
+        },
+        {
+          "path": "references/flow.md",
+          "upstreamPath": "skills/hallmark/references/flow.md",
+          "sha": "0a14a016856b8c3811eae77ff9d366b67a1a612f",
+          "size": 16739,
+          "mode": "100644"
+        },
+        {
+          "path": "references/fonts.md",
+          "upstreamPath": "skills/hallmark/references/fonts.md",
+          "sha": "7ba9a39552011bbe3eb25f9b6457ec4f6fb774e2",
+          "size": 5302,
+          "mode": "100644"
+        },
+        {
+          "path": "references/gates.md",
+          "upstreamPath": "skills/hallmark/references/gates.md",
+          "sha": "774ce3540df48b5ed3f7c77bc447db0fb47736c8",
+          "size": 39061,
+          "mode": "100644"
+        },
+        {
+          "path": "references/genres/atmospheric.md",
+          "upstreamPath": "skills/hallmark/references/genres/atmospheric.md",
+          "sha": "eb61071a2fc5504eb7349835fbfca87f9dab5b7a",
+          "size": 1664,
+          "mode": "100644"
+        },
+        {
+          "path": "references/genres/editorial.md",
+          "upstreamPath": "skills/hallmark/references/genres/editorial.md",
+          "sha": "1dc571fe90ba6aa40b78e27a5bd3c7fbcee39540",
+          "size": 1372,
+          "mode": "100644"
+        },
+        {
+          "path": "references/genres/modern-minimal.md",
+          "upstreamPath": "skills/hallmark/references/genres/modern-minimal.md",
+          "sha": "05fd07ca05cc6162cf1917aeeccda0c3c3626e0f",
+          "size": 1551,
+          "mode": "100644"
+        },
+        {
+          "path": "references/genres/playful.md",
+          "upstreamPath": "skills/hallmark/references/genres/playful.md",
+          "sha": "760acc09591d8e83ac5d93a79cc679817130daf7",
+          "size": 1610,
+          "mode": "100644"
+        },
+        {
+          "path": "references/imagery.md",
+          "upstreamPath": "skills/hallmark/references/imagery.md",
+          "sha": "17a0ece00d175dbda53be29d148b5cac8b9c0e13",
+          "size": 14343,
+          "mode": "100644"
+        },
+        {
+          "path": "references/interaction-and-states.md",
+          "upstreamPath": "skills/hallmark/references/interaction-and-states.md",
+          "sha": "3dd5105c1c59093a26ea916794d7f02b6fa2cf67",
+          "size": 6034,
+          "mode": "100644"
+        },
+        {
+          "path": "references/layout.md",
+          "upstreamPath": "skills/hallmark/references/layout.md",
+          "sha": "be588beff9e5f610db86c4f5ca7ff4d60df897e6",
+          "size": 16258,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures.md",
+          "sha": "9e6a0b98e7bdb489a48ab525652428e45d5b43c1",
+          "size": 14614,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/01-bento-grid.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/01-bento-grid.md",
+          "sha": "3bfaa8a4d6ff5a0ba5832a6b1967bda973aecb36",
+          "size": 1554,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/02-long-document.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/02-long-document.md",
+          "sha": "8ea29c3ba11d00fa6b701777f162051686af7dae",
+          "size": 1833,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/03-marquee-hero.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/03-marquee-hero.md",
+          "sha": "64a6b8ab5bbf1a4d78f7fbe1eb7d07c6c8db7b56",
+          "size": 1649,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/04-stat-led.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/04-stat-led.md",
+          "sha": "70caf79efabb1074d41657012629d87fa4ecf62a",
+          "size": 1923,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/05-workbench.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/05-workbench.md",
+          "sha": "fbcb0a9c262d7df6e1644e85d0ffa91b0742f9d5",
+          "size": 1671,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/06-conversational-faq.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/06-conversational-faq.md",
+          "sha": "8a4cdc9858a9edb2fc588fd00d5a46feeabf8801",
+          "size": 1530,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/07-manifesto.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/07-manifesto.md",
+          "sha": "3f98a39d97c743a76af0951b4bc2b2c777f18091",
+          "size": 1931,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/08-photographic.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/08-photographic.md",
+          "sha": "3bc446e2c8c57efaf79db683910fc5f7fdaea0ad",
+          "size": 1554,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/09-quote-led.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/09-quote-led.md",
+          "sha": "5cbac1b0043de3270ebfd9edab0139d8c6865e69",
+          "size": 1666,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/10-specimen.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/10-specimen.md",
+          "sha": "faabe0ecb2141ebe31b3cc133a3f3eaf0c898bf3",
+          "size": 1527,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/11-catalogue.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/11-catalogue.md",
+          "sha": "3784bbb2abf0b3e387b5cda01cfb8f89c7203f4b",
+          "size": 1495,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/12-letter.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/12-letter.md",
+          "sha": "c66278dd6f38712143d538b7f37fe2811e88e825",
+          "size": 1282,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/13-index-first.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/13-index-first.md",
+          "sha": "66c9b96311c8873ab0220b04900d1834f8381786",
+          "size": 1237,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/14-narrative-workflow.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/14-narrative-workflow.md",
+          "sha": "ba64c554d77c0fb690656797f5aa5393fbfed237",
+          "size": 2096,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/15-split-studio.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/15-split-studio.md",
+          "sha": "89135a7d427037750221fa39016b0f98e4c62aa1",
+          "size": 1426,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/16-feature-stack.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/16-feature-stack.md",
+          "sha": "4f07c72a9babec80d3c1f47cd06cbceb455602a1",
+          "size": 1753,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/17-type-specimen.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/17-type-specimen.md",
+          "sha": "fe3298a1d09d9372addf25b75b2a1d68e6905e2b",
+          "size": 1211,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/18-portfolio-grid.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/18-portfolio-grid.md",
+          "sha": "081f95bd5c96cb8b194e6c0893b077465691339d",
+          "size": 1177,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/19-map-diagram.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/19-map-diagram.md",
+          "sha": "4ca56daa2664618b4a3cf8577f146a6d9f76d99f",
+          "size": 1497,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/20-ecosystem-index.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/20-ecosystem-index.md",
+          "sha": "69817508497058c6f681b2a02825dffca336d487",
+          "size": 1315,
+          "mode": "100644"
+        },
+        {
+          "path": "references/macrostructures/21-component-playground.md",
+          "upstreamPath": "skills/hallmark/references/macrostructures/21-component-playground.md",
+          "sha": "b2b99281268f95becbe6dac710e5ab3acefae39c",
+          "size": 1315,
+          "mode": "100644"
+        },
+        {
+          "path": "references/microinteractions.md",
+          "upstreamPath": "skills/hallmark/references/microinteractions.md",
+          "sha": "3f5e03ae0907e3cc3290decfbcf0ffe58c2a135c",
+          "size": 6484,
+          "mode": "100644"
+        },
+        {
+          "path": "references/patterns.md",
+          "upstreamPath": "skills/hallmark/references/patterns.md",
+          "sha": "c3dc3fb982b93699a9a2066200466194e0977a1b",
+          "size": 10928,
+          "mode": "100644"
+        },
+        {
+          "path": "references/redesign.md",
+          "upstreamPath": "skills/hallmark/references/redesign.md",
+          "sha": "17f73ad18744e24173b3748fcfa0ca412202889f",
+          "size": 12231,
+          "mode": "100644"
+        },
+        {
+          "path": "references/responsive.md",
+          "upstreamPath": "skills/hallmark/references/responsive.md",
+          "sha": "c23bfed559303730ff7f8ce9e375e16c1ae3d4e1",
+          "size": 3504,
+          "mode": "100644"
+        },
+        {
+          "path": "references/review-finish.md",
+          "upstreamPath": "skills/hallmark/references/review-finish.md",
+          "sha": "00941b18b9d741c49edd530e20f87e37ed8ac296",
+          "size": 3865,
+          "mode": "100644"
+        },
+        {
+          "path": "references/review-hero.md",
+          "upstreamPath": "skills/hallmark/references/review-hero.md",
+          "sha": "8b849c658e200cce055c729cd82c2d84172f3267",
+          "size": 2548,
+          "mode": "100644"
+        },
+        {
+          "path": "references/scroll-choreography.md",
+          "upstreamPath": "skills/hallmark/references/scroll-choreography.md",
+          "sha": "91af31c920ba4d22d37dfd7c1e826f240f3bda00",
+          "size": 6099,
+          "mode": "100644"
+        },
+        {
+          "path": "references/texture.md",
+          "upstreamPath": "skills/hallmark/references/texture.md",
+          "sha": "f47bc76091fb32d6fa3669bf3c9db8ac1782422e",
+          "size": 6082,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/README.md",
+          "upstreamPath": "skills/hallmark/references/themes/README.md",
+          "sha": "cceba054de9c3db835673c16bc3f0476add50cea",
+          "size": 7649,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/almanac.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/almanac.jpg",
+          "sha": "ca9aa70f51be11f0c3092cf78bb953a1cbaf3726",
+          "size": 99885,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/almanac.md",
+          "upstreamPath": "skills/hallmark/references/themes/almanac.md",
+          "sha": "95a577829583345d0c9fcb3431747436d3a05cdc",
+          "size": 7491,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/arcade.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/arcade.jpg",
+          "sha": "dd3be43a98925d476d1a0bdec786fa21480b5125",
+          "size": 101185,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/arcade.md",
+          "upstreamPath": "skills/hallmark/references/themes/arcade.md",
+          "sha": "467e32f19c51b781e9fdae1bb29efc7afca40463",
+          "size": 7504,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/atelier.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/atelier.jpg",
+          "sha": "403d3429b72c98e99c00df209022a3c4ccac5b42",
+          "size": 91926,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/atelier.md",
+          "upstreamPath": "skills/hallmark/references/themes/atelier.md",
+          "sha": "8f198af3dd3874fd69fd158e8e0885e2476b6722",
+          "size": 7851,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/bloom.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/bloom.jpg",
+          "sha": "db76ae7dffdc53f8327569d1215de45f0e140068",
+          "size": 82847,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/bloom.md",
+          "upstreamPath": "skills/hallmark/references/themes/bloom.md",
+          "sha": "2484a9460ed7a371eae02eb14aa9441f1eb06132",
+          "size": 7995,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/blueprint.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/blueprint.jpg",
+          "sha": "a3a06621a3fc9f6f1476a46e2bc018a41f73990e",
+          "size": 101363,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/blueprint.md",
+          "upstreamPath": "skills/hallmark/references/themes/blueprint.md",
+          "sha": "6822eb54d04a3455fdbabf97676aeb993f5c2c6c",
+          "size": 7561,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/broadside.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/broadside.jpg",
+          "sha": "2a5ca2347fb523b4d86252901b00729d9bcaa0c6",
+          "size": 131008,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/broadside.md",
+          "upstreamPath": "skills/hallmark/references/themes/broadside.md",
+          "sha": "24c416de7d1b4650fa6f961af972da57ccd8789f",
+          "size": 7360,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/brutal.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/brutal.jpg",
+          "sha": "72e8e96b7381935e9e5ae412fd434795cbe329fd",
+          "size": 114728,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/brutal.md",
+          "upstreamPath": "skills/hallmark/references/themes/brutal.md",
+          "sha": "7ec6e2c650fb557e3dce8f7c31f79c3266c85664",
+          "size": 7065,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/carnival.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/carnival.jpg",
+          "sha": "cbe7aec180f0fdc7ab97fb210475ff7dc80f8acf",
+          "size": 132812,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/carnival.md",
+          "upstreamPath": "skills/hallmark/references/themes/carnival.md",
+          "sha": "538beda4549192f97dd481b19fa634fce84d099c",
+          "size": 7588,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/cobalt.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/cobalt.jpg",
+          "sha": "b829f3d8d0443c746ef0aa35d556599e19f17a27",
+          "size": 103331,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/cobalt.md",
+          "upstreamPath": "skills/hallmark/references/themes/cobalt.md",
+          "sha": "bc2882dd824ab4b0b7c00327ea5d60f3717b2763",
+          "size": 7990,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/console.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/console.jpg",
+          "sha": "d972ce6185a9baf11577bd6f7f07280b859a0972",
+          "size": 70036,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/console.md",
+          "upstreamPath": "skills/hallmark/references/themes/console.md",
+          "sha": "4ee7fd86c22ddad7e25e5f6e943922066e2e2b11",
+          "size": 7598,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/coral.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/coral.jpg",
+          "sha": "88ddde11b25d6dd30ffac953b86f83d3c2f4089e",
+          "size": 81948,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/coral.md",
+          "upstreamPath": "skills/hallmark/references/themes/coral.md",
+          "sha": "5332c4d49f1bfac7e62025bab8bbafd11078ce4f",
+          "size": 7966,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/darkroom.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/darkroom.jpg",
+          "sha": "b73ae40293417c206d01a84e1fcd079eca80ab41",
+          "size": 154305,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/darkroom.md",
+          "upstreamPath": "skills/hallmark/references/themes/darkroom.md",
+          "sha": "7267c24eb5cf813228e895c79a5caf824d0f16f7",
+          "size": 7591,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/dose.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/dose.jpg",
+          "sha": "500d08f180c3226e806dd1db08ba87825b72acb3",
+          "size": 79672,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/dose.md",
+          "upstreamPath": "skills/hallmark/references/themes/dose.md",
+          "sha": "eafeaef9dc5cc97d819bba89944117d5b7410bc4",
+          "size": 7912,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/dusk.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/dusk.jpg",
+          "sha": "ea64febc67a29595f8309110f2d619eec5392b8f",
+          "size": 93157,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/dusk.md",
+          "upstreamPath": "skills/hallmark/references/themes/dusk.md",
+          "sha": "9a59843d0a3b848843e7f197863ddbb186b6343c",
+          "size": 7955,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/editorial.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/editorial.jpg",
+          "sha": "f25d82315623c19c655ac8a03f02187ef9a14304",
+          "size": 111404,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/editorial.md",
+          "upstreamPath": "skills/hallmark/references/themes/editorial.md",
+          "sha": "643320eecc1a3bdde2c52ee6e65575641543bbaf",
+          "size": 7551,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/formwork.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/formwork.jpg",
+          "sha": "875e23400684fb1683451051ba8afc9e4b01992a",
+          "size": 116193,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/formwork.md",
+          "upstreamPath": "skills/hallmark/references/themes/formwork.md",
+          "sha": "e93ec6be1983cae35a73752b1bc669ba46731c0c",
+          "size": 7444,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/furrow.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/furrow.jpg",
+          "sha": "a1dba514c21f2e2fb6dac4affa8faba6984c3287",
+          "size": 148449,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/furrow.md",
+          "upstreamPath": "skills/hallmark/references/themes/furrow.md",
+          "sha": "41a5b4095703fe1a4e57a78af8ec53d1486876ff",
+          "size": 7914,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/garden.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/garden.jpg",
+          "sha": "2051ae5577e02e619a96cee1674ef55fe68fc3a2",
+          "size": 149502,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/garden.md",
+          "upstreamPath": "skills/hallmark/references/themes/garden.md",
+          "sha": "192c137d1d58ab388ae2e352f336a37bbfbaaef4",
+          "size": 7041,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/grid.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/grid.jpg",
+          "sha": "7b6e052aa5944f4c314ad8ad1d68d2f0c33460bd",
+          "size": 73542,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/grid.md",
+          "upstreamPath": "skills/hallmark/references/themes/grid.md",
+          "sha": "9a6e36c7e91c942144e57d57bd481ec6252585e4",
+          "size": 7803,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/halftone.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/halftone.jpg",
+          "sha": "5c3e9846896ad446f3caecee8eb4da961398339f",
+          "size": 104490,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/halftone.md",
+          "upstreamPath": "skills/hallmark/references/themes/halftone.md",
+          "sha": "023b3ff97079ef550e05f93b5c0f0955f53057bd",
+          "size": 7498,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/hedgerow.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/hedgerow.jpg",
+          "sha": "29962fc5a961e669f31edf04ad073cbe0088e29a",
+          "size": 123319,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/hedgerow.md",
+          "upstreamPath": "skills/hallmark/references/themes/hedgerow.md",
+          "sha": "d6de4004f2ddb603956985e54020282fadc57793",
+          "size": 7181,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/hum.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/hum.jpg",
+          "sha": "8dde379d1d9830d9788a26984b466c42ae9b10f9",
+          "size": 130495,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/hum.md",
+          "upstreamPath": "skills/hallmark/references/themes/hum.md",
+          "sha": "db8759b79d622ade130c479870aae326300eeeab",
+          "size": 7485,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/index.json",
+          "upstreamPath": "skills/hallmark/references/themes/index.json",
+          "sha": "e24a4e04625076b10635598bd6eb14d4248957f3",
+          "size": 51051,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ink.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/ink.jpg",
+          "sha": "64b6a592bc659298def19277b36d5b60bedd6962",
+          "size": 75097,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ink.md",
+          "upstreamPath": "skills/hallmark/references/themes/ink.md",
+          "sha": "c26adaf74125aef301bc2a70a5bd38da51f45545",
+          "size": 7347,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/kiln.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/kiln.jpg",
+          "sha": "49b12f29f94958e59f95e21bacbe72b9d747fc5a",
+          "size": 91613,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/kiln.md",
+          "upstreamPath": "skills/hallmark/references/themes/kiln.md",
+          "sha": "6fc2bda6fb8cb44200764a2d803fd6e946691d02",
+          "size": 7467,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/loom.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/loom.jpg",
+          "sha": "6b3060bbb52d5bcb7ed379509525c4d0bd75e7d3",
+          "size": 132303,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/loom.md",
+          "upstreamPath": "skills/hallmark/references/themes/loom.md",
+          "sha": "5440247d75eca729bffaae5130bab16c45c67f88",
+          "size": 7578,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/lumen.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/lumen.jpg",
+          "sha": "78856d2d2cae97b5ea20b914ed9f95e205fd5200",
+          "size": 106712,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/lumen.md",
+          "upstreamPath": "skills/hallmark/references/themes/lumen.md",
+          "sha": "9d2490710cad296e226dc45a3c4cb548ca1bb977",
+          "size": 7604,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/manifesto.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/manifesto.jpg",
+          "sha": "312f3805406ef128a33c7c3092b9ed3027d8796b",
+          "size": 85855,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/manifesto.md",
+          "upstreamPath": "skills/hallmark/references/themes/manifesto.md",
+          "sha": "85c2e6a415f31214a40f7e25aded4cd7846b5975",
+          "size": 7212,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/midnight.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/midnight.jpg",
+          "sha": "756a43f0f39eca548973a0df3d47a3ee7477a7e8",
+          "size": 86091,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/midnight.md",
+          "upstreamPath": "skills/hallmark/references/themes/midnight.md",
+          "sha": "6f159b3a7995eeb75787a0641ff3fb56eec54db5",
+          "size": 6998,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/newsprint.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/newsprint.jpg",
+          "sha": "923c7fb7545a1040462e4f9a4bfce786d32be07a",
+          "size": 154148,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/newsprint.md",
+          "upstreamPath": "skills/hallmark/references/themes/newsprint.md",
+          "sha": "86ef15b0269a3d26f50b3d8ea9694fc2b77fe689",
+          "size": 7373,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/overprint.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/overprint.jpg",
+          "sha": "054030163e3d800f56a2ccb9d48c8a69d55b8192",
+          "size": 84649,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/overprint.md",
+          "upstreamPath": "skills/hallmark/references/themes/overprint.md",
+          "sha": "41f5105616bda783a115e5b94ac31b92f2519833",
+          "size": 7597,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/pasteup.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/pasteup.jpg",
+          "sha": "c48e5f67e775ab3e7c7714b48b7f046ab66816c1",
+          "size": 111056,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/pasteup.md",
+          "upstreamPath": "skills/hallmark/references/themes/pasteup.md",
+          "sha": "27c4dc5af15dcfa21e43f6eea3f183a01b9c01ba",
+          "size": 7568,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/piste.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/piste.jpg",
+          "sha": "d176a5d558a4c03958e5c972f659702a65d474a5",
+          "size": 118882,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/piste.md",
+          "upstreamPath": "skills/hallmark/references/themes/piste.md",
+          "sha": "68826cf344e292981b7c8c0f1d492c722dda8372",
+          "size": 7082,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/refract.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/refract.jpg",
+          "sha": "456da4a73eda1f83f211ad202d21b3e969a06037",
+          "size": 84000,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/refract.md",
+          "upstreamPath": "skills/hallmark/references/themes/refract.md",
+          "sha": "e01f97d624042eecdfb7e12e4a30bf9716dd7b51",
+          "size": 7953,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ribbon.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/ribbon.jpg",
+          "sha": "adde03bd44f4ba1e90eb9727a528bd99c267d593",
+          "size": 67143,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ribbon.md",
+          "upstreamPath": "skills/hallmark/references/themes/ribbon.md",
+          "sha": "871922497d85ecb6c214c8f05970966f9c72db6d",
+          "size": 7906,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/rim.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/rim.jpg",
+          "sha": "051ec6ef23182d2d6e6c4a2a2e7560ec2b1c89e5",
+          "size": 115325,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/rim.md",
+          "upstreamPath": "skills/hallmark/references/themes/rim.md",
+          "sha": "b0e7d64a9b696a8deaadd47d50ed81448446e7a8",
+          "size": 7018,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/riso.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/riso.jpg",
+          "sha": "025e1229b2d32c8f3315e92a7d064819acba990e",
+          "size": 113102,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/riso.md",
+          "upstreamPath": "skills/hallmark/references/themes/riso.md",
+          "sha": "57a43a381d67c4b02f225221b84b2bf91b0fafe5",
+          "size": 7585,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/solstice.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/solstice.jpg",
+          "sha": "4d610a5abba9d225e0ef0855bd2ceef936b53777",
+          "size": 100411,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/solstice.md",
+          "upstreamPath": "skills/hallmark/references/themes/solstice.md",
+          "sha": "4fbff7a0916178e5203f20e6cf67179e80e9c1a7",
+          "size": 7346,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/specimen.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/specimen.jpg",
+          "sha": "cc5a1b05a3ad99eb4cda957ff5a58dcab0e734b9",
+          "size": 64586,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/specimen.md",
+          "upstreamPath": "skills/hallmark/references/themes/specimen.md",
+          "sha": "84bca5870b8b047c1888a4a308884f1a563c8b04",
+          "size": 6880,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/spore.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/spore.jpg",
+          "sha": "c59e0b48905650b1427cdb748015d705c72a7b35",
+          "size": 70176,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/spore.md",
+          "upstreamPath": "skills/hallmark/references/themes/spore.md",
+          "sha": "fe951acf75c426ce7306afce3cc9d7f47f9084ce",
+          "size": 7312,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/sport.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/sport.jpg",
+          "sha": "0de31307b5ee4fc304da17018a6dcb9de2be47da",
+          "size": 109685,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/sport.md",
+          "upstreamPath": "skills/hallmark/references/themes/sport.md",
+          "sha": "92c1b40c6b9775e2a7756ac3c163e74639fb1547",
+          "size": 7425,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/squeeze.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/squeeze.jpg",
+          "sha": "66c337462d17b2eb43cea58b867c363407249638",
+          "size": 105257,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/squeeze.md",
+          "upstreamPath": "skills/hallmark/references/themes/squeeze.md",
+          "sha": "32a64887576e12c6b4e73527dcb7baa7567a660a",
+          "size": 7579,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/sticker.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/sticker.jpg",
+          "sha": "9fbc20d6caf337e0a9cb048733c23733143801bc",
+          "size": 90110,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/sticker.md",
+          "upstreamPath": "skills/hallmark/references/themes/sticker.md",
+          "sha": "dc6ea866432e167fc2478d7e63e548431a12e30d",
+          "size": 7554,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/studio.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/studio.jpg",
+          "sha": "5c22eb4d9b73b3e64689fcb889ea7dad60b28c21",
+          "size": 113815,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/studio.md",
+          "upstreamPath": "skills/hallmark/references/themes/studio.md",
+          "sha": "0b2e82e96267b98c96f30318c137cb337900906c",
+          "size": 7629,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/terminal.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/terminal.jpg",
+          "sha": "2983a3d4023d432b4ddd06762f00ab9daf4251a2",
+          "size": 89868,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/terminal.md",
+          "upstreamPath": "skills/hallmark/references/themes/terminal.md",
+          "sha": "c7ebe754d023cff87bf285bc635b49f6c364a5cb",
+          "size": 7564,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/terrazzo.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/terrazzo.jpg",
+          "sha": "ce0fd35b1f1d9576723e437476ed3097e8aa36f7",
+          "size": 146188,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/terrazzo.md",
+          "upstreamPath": "skills/hallmark/references/themes/terrazzo.md",
+          "sha": "769ab661dd2d322ba876d125b8ca8fa4f2c6ba6c",
+          "size": 7034,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ultraviolet.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/ultraviolet.jpg",
+          "sha": "b397a2c351e630627b3c4e2d446509a53f841cf3",
+          "size": 72491,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/ultraviolet.md",
+          "upstreamPath": "skills/hallmark/references/themes/ultraviolet.md",
+          "sha": "7b44a71169f22eaeca89825d68962a523d743064",
+          "size": 7359,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/vantage.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/vantage.jpg",
+          "sha": "2548f6ea01ff9da13f91ed0a7e0592e3abb7ebf0",
+          "size": 112234,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/vantage.md",
+          "upstreamPath": "skills/hallmark/references/themes/vantage.md",
+          "sha": "dfa1c3dfb16dbe59da604e1a87ae239cc74e0ec8",
+          "size": 7295,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/vellum.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/vellum.jpg",
+          "sha": "d1515bfed3d49f25d9b8d2b32740bdab2c9bda93",
+          "size": 175505,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/vellum.md",
+          "upstreamPath": "skills/hallmark/references/themes/vellum.md",
+          "sha": "68ec337fa89c69cdf15b8039b5ca504ca8d4a3ef",
+          "size": 7606,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/wayfind.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/wayfind.jpg",
+          "sha": "59e7fd8318ecf732cf178f14958b96f7db1c948b",
+          "size": 101995,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/wayfind.md",
+          "upstreamPath": "skills/hallmark/references/themes/wayfind.md",
+          "sha": "a77e14846f745b5a055804d52caddde038e68eb7",
+          "size": 7351,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/werkstatt.jpg",
+          "upstreamPath": "skills/hallmark/references/themes/werkstatt.jpg",
+          "sha": "4b277c5958df3d3edb785907d15dfe9b4c09f3e8",
+          "size": 114968,
+          "mode": "100644"
+        },
+        {
+          "path": "references/themes/werkstatt.md",
+          "upstreamPath": "skills/hallmark/references/themes/werkstatt.md",
+          "sha": "7258a1bea0efb96e9df345fb995d65d2b566ecf4",
+          "size": 7441,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/capture.mjs",
+          "upstreamPath": "skills/hallmark/scripts/capture.mjs",
+          "sha": "bbdc77baf5d8873354b2e5556cba26a2b93299c3",
+          "size": 9287,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/exemplars/atmospheric.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/exemplars/atmospheric.html",
+          "sha": "a654e4b3a6985a200c06c9b91b2a5e1669d8f3e7",
+          "size": 25070,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/exemplars/editorial.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/exemplars/editorial.html",
+          "sha": "5a782ae61189392049d761b6d2f70e177ca45b56",
+          "size": 27259,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/exemplars/modern-minimal.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/exemplars/modern-minimal.html",
+          "sha": "6a595e424c446772d8cdeafe872d391c7a237748",
+          "size": 42033,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/exemplars/playful.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/exemplars/playful.html",
+          "sha": "08b8ef90fc2af4e30d7321fe46e017cedce30a98",
+          "size": 27784,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/eyebrow-fail/index.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/eyebrow-fail/index.html",
+          "sha": "80a56f6727f74c382182e3a7f979ff7f2c31fa33",
+          "size": 4008,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/eyebrow-pass/index.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/eyebrow-pass/index.html",
+          "sha": "3c8a194b406f2489511dc0f6b35039b02e34405b",
+          "size": 4977,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/kept/after.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/kept/after.html",
+          "sha": "a0b1edb35f2be2492a2e71b6ff976e421ecd2ac3",
+          "size": 1155,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/kept/before.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/kept/before.html",
+          "sha": "68afe6b4c6206acdc994561bc140ffed15707863",
+          "size": 1069,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/slopped.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/slopped.html",
+          "sha": "df939aacd550d04077e84b145cb602f525008f25",
+          "size": 4865,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-fail/Feature.vue",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-fail/Feature.vue",
+          "sha": "a6ef98cf9ab6bf35f0d0a1abf8cfd51e1ab57795",
+          "size": 698,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-fail/Hero.tsx",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-fail/Hero.tsx",
+          "sha": "554ac6bcd63a5f025d1966821550cd1993c68713",
+          "size": 1290,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-fail/index.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-fail/index.html",
+          "sha": "d30a04c6655554ce140eaa2df840e7e6bac2ccad",
+          "size": 3797,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-fail/style.css",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-fail/style.css",
+          "sha": "dddf7d16bec1995620be78935ff405c45168d665",
+          "size": 207,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-pass/Hero.tsx",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-pass/Hero.tsx",
+          "sha": "bde3a2deac02f06d58216eee7bc22912a0733ba0",
+          "size": 1354,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-pass/index.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-pass/index.html",
+          "sha": "20fd0f2e616a42144bfca0dd214860233ccc6df8",
+          "size": 3839,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/tailwind-pass/style.css",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/tailwind-pass/style.css",
+          "sha": "3497b6594371a331741c3dc7f5cca16d859730dd",
+          "size": 576,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fixtures/waiver/index.html",
+          "upstreamPath": "skills/hallmark/scripts/fixtures/waiver/index.html",
+          "sha": "b8f081bdd4d988ffd3af369b1e45e809d33e32f0",
+          "size": 2870,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/imagegen.mjs",
+          "upstreamPath": "skills/hallmark/scripts/imagegen.mjs",
+          "sha": "25deab362e8de6e29da1c3fc106bd14d8f1717e6",
+          "size": 3816,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/install-hook.mjs",
+          "upstreamPath": "skills/hallmark/scripts/install-hook.mjs",
+          "sha": "4b0a6cfd71d8b1a0fe394b94bec6e2cbca54b839",
+          "size": 3075,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/install.mjs",
+          "upstreamPath": "skills/hallmark/scripts/install.mjs",
+          "sha": "c06a5fc8f3d3b9fbc3388927f464010016858f88",
+          "size": 6073,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lint-hook.mjs",
+          "upstreamPath": "skills/hallmark/scripts/lint-hook.mjs",
+          "sha": "dff226020ea3401814c1ba9f83c628187c2e5573",
+          "size": 2603,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/photos.json",
+          "upstreamPath": "skills/hallmark/scripts/photos.json",
+          "sha": "b9406f915a83f210e8d439813cb0f435af925248",
+          "size": 452868,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/picture.mjs",
+          "upstreamPath": "skills/hallmark/scripts/picture.mjs",
+          "sha": "5ee04de24e8629b746030cc56735fa2b6ebcdaf1",
+          "size": 6423,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/refcheck.mjs",
+          "upstreamPath": "skills/hallmark/scripts/refcheck.mjs",
+          "sha": "ff65eac9ba57317c7fa4ce337a24add76aa02307",
+          "size": 21313,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/sloplint-render.mjs",
+          "upstreamPath": "skills/hallmark/scripts/sloplint-render.mjs",
+          "sha": "0ecc64bc79aa34db1fadc7178617bcc53c47e064",
+          "size": 99164,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/sloplint.mjs",
+          "upstreamPath": "skills/hallmark/scripts/sloplint.mjs",
+          "sha": "72be1622abc12b8530e480254019420d56997648",
+          "size": 231648,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/theme.mjs",
+          "upstreamPath": "skills/hallmark/scripts/theme.mjs",
+          "sha": "1bdfbf10de321943d749ed209e900bc287765f49",
+          "size": 58934,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "handoff",
       "repository": "https://github.com/thedotmack/claude-mem",
       "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
@@ -11751,6 +13241,30 @@
       ]
     },
     {
+      "id": "mem-setup",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "cowork/skills/mem-setup",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "cowork/skills/mem-setup/SKILL.md",
+          "sha": "3abcaa57db1e969f11b5d7ac722f82980fa24cec",
+          "size": 3011,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "migration",
       "repository": "https://github.com/JuliusBrussee/caveman",
       "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
@@ -11802,6 +13316,65 @@
           "sha": "b97d73d9bd5f6b283b03588b852b7a2ad3764673",
           "size": 16904,
           "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mode-creator",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/mode-creator",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/mode-creator/SKILL.md",
+          "sha": "ba4d728c7818ab0b2e45399c6b188d6005f20a1f",
+          "size": 9783,
+          "mode": "100644"
+        },
+        {
+          "path": "evals/evals.json",
+          "upstreamPath": "plugin/skills/mode-creator/evals/evals.json",
+          "sha": "c89d6c0d49150dbc7f8022b98ed4f54a23b68069",
+          "size": 1592,
+          "mode": "100644"
+        },
+        {
+          "path": "references/mode-authoring.md",
+          "upstreamPath": "plugin/skills/mode-creator/references/mode-authoring.md",
+          "sha": "4b80ffbfd5c670497d2b1ad5a70ec9daf3d19801",
+          "size": 7882,
+          "mode": "100644"
+        },
+        {
+          "path": "references/telegram.md",
+          "upstreamPath": "plugin/skills/mode-creator/references/telegram.md",
+          "sha": "affd207bde15ab4417044a3f6c8c1b5e568ca169",
+          "size": 3512,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/configure-telegram.mjs",
+          "upstreamPath": "plugin/skills/mode-creator/scripts/configure-telegram.mjs",
+          "sha": "95ff56d899c80ef9dfffe6498f8c869f5c5134d8",
+          "size": 8390,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/install-mode.mjs",
+          "upstreamPath": "plugin/skills/mode-creator/scripts/install-mode.mjs",
+          "sha": "05545604af05ce0e597d8269e0b07c94768215b0",
+          "size": 10178,
+          "mode": "100755"
         }
       ]
     },
@@ -13536,6 +15109,268 @@
           "upstreamPath": "skills/postgres-patterns/SKILL.md",
           "sha": "12a3a4a05c2278c7fe1316d9403b5ca037dadf69",
           "size": 3914,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "pr-to-video",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "ref": "207c8a4daf6480d697f203784f1fd422727569e3",
+      "path": "skills/pr-to-video",
+      "licenseEvidence": "https://github.com/heygen-com/hyperframes/blob/207c8a4daf6480d697f203784f1fd422727569e3/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "size": 10763,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/pr-to-video/SKILL.md",
+          "sha": "b8931aa54d54d89509ac5083a0173591d296e294",
+          "size": 34078,
+          "mode": "100644"
+        },
+        {
+          "path": "references/code-vocabulary.md",
+          "upstreamPath": "skills/pr-to-video/references/code-vocabulary.md",
+          "sha": "470ca9ef075f6bf6f11ce8f384e1ecbd84e6f7cd",
+          "size": 15493,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cut-catalog.md",
+          "upstreamPath": "skills/pr-to-video/references/cut-catalog.md",
+          "sha": "10dd44122c1b3d7d5a65ed53d13a574baa7d7694",
+          "size": 12764,
+          "mode": "100644"
+        },
+        {
+          "path": "references/motion-language.md",
+          "upstreamPath": "skills/pr-to-video/references/motion-language.md",
+          "sha": "0a7630ab817f2d20f268defd59959d57fe580903",
+          "size": 15839,
+          "mode": "100644"
+        },
+        {
+          "path": "references/story-design.md",
+          "upstreamPath": "skills/pr-to-video/references/story-design.md",
+          "sha": "5aa779af31ee79d46bf86309c4f9b6726ba55c3f",
+          "size": 28771,
+          "mode": "100644"
+        },
+        {
+          "path": "references/visual-design.md",
+          "upstreamPath": "skills/pr-to-video/references/visual-design.md",
+          "sha": "6d2c9a2137c8c7dc146c158e2fa9c5e9bf24ac98",
+          "size": 20016,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/assemble-index.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/assemble-index.mjs",
+          "sha": "b66ec2eff1fdaae55a5b15df2f19ce04eb4ab8f8",
+          "size": 26975,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/assemble-index.test.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/assemble-index.test.mjs",
+          "sha": "9396d6e0b038d541d47c517aa40e18a3e10cfcc0",
+          "size": 5485,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/audio.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/audio.mjs",
+          "sha": "2cfa621196dd08f965a4ed5d16df3ce0a1b9582f",
+          "size": 15390,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/build-frame.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/build-frame.mjs",
+          "sha": "e93626d3c9e73a84ad66ede2ed66180dc9047003",
+          "size": 28982,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/captions.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/captions.mjs",
+          "sha": "e4abf3eec205a652018ab4d2cf73b6375e3bbf1d",
+          "size": 25304,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/captions.test.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/captions.test.mjs",
+          "sha": "14aefb8d4b03fd92f8e4fa55ad0351139a068296",
+          "size": 11336,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fetch-people-avatars.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/fetch-people-avatars.mjs",
+          "sha": "f76be3fdc8f7e3a50523487ea77950f391b16c86",
+          "size": 6183,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fetch-pr.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/fetch-pr.mjs",
+          "sha": "0a39723338506536a463c55b409b3155835d4268",
+          "size": 9239,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/frame-contract.test.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/frame-contract.test.mjs",
+          "sha": "e07624502328ac0632a5c81da144096831aa182b",
+          "size": 7456,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/frame-packets.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/frame-packets.mjs",
+          "sha": "3a365d68f5752279b193a760f580600a0332be33",
+          "size": 2473,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/ingest.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/ingest.mjs",
+          "sha": "0b474b491cbb7bc5d5e88857644258cde63977ec",
+          "size": 22412,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/assets.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/assets.mjs",
+          "sha": "3515bf7c7463d3f1eddef711e6c900d1219763c0",
+          "size": 2214,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/bgm-volume.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/bgm-volume.mjs",
+          "sha": "52ea0ced7d23a597cc35c2b79f711b27977b1a3a",
+          "size": 236,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/captured-fonts.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/captured-fonts.mjs",
+          "sha": "c798346f6a6864e93250045093684ebdc6c7eade",
+          "size": 2628,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/dimensions.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/dimensions.mjs",
+          "sha": "a6be70bcfa46f67a4e24f3ff04954ee8153f6ddf",
+          "size": 2279,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/frame-contract.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/frame-contract.mjs",
+          "sha": "ab13f5bcd7165c3344fbd3fec78c04bd0836344f",
+          "size": 2427,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/frame-packets-core.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/frame-packets-core.mjs",
+          "sha": "d4cfbecba1c23783357530ed044b3be583a844b9",
+          "size": 6933,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/host-audio.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/host-audio.mjs",
+          "sha": "fa45826a82ad6416cd7cfa81c306efa247cbe36b",
+          "size": 1470,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/main-module.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/main-module.mjs",
+          "sha": "5fd2fa9d04a8dd840842d18bd3e889736add9e2d",
+          "size": 479,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/pad-frame-duration.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/pad-frame-duration.mjs",
+          "sha": "91471151fc044b926ff7d58c08a6f8d04289b95b",
+          "size": 1628,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/storyboard.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/storyboard.mjs",
+          "sha": "225fb21da99f191d8b2eed760338818e5fbc709c",
+          "size": 8244,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/tokens.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/tokens.mjs",
+          "sha": "c2f33212947f1b310f09f70f831ed286e8829b82",
+          "size": 9883,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/transition-registry.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/transition-registry.mjs",
+          "sha": "a0451793a65447f76fd05dd0a726f0d47f33198b",
+          "size": 1588,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/lib/transitions.json",
+          "upstreamPath": "skills/pr-to-video/scripts/lib/transitions.json",
+          "sha": "86ae5eca693a88e8e4b682c653bbf0f8e2064b46",
+          "size": 3941,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/preflight.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/preflight.mjs",
+          "sha": "4874799ad6bcd267c2775e2e0dd4f85ff08df07d",
+          "size": 1267,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/project-dir.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/project-dir.mjs",
+          "sha": "a7f108daa3d9a0d51c28e4e4b7cf0acc5aa72878",
+          "size": 2302,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/transitions.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/transitions.mjs",
+          "sha": "1542f59f4a8eb1e31c17942d7f2784739d17ffef",
+          "size": 15826,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/workflow-guardrails.test.mjs",
+          "upstreamPath": "skills/pr-to-video/scripts/workflow-guardrails.test.mjs",
+          "sha": "85f5be78c58740b891eb0bc621516ef6d760685f",
+          "size": 8291,
+          "mode": "100644"
+        },
+        {
+          "path": "sub-agents/frame-worker.md",
+          "upstreamPath": "skills/pr-to-video/sub-agents/frame-worker.md",
+          "sha": "de1b564bfd0708a158585b30bcea471bbb7a181b",
+          "size": 6957,
           "mode": "100644"
         }
       ]
@@ -15569,6 +17404,37 @@
       ]
     },
     {
+      "id": "screenpipe",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/screenpipe",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/screenpipe/SKILL.md",
+          "sha": "4718554e329a1ccd532ffb9530ad9a15472f968c",
+          "size": 3977,
+          "mode": "100644"
+        },
+        {
+          "path": "screenpipe.mjs",
+          "upstreamPath": "plugin/skills/screenpipe/screenpipe.mjs",
+          "sha": "e6630fd4a28e817f9b9d976bf0e01e18dde9bfae",
+          "size": 7837,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "scroll-world",
       "repository": "https://github.com/neosoda/agent-commons",
       "ref": "b4a04b3250e59843cffdc677b9cee888c3e9288b",
@@ -16782,6 +18648,30 @@
           "upstreamPath": "skills/slideshow/references/standalone-harness.md",
           "sha": "bc429574304b5c10e82c9cb8e62cc25534a368a5",
           "size": 44277,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "smart-explore",
+      "repository": "https://github.com/thedotmack/claude-mem",
+      "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
+      "path": "plugin/skills/smart-explore",
+      "licenseEvidence": "https://github.com/thedotmack/claude-mem/blob/d7c2da3e5f9397b394dbc6b6966f4b261b489f7b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "size": 11358,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "plugin/skills/smart-explore/SKILL.md",
+          "sha": "c377db5d1383817a2b4a46663a51e0da94aa90c3",
+          "size": 8580,
           "mode": "100644"
         }
       ]

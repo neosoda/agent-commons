@@ -223,6 +223,8 @@ export class GitRunner {
       try {
         if (!child.stdout) throw new Error('git ' + args[0] + ' produced no stream.');
         const value = await consumer(child.stdout);
+        // Tar consumers stop at the first zero header block; drain trailing EOF blocks so child 'close' fires.
+        child.stdout.resume();
         const exit = await exitPromise;
         if (timedOut) throw new Error('git timed out after ' + timeoutMs + 'ms: ' + args[0]);
         if (exit.err) throw exit.err;
@@ -410,6 +412,8 @@ export async function extractTarStream(
     }
     if (current) throw new Error('Truncated tar stream.');
     await Promise.all(pendingWrites);
+    // Drain trailing EOF padding so the producer (e.g. git archive) exits cleanly without SIGPIPE or close deadlock.
+    while (!(await it.next()).done) { /* discard trailing zero blocks */ }
     return results;
   } catch (err) {
     const cur = current as unknown as { ws: fs.WriteStream | null } | null;
