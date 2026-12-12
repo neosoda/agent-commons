@@ -19,6 +19,11 @@ Agent Commons centralise vos **skills**, vos serveurs **MCP** et leur synchronis
 
 > **État de la release :** [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2) aligne la version du package sur le tag `v0.6.2` et publie la bibliothèque hors ligne de **248 / 253 skills** ainsi que le moteur d'ingestion durci. Le moteur de missions reste **expérimental** (sans sandbox OS ni recette matérielle LM Studio/RTX complète) ; l'archive Windows portable est **non signée** et la publication npm dépend du bootstrap OIDC (`NPM_PUBLISH_ENABLED=true`). Voir [capacités et preuves](docs/CAPABILITIES.md).
 
+
+## Marketplace Claude native
+
+Ajoutez `neosoda/agent-commons` dans Claude (`/plugin marketplace add neosoda/agent-commons`), puis installez les packs souhaités, par exemple `/plugin install agent-commons-core@agent-commons`. Six packs optionnels, sans installation automatique du moteur ni téléchargement MCP. [Installation, sécurité et maintenance](docs/CLAUDE_MARKETPLACE.md).
+
 ## Installation
 
 **Windows portable :** télécharger la [dernière release GitHub](https://github.com/neosoda/agent-commons/releases/latest), vérifier le fichier `.sha256`, décompresser l'archive complète, lancer `AgentCommonsPortable/Start-AgentCommons.cmd`. Pas de Node.js à installer pour cette archive.

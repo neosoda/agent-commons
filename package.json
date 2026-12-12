@@ -68,14 +68,16 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "npm run build && node --test dist/test/**/*.test.js && npm run catalog:check",
+    "test": "npm run build && node --test dist/test/**/*.test.js && npm run catalog:check && npm run marketplace:check",
     "prepack": "npm run build",
     "prepublishOnly": "npm test",
     "catalog:generate": "npm run build && node scripts/build-catalog.mjs",
     "catalog:check": "node scripts/build-catalog.mjs --check",
     "web": "npm run build && node dist/cli/index.js web",
     "package:check-bundled": "node scripts/check-bundled-package.mjs",
-    "library:ingest": "npm run build && node dist/library/ingest.js"
+    "library:ingest": "npm run build && node dist/library/ingest.js",
+    "marketplace:generate": "node scripts/build-claude-marketplace.mjs --write",
+    "marketplace:check": "node scripts/build-claude-marketplace.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

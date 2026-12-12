@@ -1,0 +1,9 @@
+{
+  "name": "agent-commons-core",
+  "description": "Autonomous workflows, Loop Engineering, context budgeting and approval gates.",
+  "author": {
+    "name": "neosoda"
+  },
+  "repository": "https://github.com/neosoda/agent-commons",
+  "homepage": "https://github.com/neosoda/agent-commons/blob/main/docs/CLAUDE_MARKETPLACE.md"
+}
