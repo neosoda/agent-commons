@@ -21367,6 +21367,2501 @@
       ]
     },
     {
+      "id": "threat-model",
+      "repository": "https://github.com/jmanico/grim-prompter",
+      "ref": "2a94457c7bc63ffbc4a44ea50ae645ab8cee26bf",
+      "path": ".",
+      "licenseEvidence": "https://github.com/jmanico/grim-prompter/blob/2a94457c7bc63ffbc4a44ea50ae645ab8cee26bf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "a8dccd684caf587a13d1d1a4c6526e6957093d75",
+          "size": 1074,
+          "mode": "100644"
+        },
+        {
+          "path": "MODELS.md",
+          "upstreamPath": "MODELS.md",
+          "sha": "8393181723903356156abe0443e1a25a78e9c0ad",
+          "size": 6355,
+          "mode": "100644"
+        },
+        {
+          "path": "catalog.md",
+          "upstreamPath": "catalog.md",
+          "sha": "c2971c28a2c354044d809787e18cddebb623c3f6",
+          "size": 42375,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/00-scope-and-evidence.md",
+          "upstreamPath": "deep/agentic-ai/00-scope-and-evidence.md",
+          "sha": "2de7abc16cc83d661c3727915327a74588121932",
+          "size": 25797,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/01-system-model.md",
+          "upstreamPath": "deep/agentic-ai/01-system-model.md",
+          "sha": "d135c30bd411bf4d73cfc1c92bfb345ea56bcb85",
+          "size": 30526,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/02-threat-analysis.md",
+          "upstreamPath": "deep/agentic-ai/02-threat-analysis.md",
+          "sha": "20dc822cb136b5e93881b6cfc9cb29b44497755e",
+          "size": 37275,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/agentic-ai/03-challenge-and-consolidate.md",
+          "sha": "89764d3e677f67796f72aa6cd836c6f9a5b2f917",
+          "size": 32904,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/04-treatment-and-validation.md",
+          "upstreamPath": "deep/agentic-ai/04-treatment-and-validation.md",
+          "sha": "f443f05bcec929207b61b382b13f28b2fdb3bd5d",
+          "size": 33338,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/05-report-and-handoff.md",
+          "upstreamPath": "deep/agentic-ai/05-report-and-handoff.md",
+          "sha": "3e133ec795b18a24f1dfb4e17819379c01b5c668",
+          "size": 28267,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/agentic-ai/README.md",
+          "upstreamPath": "deep/agentic-ai/README.md",
+          "sha": "5d0b99ae736219f6e83268ae778f85ec6e567fd4",
+          "size": 9040,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/00-scope-and-evidence.md",
+          "upstreamPath": "deep/ai-ml/00-scope-and-evidence.md",
+          "sha": "b44fa1bdc558ebcaff99f14d616e1116ea5ceae3",
+          "size": 25340,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/01-system-model.md",
+          "upstreamPath": "deep/ai-ml/01-system-model.md",
+          "sha": "691f204e8692f79e44038cb1d8b80bc49e239718",
+          "size": 30124,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/02-threat-analysis.md",
+          "upstreamPath": "deep/ai-ml/02-threat-analysis.md",
+          "sha": "aa248eb8fae55cb6dd28648a31cf5072c0060947",
+          "size": 37003,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/ai-ml/03-challenge-and-consolidate.md",
+          "sha": "5ae3fce8ed288bc6f61d83b93fa4013648866294",
+          "size": 32097,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/04-treatment-and-validation.md",
+          "upstreamPath": "deep/ai-ml/04-treatment-and-validation.md",
+          "sha": "c458b60fc767785ff881292ee8bf471aae0fe080",
+          "size": 32566,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/05-report-and-handoff.md",
+          "upstreamPath": "deep/ai-ml/05-report-and-handoff.md",
+          "sha": "b6553b34b075b69f529264643a15b838aa420b31",
+          "size": 27769,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ai-ml/README.md",
+          "upstreamPath": "deep/ai-ml/README.md",
+          "sha": "3b935039470e538b5619c0850dce81e4f6c0d26f",
+          "size": 10413,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/00-scope-and-evidence.md",
+          "upstreamPath": "deep/api/00-scope-and-evidence.md",
+          "sha": "56765bf1bedc22ff456cca15d9e7550ea3524dc6",
+          "size": 31875,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/01-system-model.md",
+          "upstreamPath": "deep/api/01-system-model.md",
+          "sha": "f0cac230e24c7867ced0baf78a14c1843a64d5cf",
+          "size": 32766,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/02-threat-analysis.md",
+          "upstreamPath": "deep/api/02-threat-analysis.md",
+          "sha": "85d7bedaadaf715cea4a6739e919b05d527e0533",
+          "size": 39008,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/api/03-challenge-and-consolidate.md",
+          "sha": "53a27b296e0e215462102eb4e291c3c4aa678b1b",
+          "size": 37517,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/04-treatment-and-validation.md",
+          "upstreamPath": "deep/api/04-treatment-and-validation.md",
+          "sha": "a02a0de20b5424de017f0390daf5e6369e00437e",
+          "size": 39016,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/05-report-and-handoff.md",
+          "upstreamPath": "deep/api/05-report-and-handoff.md",
+          "sha": "0e74765475cef2f2af34bf10fb49d53cbb79f435",
+          "size": 33228,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/api/README.md",
+          "upstreamPath": "deep/api/README.md",
+          "sha": "9c34d4ee1b212d8a5a01d1f75fec62ad22d45079",
+          "size": 7215,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/00-scope-and-evidence.md",
+          "upstreamPath": "deep/batch-workflows/00-scope-and-evidence.md",
+          "sha": "15211e9dbee1f78cd6d2b89ee1063484810f4552",
+          "size": 27794,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/01-system-model.md",
+          "upstreamPath": "deep/batch-workflows/01-system-model.md",
+          "sha": "cc0e774b1315c656ff485667875f136a452b6e2c",
+          "size": 28346,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/02-threat-analysis.md",
+          "upstreamPath": "deep/batch-workflows/02-threat-analysis.md",
+          "sha": "e445026cfe9448235cfd5002772b2fb65c8c7e03",
+          "size": 35703,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/batch-workflows/03-challenge-and-consolidate.md",
+          "sha": "85421d931dac091812f66ae447013dab5c60c023",
+          "size": 32989,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/04-treatment-and-validation.md",
+          "upstreamPath": "deep/batch-workflows/04-treatment-and-validation.md",
+          "sha": "4ed3ae89dca98c654f7c8848a06970940c832610",
+          "size": 33536,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/05-report-and-handoff.md",
+          "upstreamPath": "deep/batch-workflows/05-report-and-handoff.md",
+          "sha": "e7cb307822f82f21fc2b1ad7f7a5d45289eca30e",
+          "size": 28679,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/batch-workflows/README.md",
+          "upstreamPath": "deep/batch-workflows/README.md",
+          "sha": "90e8bdba6cb8b16315b00e2307edf27e78f87a21",
+          "size": 8649,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/00-scope-and-evidence.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/00-scope-and-evidence.md",
+          "sha": "162b486abb83e73e3b1207542d4885f4b0887fca",
+          "size": 26109,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/01-system-model.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/01-system-model.md",
+          "sha": "0577ef6a75276e0df4fb61f1a46418a82c2b6441",
+          "size": 30953,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/02-threat-analysis.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/02-threat-analysis.md",
+          "sha": "20683ff107af3581fb28ea11161be9bcdd25546c",
+          "size": 37787,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/03-challenge-and-consolidate.md",
+          "sha": "131c79ece7476aae6e692e8c1f85e5577d083742",
+          "size": 33259,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/04-treatment-and-validation.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/04-treatment-and-validation.md",
+          "sha": "03df767a296390b16956f3d23db4f380f2148836",
+          "size": 33579,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/05-report-and-handoff.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/05-report-and-handoff.md",
+          "sha": "02c643ab10c5e893823376eff640ee7cbfba2dc5",
+          "size": 28625,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/blockchain-smart-contracts/README.md",
+          "upstreamPath": "deep/blockchain-smart-contracts/README.md",
+          "sha": "7824fadc5d296f80b7317b90bdd564517102581b",
+          "size": 12582,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/00-scope-and-evidence.md",
+          "upstreamPath": "deep/browser-extension/00-scope-and-evidence.md",
+          "sha": "ac5706752e542b963bec26809457346f5e609f30",
+          "size": 31496,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/01-system-model.md",
+          "upstreamPath": "deep/browser-extension/01-system-model.md",
+          "sha": "4ca6ff2590679eef6c0113560a923907f808bb94",
+          "size": 32787,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/02-threat-analysis.md",
+          "upstreamPath": "deep/browser-extension/02-threat-analysis.md",
+          "sha": "fa0ba0f2bd3ec19c9376f8d7bc78b4a890f3f280",
+          "size": 39296,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/browser-extension/03-challenge-and-consolidate.md",
+          "sha": "25324f198a687067364b60832caca0838692223b",
+          "size": 37445,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/04-treatment-and-validation.md",
+          "upstreamPath": "deep/browser-extension/04-treatment-and-validation.md",
+          "sha": "8a4e0995de15c09628955d06f9f6eaf1e9872afc",
+          "size": 37369,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/05-report-and-handoff.md",
+          "upstreamPath": "deep/browser-extension/05-report-and-handoff.md",
+          "sha": "fd4367ed0c99daa93bd179cde0bd0e6f0ae85431",
+          "size": 33356,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/browser-extension/README.md",
+          "upstreamPath": "deep/browser-extension/README.md",
+          "sha": "cc69ea1eb8954d5d0c86bb338a86c02b9fa50174",
+          "size": 7700,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/00-scope-and-evidence.md",
+          "upstreamPath": "deep/cicd-supply-chain/00-scope-and-evidence.md",
+          "sha": "85379d68c6ea839911e190e4940ea7a31c5b4773",
+          "size": 25961,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/01-system-model.md",
+          "upstreamPath": "deep/cicd-supply-chain/01-system-model.md",
+          "sha": "3f94cbb7379c6e0d3945bbb5cbe804f8791e34a3",
+          "size": 30696,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/02-threat-analysis.md",
+          "upstreamPath": "deep/cicd-supply-chain/02-threat-analysis.md",
+          "sha": "a8d52a0e9b92ed7f9107f9fa6778d450d17fade7",
+          "size": 37545,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/cicd-supply-chain/03-challenge-and-consolidate.md",
+          "sha": "cf9c4bc022a0cb6f7fa37d56710ff5d6349d92bf",
+          "size": 32253,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/04-treatment-and-validation.md",
+          "upstreamPath": "deep/cicd-supply-chain/04-treatment-and-validation.md",
+          "sha": "3c6db40246a469a46b0f56a60a01cc5cfb148709",
+          "size": 32940,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/05-report-and-handoff.md",
+          "upstreamPath": "deep/cicd-supply-chain/05-report-and-handoff.md",
+          "sha": "cae1fbb7729246745b452fb2932769ff1924cd70",
+          "size": 27939,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cicd-supply-chain/README.md",
+          "upstreamPath": "deep/cicd-supply-chain/README.md",
+          "sha": "90b0283ca06f2a0d401bfd28ff0e24e113187045",
+          "size": 11102,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/00-scope-and-evidence.md",
+          "upstreamPath": "deep/cli-developer-tools/00-scope-and-evidence.md",
+          "sha": "2305e6d1be3da0278e53970bca3c1ce441c41549",
+          "size": 28364,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/01-system-model.md",
+          "upstreamPath": "deep/cli-developer-tools/01-system-model.md",
+          "sha": "799e691e87effc6396dbc370b4872f7cc19e1eec",
+          "size": 31391,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/02-threat-analysis.md",
+          "upstreamPath": "deep/cli-developer-tools/02-threat-analysis.md",
+          "sha": "6715eee9a05acdd9efd325f7dcbc965d941a85d9",
+          "size": 38252,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/cli-developer-tools/03-challenge-and-consolidate.md",
+          "sha": "3e558abebdd7eeb4c67e81b035713cac465cf572",
+          "size": 33382,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/04-treatment-and-validation.md",
+          "upstreamPath": "deep/cli-developer-tools/04-treatment-and-validation.md",
+          "sha": "1da210391448ce64b8f7e9457e5b5e3c4e6e39c0",
+          "size": 34043,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/05-report-and-handoff.md",
+          "upstreamPath": "deep/cli-developer-tools/05-report-and-handoff.md",
+          "sha": "b1d80c8662eb4f42e096bbef43efcaf9bdecb63a",
+          "size": 28791,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cli-developer-tools/README.md",
+          "upstreamPath": "deep/cli-developer-tools/README.md",
+          "sha": "0c3a268ce8854eb845caa9e9bd9a20f4874be2d2",
+          "size": 10829,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/00-scope-and-evidence.md",
+          "upstreamPath": "deep/cloud-control-plane/00-scope-and-evidence.md",
+          "sha": "396a12f8bd8daa147da507380d9242f0b0fdc86c",
+          "size": 27090,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/01-system-model.md",
+          "upstreamPath": "deep/cloud-control-plane/01-system-model.md",
+          "sha": "68348e643760a5a341ca40f87b6c31e20e415bf1",
+          "size": 28405,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/02-threat-analysis.md",
+          "upstreamPath": "deep/cloud-control-plane/02-threat-analysis.md",
+          "sha": "f88a1e9333c94224ca59b034f2cfdc723b45e1bd",
+          "size": 38567,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/cloud-control-plane/03-challenge-and-consolidate.md",
+          "sha": "247ef2a32f375f5e20b42c822826ff4b6a1d490f",
+          "size": 33191,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/04-treatment-and-validation.md",
+          "upstreamPath": "deep/cloud-control-plane/04-treatment-and-validation.md",
+          "sha": "88878607d02d5e6e0e2c76f2f80f30e3eedfab16",
+          "size": 33731,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/05-report-and-handoff.md",
+          "upstreamPath": "deep/cloud-control-plane/05-report-and-handoff.md",
+          "sha": "a50da1dcaaae9081032188779d3f3239407b6d90",
+          "size": 28980,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cloud-control-plane/README.md",
+          "upstreamPath": "deep/cloud-control-plane/README.md",
+          "sha": "cb2b1d88a00b627d4c49e552352ceb60af6adc93",
+          "size": 7621,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/00-scope-and-evidence.md",
+          "upstreamPath": "deep/collaboration-realtime/00-scope-and-evidence.md",
+          "sha": "614bdfa44024d102446af1c8c6d1dbb52cf10287",
+          "size": 29784,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/01-system-model.md",
+          "upstreamPath": "deep/collaboration-realtime/01-system-model.md",
+          "sha": "32d1d82465f45c39c4518e4e9571b1cb76554557",
+          "size": 30947,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/02-threat-analysis.md",
+          "upstreamPath": "deep/collaboration-realtime/02-threat-analysis.md",
+          "sha": "76245583054f2acee84d30bcfce376c3e4c9b569",
+          "size": 37048,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/collaboration-realtime/03-challenge-and-consolidate.md",
+          "sha": "f58cbccdf4d4c18e23100ce257219b5418499f18",
+          "size": 35589,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/04-treatment-and-validation.md",
+          "upstreamPath": "deep/collaboration-realtime/04-treatment-and-validation.md",
+          "sha": "ba48943c77e80f33b925119c7c5a5a37c43aea78",
+          "size": 35638,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/05-report-and-handoff.md",
+          "upstreamPath": "deep/collaboration-realtime/05-report-and-handoff.md",
+          "sha": "eaccb1ef23ba0850ac387c1603e83d1755e610b5",
+          "size": 31423,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/collaboration-realtime/README.md",
+          "upstreamPath": "deep/collaboration-realtime/README.md",
+          "sha": "6e97d15c2c9cf62cfd8b75cbb3d8ee707087404a",
+          "size": 6322,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/00-scope-and-evidence.md",
+          "upstreamPath": "deep/container-platform/00-scope-and-evidence.md",
+          "sha": "3af4698af676f8bc4c0b4d5ef317f209c08902ea",
+          "size": 37950,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/01-system-model.md",
+          "upstreamPath": "deep/container-platform/01-system-model.md",
+          "sha": "002fddc19124b7e223987efa44210ea483106be9",
+          "size": 41192,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/02-threat-analysis.md",
+          "upstreamPath": "deep/container-platform/02-threat-analysis.md",
+          "sha": "47462fedd2c0a0498ff37049711023c415829279",
+          "size": 43006,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/container-platform/03-challenge-and-consolidate.md",
+          "sha": "36ee5a8761fdb98add7ccee01fb2bed90f82efbb",
+          "size": 42708,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/04-treatment-and-validation.md",
+          "upstreamPath": "deep/container-platform/04-treatment-and-validation.md",
+          "sha": "8d4b0ac9465bbfa15833e79dc32411f637d2ff07",
+          "size": 42940,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/05-report-and-handoff.md",
+          "upstreamPath": "deep/container-platform/05-report-and-handoff.md",
+          "sha": "7fe8942b5a25f8ae6567dc433fd2fa2f02613116",
+          "size": 40444,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/container-platform/README.md",
+          "upstreamPath": "deep/container-platform/README.md",
+          "sha": "0c3e694569072ac63e8bae3fc7be144e3453b7a9",
+          "size": 9014,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/00-scope-and-evidence.md",
+          "upstreamPath": "deep/content-media-delivery/00-scope-and-evidence.md",
+          "sha": "03d0d289ae3d8ee92f9716f8648fcef90e649986",
+          "size": 30893,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/01-system-model.md",
+          "upstreamPath": "deep/content-media-delivery/01-system-model.md",
+          "sha": "2fe29a5f03cc75c17d982149266290cb349058f0",
+          "size": 31826,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/02-threat-analysis.md",
+          "upstreamPath": "deep/content-media-delivery/02-threat-analysis.md",
+          "sha": "dabaf0062bedfa4373bb711df548beffe30b112e",
+          "size": 37929,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/content-media-delivery/03-challenge-and-consolidate.md",
+          "sha": "196a4b6535c674eee283d69f6e2d35de3f632125",
+          "size": 36609,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/04-treatment-and-validation.md",
+          "upstreamPath": "deep/content-media-delivery/04-treatment-and-validation.md",
+          "sha": "bffedc4ef8552ba26c4e2cb6618d051d45154838",
+          "size": 37022,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/05-report-and-handoff.md",
+          "upstreamPath": "deep/content-media-delivery/05-report-and-handoff.md",
+          "sha": "6da26dfe6cadb44d8ddaee7840aa524d34037055",
+          "size": 32444,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/content-media-delivery/README.md",
+          "upstreamPath": "deep/content-media-delivery/README.md",
+          "sha": "5540735701b3eb9adff44bbc0ce94ec081896f95",
+          "size": 7081,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/00-scope-and-evidence.md",
+          "upstreamPath": "deep/cyber-physical-robotics/00-scope-and-evidence.md",
+          "sha": "72afd159c3a861cf539d7cfd83317c79614371b5",
+          "size": 31978,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/01-system-model.md",
+          "upstreamPath": "deep/cyber-physical-robotics/01-system-model.md",
+          "sha": "239b6fc90844754f713b2964cd8c285a09238c76",
+          "size": 33067,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/02-threat-analysis.md",
+          "upstreamPath": "deep/cyber-physical-robotics/02-threat-analysis.md",
+          "sha": "3a2ac3f70efeea09fdf958c8e14512275bddacc9",
+          "size": 39345,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/cyber-physical-robotics/03-challenge-and-consolidate.md",
+          "sha": "c5b887a9148ae3ff5ef3034d0f3dcdd7c196d5ff",
+          "size": 37684,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/04-treatment-and-validation.md",
+          "upstreamPath": "deep/cyber-physical-robotics/04-treatment-and-validation.md",
+          "sha": "b01a99807dedd77ea61f7767e70836ba68b43358",
+          "size": 37819,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/05-report-and-handoff.md",
+          "upstreamPath": "deep/cyber-physical-robotics/05-report-and-handoff.md",
+          "sha": "35298596db6893c4c5c9f8a314d41ab304d5ed4a",
+          "size": 33596,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/cyber-physical-robotics/README.md",
+          "upstreamPath": "deep/cyber-physical-robotics/README.md",
+          "sha": "bce8f1277bc22eced6cba398bf9b9d6dccd7f16c",
+          "size": 8837,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/00-scope-and-evidence.md",
+          "upstreamPath": "deep/data-platform/00-scope-and-evidence.md",
+          "sha": "97a5370010de6b4ff1781ad0d21152d9d33cb5b1",
+          "size": 26327,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/01-system-model.md",
+          "upstreamPath": "deep/data-platform/01-system-model.md",
+          "sha": "afbe2d6892baaf387b5f738f4b4a8a1dc6d0c41e",
+          "size": 31116,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/02-threat-analysis.md",
+          "upstreamPath": "deep/data-platform/02-threat-analysis.md",
+          "sha": "568ace0a79d0aef952b95222f74906223712c17e",
+          "size": 37534,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/data-platform/03-challenge-and-consolidate.md",
+          "sha": "3dcfc42421b9e353e0ba8ed7ae9459c2c6dade40",
+          "size": 32920,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/04-treatment-and-validation.md",
+          "upstreamPath": "deep/data-platform/04-treatment-and-validation.md",
+          "sha": "d57c260d78303fbdf22e3b15ae80cc2e02f60a9a",
+          "size": 34229,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/05-report-and-handoff.md",
+          "upstreamPath": "deep/data-platform/05-report-and-handoff.md",
+          "sha": "54ce14c8122cf272ef1dce62de675d6388b40a14",
+          "size": 28942,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/data-platform/README.md",
+          "upstreamPath": "deep/data-platform/README.md",
+          "sha": "32b240a672053c43c8d66cb74a3ae3fbbefe562a",
+          "size": 8463,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/00-scope-and-evidence.md",
+          "upstreamPath": "deep/desktop/00-scope-and-evidence.md",
+          "sha": "301acb4968aee774f005592337c913a9b605387b",
+          "size": 30227,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/01-system-model.md",
+          "upstreamPath": "deep/desktop/01-system-model.md",
+          "sha": "d22cd0cc548d677c9e11bd3403b30452715424ca",
+          "size": 31609,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/02-threat-analysis.md",
+          "upstreamPath": "deep/desktop/02-threat-analysis.md",
+          "sha": "5668d1b974d0d5e8d9ca156634a13a910f0dde72",
+          "size": 37904,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/desktop/03-challenge-and-consolidate.md",
+          "sha": "2d889c60be115f48cd23e81b93d611c2cc09e8d5",
+          "size": 36073,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/04-treatment-and-validation.md",
+          "upstreamPath": "deep/desktop/04-treatment-and-validation.md",
+          "sha": "4d94350921829ea1a94dcdd8d1f97578379e4511",
+          "size": 36179,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/05-report-and-handoff.md",
+          "upstreamPath": "deep/desktop/05-report-and-handoff.md",
+          "sha": "fd7482b80085ef507d277e32eb3956b59d8c6bd1",
+          "size": 32068,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/desktop/README.md",
+          "upstreamPath": "deep/desktop/README.md",
+          "sha": "af12d36a420c1e281b852a6513781a15ae280169",
+          "size": 6870,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/00-scope-and-evidence.md",
+          "upstreamPath": "deep/embedded-firmware/00-scope-and-evidence.md",
+          "sha": "74ab7c701921a9dd6c93bda1f3a4c252f0321c86",
+          "size": 31046,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/01-system-model.md",
+          "upstreamPath": "deep/embedded-firmware/01-system-model.md",
+          "sha": "9d2f573ab71793f2537d273619a3f77d8ca40fdf",
+          "size": 32261,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/02-threat-analysis.md",
+          "upstreamPath": "deep/embedded-firmware/02-threat-analysis.md",
+          "sha": "75d669912e892ad2cbb93bf07f50a5704b700698",
+          "size": 38516,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/embedded-firmware/03-challenge-and-consolidate.md",
+          "sha": "2640f22003397a1fad4751569e87bb331ad8194a",
+          "size": 37100,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/04-treatment-and-validation.md",
+          "upstreamPath": "deep/embedded-firmware/04-treatment-and-validation.md",
+          "sha": "82bfdb9fe2ab281fd223395ccee1ae434ad5cd29",
+          "size": 36724,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/05-report-and-handoff.md",
+          "upstreamPath": "deep/embedded-firmware/05-report-and-handoff.md",
+          "sha": "67044b62902bc8595670465a831158d93675507f",
+          "size": 32803,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/embedded-firmware/README.md",
+          "upstreamPath": "deep/embedded-firmware/README.md",
+          "sha": "8c9a0b3556a7e33b109448150558fe81ffb02dc4",
+          "size": 8133,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/00-scope-and-evidence.md",
+          "upstreamPath": "deep/enterprise-integration/00-scope-and-evidence.md",
+          "sha": "29c820b4aabdd266da618c946c6f17e393a176d4",
+          "size": 26008,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/01-system-model.md",
+          "upstreamPath": "deep/enterprise-integration/01-system-model.md",
+          "sha": "024c1c8ce381a5ee4aa1c5862396a46567725d0b",
+          "size": 31476,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/02-threat-analysis.md",
+          "upstreamPath": "deep/enterprise-integration/02-threat-analysis.md",
+          "sha": "9c918fb5b56993b99611b08259f072d39b901f96",
+          "size": 37721,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/enterprise-integration/03-challenge-and-consolidate.md",
+          "sha": "333300375b621858a19a02045a81b2a4e47a14bf",
+          "size": 32815,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/04-treatment-and-validation.md",
+          "upstreamPath": "deep/enterprise-integration/04-treatment-and-validation.md",
+          "sha": "b23ca14432582da5b6564e86221727ad615c61b5",
+          "size": 32311,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/05-report-and-handoff.md",
+          "upstreamPath": "deep/enterprise-integration/05-report-and-handoff.md",
+          "sha": "dcaccf5a5e5d197e83615de13b9510ca5d2799e1",
+          "size": 27652,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/enterprise-integration/README.md",
+          "upstreamPath": "deep/enterprise-integration/README.md",
+          "sha": "dd2429228114fcfcb1debd60bbc0f1380d494983",
+          "size": 10664,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/00-scope-and-evidence.md",
+          "upstreamPath": "deep/event-driven/00-scope-and-evidence.md",
+          "sha": "2d6caffa320bdd4cd111fb17ce9db96c1c52d0e1",
+          "size": 26272,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/01-system-model.md",
+          "upstreamPath": "deep/event-driven/01-system-model.md",
+          "sha": "3ac66438c8c4143a17968d2a2dc9d60f4913122a",
+          "size": 31589,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/02-threat-analysis.md",
+          "upstreamPath": "deep/event-driven/02-threat-analysis.md",
+          "sha": "4c9706c3555a0a8c400cfe98200d9586298703d6",
+          "size": 37797,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/event-driven/03-challenge-and-consolidate.md",
+          "sha": "077756c880af97c79de19bd8069eeb9fbede84b3",
+          "size": 32944,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/04-treatment-and-validation.md",
+          "upstreamPath": "deep/event-driven/04-treatment-and-validation.md",
+          "sha": "ac9c7a714ceff9cb6bb8600da892cc6f362249a7",
+          "size": 32466,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/05-report-and-handoff.md",
+          "upstreamPath": "deep/event-driven/05-report-and-handoff.md",
+          "sha": "162f23987412e220948d5bdce0dae27193750ef9",
+          "size": 27943,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/event-driven/README.md",
+          "upstreamPath": "deep/event-driven/README.md",
+          "sha": "7ff0ea19af52dc4a32d2cd3443473c7a08462376",
+          "size": 8598,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/00-scope-and-evidence.md",
+          "upstreamPath": "deep/high-assurance-isolated/00-scope-and-evidence.md",
+          "sha": "4f04a430006673febc873bb0fe4675d8ea767a6c",
+          "size": 31336,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/01-system-model.md",
+          "upstreamPath": "deep/high-assurance-isolated/01-system-model.md",
+          "sha": "0b8efb515fc05142bb000e5fc9b29717baed5c83",
+          "size": 31510,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/02-threat-analysis.md",
+          "upstreamPath": "deep/high-assurance-isolated/02-threat-analysis.md",
+          "sha": "7a776f0706e37f1c27e718e3c47ae8e6d5de5ee6",
+          "size": 37578,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/high-assurance-isolated/03-challenge-and-consolidate.md",
+          "sha": "91e5fc10279f64aefcb4eee4e6d1e4f78c402902",
+          "size": 36168,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/04-treatment-and-validation.md",
+          "upstreamPath": "deep/high-assurance-isolated/04-treatment-and-validation.md",
+          "sha": "25158be7b8bf8b657ee9ce44dc8300b3e887a531",
+          "size": 37464,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/05-report-and-handoff.md",
+          "upstreamPath": "deep/high-assurance-isolated/05-report-and-handoff.md",
+          "sha": "f7af7848fe2e92aec3699bd763f7678a6d80a33a",
+          "size": 32140,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/high-assurance-isolated/README.md",
+          "upstreamPath": "deep/high-assurance-isolated/README.md",
+          "sha": "3b1b589b5cfeca465db7a6ab6a00afc6e7e49b55",
+          "size": 9453,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/00-scope-and-evidence.md",
+          "upstreamPath": "deep/hybrid-multicloud/00-scope-and-evidence.md",
+          "sha": "c7e14704797ace0d8718e9594bec88f1127af3df",
+          "size": 25249,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/01-system-model.md",
+          "upstreamPath": "deep/hybrid-multicloud/01-system-model.md",
+          "sha": "809ba0a1aed91ed2e802c723db7e463ed4c4e60c",
+          "size": 30242,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/02-threat-analysis.md",
+          "upstreamPath": "deep/hybrid-multicloud/02-threat-analysis.md",
+          "sha": "122742814e497a8d192062d43c4473ba968bdf0b",
+          "size": 37438,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/hybrid-multicloud/03-challenge-and-consolidate.md",
+          "sha": "03ef732947719b8b3ba43f316e581ec8ebe21d21",
+          "size": 32576,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/04-treatment-and-validation.md",
+          "upstreamPath": "deep/hybrid-multicloud/04-treatment-and-validation.md",
+          "sha": "16a64cfeae38c48a5818e47c2988348a2ae34270",
+          "size": 32800,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/05-report-and-handoff.md",
+          "upstreamPath": "deep/hybrid-multicloud/05-report-and-handoff.md",
+          "sha": "7b9447bb053ef46d39529608175c8fa4476b862b",
+          "size": 27854,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/hybrid-multicloud/README.md",
+          "upstreamPath": "deep/hybrid-multicloud/README.md",
+          "sha": "09dbe366d2e166cf89ac3b651bdfa50e4de6a861",
+          "size": 8841,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/00-scope-and-evidence.md",
+          "upstreamPath": "deep/identity-federation/00-scope-and-evidence.md",
+          "sha": "7ee27904bae4df33b27a9ad89735aec56f95b95c",
+          "size": 29973,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/01-system-model.md",
+          "upstreamPath": "deep/identity-federation/01-system-model.md",
+          "sha": "880128e12de5251d9648223fa7ad886a25a64225",
+          "size": 30999,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/02-threat-analysis.md",
+          "upstreamPath": "deep/identity-federation/02-threat-analysis.md",
+          "sha": "ae11944ffa3c5ba538b67293e5ea47816e8f7147",
+          "size": 37135,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/identity-federation/03-challenge-and-consolidate.md",
+          "sha": "98e8649a8244e2ac41577924b7b5af74da277890",
+          "size": 35653,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/04-treatment-and-validation.md",
+          "upstreamPath": "deep/identity-federation/04-treatment-and-validation.md",
+          "sha": "5c173c3e680f3a43782c8cf4412dd0cad1788a43",
+          "size": 37092,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/05-report-and-handoff.md",
+          "upstreamPath": "deep/identity-federation/05-report-and-handoff.md",
+          "sha": "54fe9300dee8e2be9faece36e03f569e13c85e27",
+          "size": 31574,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/identity-federation/README.md",
+          "upstreamPath": "deep/identity-federation/README.md",
+          "sha": "16d9bcb8d3d9cb0b603aac0d021c00b69975fb69",
+          "size": 10561,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/00-scope-and-evidence.md",
+          "upstreamPath": "deep/iot-edge/00-scope-and-evidence.md",
+          "sha": "cb95d7d3a93fd88be5d37c9adc029a375fa69b67",
+          "size": 30728,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/01-system-model.md",
+          "upstreamPath": "deep/iot-edge/01-system-model.md",
+          "sha": "cd6e7edea0ae0f0cd54790291a7392f984a6bf7d",
+          "size": 31779,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/02-threat-analysis.md",
+          "upstreamPath": "deep/iot-edge/02-threat-analysis.md",
+          "sha": "6e95f3832a475383e55d3e722742f35d7c8ad70a",
+          "size": 39179,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/iot-edge/03-challenge-and-consolidate.md",
+          "sha": "2b82b6c5c4e4aef1b98ef9d930b610e993783df7",
+          "size": 37421,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/04-treatment-and-validation.md",
+          "upstreamPath": "deep/iot-edge/04-treatment-and-validation.md",
+          "sha": "c0bf9d46d10dfb2178a1f1c5d0d0f0bb2c926ec6",
+          "size": 36954,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/05-report-and-handoff.md",
+          "upstreamPath": "deep/iot-edge/05-report-and-handoff.md",
+          "sha": "aab8545e9c3811e39178967089ba4de09c9f65c6",
+          "size": 33183,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/iot-edge/README.md",
+          "upstreamPath": "deep/iot-edge/README.md",
+          "sha": "2a2ca28dabb4fc9d561fd2229929b35d972a69ba",
+          "size": 8798,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/00-scope-and-evidence.md",
+          "upstreamPath": "deep/microservices/00-scope-and-evidence.md",
+          "sha": "b5a1aa37c9383d39bf82b0a6f747c6aa776dfcc8",
+          "size": 26098,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/01-system-model.md",
+          "upstreamPath": "deep/microservices/01-system-model.md",
+          "sha": "0c01682e0f827ba51ddc42ffce0adaf97900dc1d",
+          "size": 30735,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/02-threat-analysis.md",
+          "upstreamPath": "deep/microservices/02-threat-analysis.md",
+          "sha": "b4daec442ada3fdcd82e3fc091296b32aa3129f4",
+          "size": 37041,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/microservices/03-challenge-and-consolidate.md",
+          "sha": "875a085db21507f59799cd1eb92b36e2127c28dc",
+          "size": 33203,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/04-treatment-and-validation.md",
+          "upstreamPath": "deep/microservices/04-treatment-and-validation.md",
+          "sha": "116ca0b07f957aa8cbd019da7fd6b5e3041f553b",
+          "size": 33212,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/05-report-and-handoff.md",
+          "upstreamPath": "deep/microservices/05-report-and-handoff.md",
+          "sha": "78137f68d6f7ad9d3c2a9394fc4f5c59e30dcd28",
+          "size": 28729,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/microservices/README.md",
+          "upstreamPath": "deep/microservices/README.md",
+          "sha": "b5123278d61ffee9cd48814278f3d3bb2d4365e3",
+          "size": 8298,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/00-scope-and-evidence.md",
+          "upstreamPath": "deep/mobile/00-scope-and-evidence.md",
+          "sha": "0bca2f2f48affa4404fd503dc1a13a18241d0535",
+          "size": 30837,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/01-system-model.md",
+          "upstreamPath": "deep/mobile/01-system-model.md",
+          "sha": "50d5656edca4e420788dc08685af69352ec645af",
+          "size": 32267,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/02-threat-analysis.md",
+          "upstreamPath": "deep/mobile/02-threat-analysis.md",
+          "sha": "0a8dc96de11f361505b1da7cbe63755838cbd35c",
+          "size": 38657,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/mobile/03-challenge-and-consolidate.md",
+          "sha": "52941b4ffb821eb5e6a0bf513718431f3047f5af",
+          "size": 36899,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/04-treatment-and-validation.md",
+          "upstreamPath": "deep/mobile/04-treatment-and-validation.md",
+          "sha": "01b602c2afe5fe18e7f40998fe52a277247c95b6",
+          "size": 37056,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/05-report-and-handoff.md",
+          "upstreamPath": "deep/mobile/05-report-and-handoff.md",
+          "sha": "4967f3748d55748ef0f6d97bdd0754e5d1a0dbd5",
+          "size": 32771,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/mobile/README.md",
+          "upstreamPath": "deep/mobile/README.md",
+          "sha": "d4a0c3fef813500d571cd593f5cb67c05db93c01",
+          "size": 7436,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/00-scope-and-evidence.md",
+          "upstreamPath": "deep/modular-monolith/00-scope-and-evidence.md",
+          "sha": "13dc3193b734d6d71f61830944f90197857953a8",
+          "size": 28527,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/01-system-model.md",
+          "upstreamPath": "deep/modular-monolith/01-system-model.md",
+          "sha": "c62a0f098b75d969fcada013601268d777bd8f71",
+          "size": 29282,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/02-threat-analysis.md",
+          "upstreamPath": "deep/modular-monolith/02-threat-analysis.md",
+          "sha": "b0150432686314fa417be95c894644e0989a9a6c",
+          "size": 37342,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/modular-monolith/03-challenge-and-consolidate.md",
+          "sha": "a3f36c1e9fa08948f21f8e0a90c99ff8ad7b64dc",
+          "size": 34015,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/04-treatment-and-validation.md",
+          "upstreamPath": "deep/modular-monolith/04-treatment-and-validation.md",
+          "sha": "35a668d49e9bb9ee390b8688fa7671f664102be2",
+          "size": 34791,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/05-report-and-handoff.md",
+          "upstreamPath": "deep/modular-monolith/05-report-and-handoff.md",
+          "sha": "5f7110b2b6f6c979f108d713b93671c6ddca4ad1",
+          "size": 29658,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/modular-monolith/README.md",
+          "upstreamPath": "deep/modular-monolith/README.md",
+          "sha": "53371432ecddcbadb2eceb617cef24fdccc95129",
+          "size": 10180,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/00-scope-and-evidence.md",
+          "upstreamPath": "deep/monolith/00-scope-and-evidence.md",
+          "sha": "22c0db4d777b9bfb48372a5ba83d874c8f46af0e",
+          "size": 27289,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/01-system-model.md",
+          "upstreamPath": "deep/monolith/01-system-model.md",
+          "sha": "a21899d846ce2215a5e7ed8b01bfd01f4e566a40",
+          "size": 27935,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/02-threat-analysis.md",
+          "upstreamPath": "deep/monolith/02-threat-analysis.md",
+          "sha": "9e8eca179ef98e1609ec711089c4a3e2ad4749af",
+          "size": 35993,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/monolith/03-challenge-and-consolidate.md",
+          "sha": "50216d0d5eaefec7a005b3a3cf1ba91d068dcc7d",
+          "size": 31932,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/04-treatment-and-validation.md",
+          "upstreamPath": "deep/monolith/04-treatment-and-validation.md",
+          "sha": "0ad2ebcd6736de66dff07ec3a21000627f590a82",
+          "size": 32245,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/05-report-and-handoff.md",
+          "upstreamPath": "deep/monolith/05-report-and-handoff.md",
+          "sha": "ca9e96f84219bea6b6e368f0af9a5b6c125a9413",
+          "size": 27934,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/monolith/README.md",
+          "upstreamPath": "deep/monolith/README.md",
+          "sha": "a1bc09925f06e5bb22e7d2e86f7bf817acb89fa0",
+          "size": 7701,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/00-scope-and-evidence.md",
+          "upstreamPath": "deep/multi-tenant-saas/00-scope-and-evidence.md",
+          "sha": "8395ed3d757f06c4419ea2496c1bb85308831a20",
+          "size": 31268,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/01-system-model.md",
+          "upstreamPath": "deep/multi-tenant-saas/01-system-model.md",
+          "sha": "3bef2fd77ce30ece938b8dce611571f19a5ca1e2",
+          "size": 32555,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/02-threat-analysis.md",
+          "upstreamPath": "deep/multi-tenant-saas/02-threat-analysis.md",
+          "sha": "4d2ce3ea2172fc5abdf76e9097c336e9ae94bc5a",
+          "size": 38741,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/multi-tenant-saas/03-challenge-and-consolidate.md",
+          "sha": "0c63b24e00f6b0810a6e0a02f3e1b18a3079016e",
+          "size": 37111,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/04-treatment-and-validation.md",
+          "upstreamPath": "deep/multi-tenant-saas/04-treatment-and-validation.md",
+          "sha": "7a5b6799e84f77962adfed0e594f7897b6fbedd0",
+          "size": 37524,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/05-report-and-handoff.md",
+          "upstreamPath": "deep/multi-tenant-saas/05-report-and-handoff.md",
+          "sha": "7a97b47f0581b17a2d58c593ee015c5508ff1d38",
+          "size": 32670,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/multi-tenant-saas/README.md",
+          "upstreamPath": "deep/multi-tenant-saas/README.md",
+          "sha": "d8527bbd5bba0b59db74663b61dd33229d358d76",
+          "size": 7377,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/00-scope-and-evidence.md",
+          "upstreamPath": "deep/offline-first-sync/00-scope-and-evidence.md",
+          "sha": "691ccddd3df3dc83259e3099ea541194f2bf4c12",
+          "size": 29487,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/01-system-model.md",
+          "upstreamPath": "deep/offline-first-sync/01-system-model.md",
+          "sha": "cd306e6d8da1bd0399e05c3f7195f5ccd1c73c53",
+          "size": 30619,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/02-threat-analysis.md",
+          "upstreamPath": "deep/offline-first-sync/02-threat-analysis.md",
+          "sha": "962d28a5ae974e937c5a080ce213a55fb24d52ac",
+          "size": 36936,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/offline-first-sync/03-challenge-and-consolidate.md",
+          "sha": "3e3aa62d0f0aab3e92749c9779a910f7166ed785",
+          "size": 35412,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/04-treatment-and-validation.md",
+          "upstreamPath": "deep/offline-first-sync/04-treatment-and-validation.md",
+          "sha": "9c9a131bcaa00853786030cf200a3b94399bbe2c",
+          "size": 34724,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/05-report-and-handoff.md",
+          "upstreamPath": "deep/offline-first-sync/05-report-and-handoff.md",
+          "sha": "217349825485bd7767af781058a54819781060ff",
+          "size": 31246,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/offline-first-sync/README.md",
+          "upstreamPath": "deep/offline-first-sync/README.md",
+          "sha": "9fe3cea30b27dce76c74c2caa7fed654bf29c0c1",
+          "size": 6154,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/00-scope-and-evidence.md",
+          "upstreamPath": "deep/ot-ics/00-scope-and-evidence.md",
+          "sha": "6569c5a507d3fcf22f15b2ad22736a134946bbbf",
+          "size": 26331,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/01-system-model.md",
+          "upstreamPath": "deep/ot-ics/01-system-model.md",
+          "sha": "d9a9c49bd80e00e9602a0b03773837e27267222a",
+          "size": 30734,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/02-threat-analysis.md",
+          "upstreamPath": "deep/ot-ics/02-threat-analysis.md",
+          "sha": "4ebaf1fde743cb6254c4822cf40231668e9da3e1",
+          "size": 37111,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/ot-ics/03-challenge-and-consolidate.md",
+          "sha": "20c0d25157d1e927ade111c9eebe2082c36e0cd5",
+          "size": 32843,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/04-treatment-and-validation.md",
+          "upstreamPath": "deep/ot-ics/04-treatment-and-validation.md",
+          "sha": "12a4129f283f1420cf0a4eff0f9037ded026db66",
+          "size": 32548,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/05-report-and-handoff.md",
+          "upstreamPath": "deep/ot-ics/05-report-and-handoff.md",
+          "sha": "c9681d6e297d67ad6339b06239818d82f2e64e2b",
+          "size": 28045,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/ot-ics/README.md",
+          "upstreamPath": "deep/ot-ics/README.md",
+          "sha": "a587b783719b0076ce35a42cc092eeb8432561fe",
+          "size": 9249,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/00-scope-and-evidence.md",
+          "upstreamPath": "deep/payments-transactions/00-scope-and-evidence.md",
+          "sha": "dc2905f4aceba8f823c5d82824694908fc6ae600",
+          "size": 32903,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/01-system-model.md",
+          "upstreamPath": "deep/payments-transactions/01-system-model.md",
+          "sha": "ab89c3d26b1fd6d64b428de8f2909c21c00a3dd7",
+          "size": 34002,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/02-threat-analysis.md",
+          "upstreamPath": "deep/payments-transactions/02-threat-analysis.md",
+          "sha": "a93cea246da50024116138faf3032c011a491155",
+          "size": 40123,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/payments-transactions/03-challenge-and-consolidate.md",
+          "sha": "7734d4be42afc1d0fc676016858a870b56f2b2f0",
+          "size": 38746,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/04-treatment-and-validation.md",
+          "upstreamPath": "deep/payments-transactions/04-treatment-and-validation.md",
+          "sha": "291635bbeba4bce618224c5e0d34df94b32812a0",
+          "size": 39337,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/05-report-and-handoff.md",
+          "upstreamPath": "deep/payments-transactions/05-report-and-handoff.md",
+          "sha": "5704fea8575d963d5742f306386e00ae3a0877b3",
+          "size": 34666,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/payments-transactions/README.md",
+          "upstreamPath": "deep/payments-transactions/README.md",
+          "sha": "d5e6b88e4eedce657fcc5b3c609f81b696a00739",
+          "size": 10144,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/00-scope-and-evidence.md",
+          "upstreamPath": "deep/peer-to-peer/00-scope-and-evidence.md",
+          "sha": "ac80658825dea3e40188b668a4080fa5e759239c",
+          "size": 29389,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/01-system-model.md",
+          "upstreamPath": "deep/peer-to-peer/01-system-model.md",
+          "sha": "13aeab20550e7f3aeaa0edbef9b545006da17d37",
+          "size": 30570,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/02-threat-analysis.md",
+          "upstreamPath": "deep/peer-to-peer/02-threat-analysis.md",
+          "sha": "7627e724369d051af31c71d1e387bf166c2182c8",
+          "size": 36889,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/peer-to-peer/03-challenge-and-consolidate.md",
+          "sha": "0b895bd95f88242be479b26be6d9d1a69480b217",
+          "size": 35434,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/04-treatment-and-validation.md",
+          "upstreamPath": "deep/peer-to-peer/04-treatment-and-validation.md",
+          "sha": "633b6ea50ae436c7bed8900b4f8105d227c37f5c",
+          "size": 36297,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/05-report-and-handoff.md",
+          "upstreamPath": "deep/peer-to-peer/05-report-and-handoff.md",
+          "sha": "132a26e8906470969e9b239d152166fe427def11",
+          "size": 31127,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/peer-to-peer/README.md",
+          "upstreamPath": "deep/peer-to-peer/README.md",
+          "sha": "db118415f299f171aab0be4adcfc5c37cf745744",
+          "size": 7480,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/00-scope-and-evidence.md",
+          "upstreamPath": "deep/rag/00-scope-and-evidence.md",
+          "sha": "43b8cb7011a3e4db6d38095688c0f6db79224d01",
+          "size": 30047,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/01-system-model.md",
+          "upstreamPath": "deep/rag/01-system-model.md",
+          "sha": "0c35f31a985c5a44268aa93667148cbe20ae275d",
+          "size": 31289,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/02-threat-analysis.md",
+          "upstreamPath": "deep/rag/02-threat-analysis.md",
+          "sha": "fa93fcb9a15b4f8e9ed7ccceaed9ffc83ce48680",
+          "size": 37324,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/rag/03-challenge-and-consolidate.md",
+          "sha": "663ca50a72c29803787142908bd409bbb7df98a7",
+          "size": 35996,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/04-treatment-and-validation.md",
+          "upstreamPath": "deep/rag/04-treatment-and-validation.md",
+          "sha": "4072eb5105ee2319d4d2c86bfa4fe20999c9a3b7",
+          "size": 35511,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/05-report-and-handoff.md",
+          "upstreamPath": "deep/rag/05-report-and-handoff.md",
+          "sha": "caad50912f178beb3e35da20f603dd0c1b4c6005",
+          "size": 31662,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/rag/README.md",
+          "upstreamPath": "deep/rag/README.md",
+          "sha": "c679069cf4735f62973f9569afa6d62b9c1abd54",
+          "size": 8780,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/00-scope-and-evidence.md",
+          "upstreamPath": "deep/real-time-streaming/00-scope-and-evidence.md",
+          "sha": "346a2523a9ad4dd56e8aa5a93fd96cf5c5eacbde",
+          "size": 29090,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/01-system-model.md",
+          "upstreamPath": "deep/real-time-streaming/01-system-model.md",
+          "sha": "777825b20cb582fec096c131e225a239ad8a2a85",
+          "size": 30547,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/02-threat-analysis.md",
+          "upstreamPath": "deep/real-time-streaming/02-threat-analysis.md",
+          "sha": "0240d0bb7b6f3a7bb356a8a64dc463ed0e808d76",
+          "size": 38777,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/real-time-streaming/03-challenge-and-consolidate.md",
+          "sha": "e30c2d8f7301085eb7a342612f08a232a6ef5a02",
+          "size": 36501,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/04-treatment-and-validation.md",
+          "upstreamPath": "deep/real-time-streaming/04-treatment-and-validation.md",
+          "sha": "f7544da477d87c8a77ecf7b6053844f3a6da7889",
+          "size": 36733,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/05-report-and-handoff.md",
+          "upstreamPath": "deep/real-time-streaming/05-report-and-handoff.md",
+          "sha": "e6fd927b3819ebf2b1a302c695c07082f8e89831",
+          "size": 32159,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/real-time-streaming/README.md",
+          "upstreamPath": "deep/real-time-streaming/README.md",
+          "sha": "7d79d6d9ca1ecc10f5851c1146fe166f114bb706",
+          "size": 6349,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/00-scope-and-evidence.md",
+          "upstreamPath": "deep/serverless/00-scope-and-evidence.md",
+          "sha": "d4321b02e6b43c092186b8e924444222b8513928",
+          "size": 25811,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/01-system-model.md",
+          "upstreamPath": "deep/serverless/01-system-model.md",
+          "sha": "8cc4bea6503feb81b52786b46bd538c16feddaef",
+          "size": 30943,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/02-threat-analysis.md",
+          "upstreamPath": "deep/serverless/02-threat-analysis.md",
+          "sha": "5a582826261e8dd8cbb24fe111ac51b836af16f5",
+          "size": 37463,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/serverless/03-challenge-and-consolidate.md",
+          "sha": "589458aa91de27fcd4be023a34fa5dd617da6661",
+          "size": 32803,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/04-treatment-and-validation.md",
+          "upstreamPath": "deep/serverless/04-treatment-and-validation.md",
+          "sha": "beee49225b4b4d8622f3dc8fe9b3934ad4067bf4",
+          "size": 33599,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/05-report-and-handoff.md",
+          "upstreamPath": "deep/serverless/05-report-and-handoff.md",
+          "sha": "db6bb5a54e6d6df425774d8d4536346a90ce3047",
+          "size": 28490,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/serverless/README.md",
+          "upstreamPath": "deep/serverless/README.md",
+          "sha": "54950b0b84e45a2bf2646423c2cc69622804954c",
+          "size": 9109,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/00-scope-and-evidence.md",
+          "upstreamPath": "deep/service-oriented/00-scope-and-evidence.md",
+          "sha": "748c3cd290336dfa23f2d1bc850a4706c1489fad",
+          "size": 26272,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/01-system-model.md",
+          "upstreamPath": "deep/service-oriented/01-system-model.md",
+          "sha": "988051299d2ab8f51746ea37a83522d7010bf3ff",
+          "size": 31576,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/02-threat-analysis.md",
+          "upstreamPath": "deep/service-oriented/02-threat-analysis.md",
+          "sha": "fe5347f7707871ac1723c54ee1a44ec108e64ac3",
+          "size": 37905,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/service-oriented/03-challenge-and-consolidate.md",
+          "sha": "f96096c39bc1cf5be534c37c4ef4e592c4597228",
+          "size": 32398,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/04-treatment-and-validation.md",
+          "upstreamPath": "deep/service-oriented/04-treatment-and-validation.md",
+          "sha": "06c6d283112fd5a2fda1657bc709332b26ead125",
+          "size": 32748,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/05-report-and-handoff.md",
+          "upstreamPath": "deep/service-oriented/05-report-and-handoff.md",
+          "sha": "a37c09f74154b73aa72eb12a66479b781cb76d22",
+          "size": 27854,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/service-oriented/README.md",
+          "upstreamPath": "deep/service-oriented/README.md",
+          "sha": "086220fb84828db40cd9d6fbd5933bd275fd0873",
+          "size": 11387,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/00-scope-and-evidence.md",
+          "upstreamPath": "deep/web/00-scope-and-evidence.md",
+          "sha": "0d7d6be92ffd70d3ef569d615fe301f7fa4c7330",
+          "size": 29477,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/01-system-model.md",
+          "upstreamPath": "deep/web/01-system-model.md",
+          "sha": "1ee5727fcdae5bfe9661f1ef521f699e48e17d6c",
+          "size": 30393,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/02-threat-analysis.md",
+          "upstreamPath": "deep/web/02-threat-analysis.md",
+          "sha": "f37075e66698536a14cda51ab3072746df770ded",
+          "size": 36573,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/03-challenge-and-consolidate.md",
+          "upstreamPath": "deep/web/03-challenge-and-consolidate.md",
+          "sha": "e19c9b863fb281a4b09c4bdca6881ee55ae5b60d",
+          "size": 35003,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/04-treatment-and-validation.md",
+          "upstreamPath": "deep/web/04-treatment-and-validation.md",
+          "sha": "21a52af6a0cef56db3c2b62c86b7e23f531e13ad",
+          "size": 35279,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/05-report-and-handoff.md",
+          "upstreamPath": "deep/web/05-report-and-handoff.md",
+          "sha": "0adb74867d7b5a12c4618fa4195be1269ecc65b6",
+          "size": 30860,
+          "mode": "100644"
+        },
+        {
+          "path": "deep/web/README.md",
+          "upstreamPath": "deep/web/README.md",
+          "sha": "1350d072f58e133f576186ecbbedd0d9a665bb24",
+          "size": 5579,
+          "mode": "100644"
+        },
+        {
+          "path": "helpers/architecture-selector.md",
+          "upstreamPath": "helpers/architecture-selector.md",
+          "sha": "2d0653aa47046c901b2ab37f7b62007d997e66ea",
+          "size": 32165,
+          "mode": "100644"
+        },
+        {
+          "path": "helpers/change-reviewer.md",
+          "upstreamPath": "helpers/change-reviewer.md",
+          "sha": "7ee6f51236831781e0a06a8c723b5d000555354b",
+          "size": 41098,
+          "mode": "100644"
+        },
+        {
+          "path": "helpers/evidence-guide.md",
+          "upstreamPath": "helpers/evidence-guide.md",
+          "sha": "5f2353cde60a42d860cbe9d48519eb597997e36a",
+          "size": 11992,
+          "mode": "100644"
+        },
+        {
+          "path": "helpers/method-selector.md",
+          "upstreamPath": "helpers/method-selector.md",
+          "sha": "a49ebd8bcc3e86fce4b8e8e5adb8271fbd5a7969",
+          "size": 31015,
+          "mode": "100644"
+        },
+        {
+          "path": "helpers/model-challenger.md",
+          "upstreamPath": "helpers/model-challenger.md",
+          "sha": "445ac4e14079a4d30ea17cafb3880f3f924744e1",
+          "size": 33868,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/atlas-enrichment.md",
+          "upstreamPath": "methods/atlas-enrichment.md",
+          "sha": "583dd0d9358c1f65a2ff1712de0aed437d1bd638",
+          "size": 30426,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/attack-enrichment.md",
+          "upstreamPath": "methods/attack-enrichment.md",
+          "sha": "bd11b80ff9d12cc550ebd3c745eea8a3172c1b6d",
+          "size": 30023,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/attack-graphs.md",
+          "upstreamPath": "methods/attack-graphs.md",
+          "sha": "e3101bfb92915b597b69a3f691032493c8b2af84",
+          "size": 28332,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/attack-trees.md",
+          "upstreamPath": "methods/attack-trees.md",
+          "sha": "db036081d1f10febc285511cda8ba109ce85c05e",
+          "size": 26892,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/bow-tie.md",
+          "upstreamPath": "methods/bow-tie.md",
+          "sha": "25ec571d047a24b9ed35a2786b8b0eeb88eb8d63",
+          "size": 31604,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/capec-enrichment.md",
+          "upstreamPath": "methods/capec-enrichment.md",
+          "sha": "de31d925b0ae6f8be06380402c8cd411cca61e90",
+          "size": 29713,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/coras.md",
+          "upstreamPath": "methods/coras.md",
+          "sha": "09612abbf299a135f268203bff74737a8cf5b2a3",
+          "size": 30805,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/csa-maestro.md",
+          "upstreamPath": "methods/csa-maestro.md",
+          "sha": "fc943f1115bbb0156d695b0bc91305dc342a397f",
+          "size": 36815,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/cvss.md",
+          "upstreamPath": "methods/cvss.md",
+          "sha": "70de72e6a3c40ab5d899e5ee8b267aa6588d79e3",
+          "size": 35084,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/cyber-kill-chain.md",
+          "upstreamPath": "methods/cyber-kill-chain.md",
+          "sha": "8e4d64e4b23f436c6a2ac67ea170ef210d974906",
+          "size": 30405,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/dread.md",
+          "upstreamPath": "methods/dread.md",
+          "sha": "a109f666e412a4a9af17c071c27108b775e00177",
+          "size": 30041,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/elevation-of-privilege.md",
+          "upstreamPath": "methods/elevation-of-privilege.md",
+          "sha": "5e68eb1b67142c563c6d19316fa3b7b8a20cd419",
+          "size": 32041,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/fmea-fmeca.md",
+          "upstreamPath": "methods/fmea-fmeca.md",
+          "sha": "407626d6a46c99efbcdf6c6240bfa4a76a4d32e5",
+          "size": 33851,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/four-question-workflow.md",
+          "upstreamPath": "methods/four-question-workflow.md",
+          "sha": "2e664d9096f18f481d154e760993c57d7570b59e",
+          "size": 24247,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/htmm.md",
+          "upstreamPath": "methods/htmm.md",
+          "sha": "5fea5f942093fd5a144cd6135090605714282326",
+          "size": 35477,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/linddun-go.md",
+          "upstreamPath": "methods/linddun-go.md",
+          "sha": "d34ba4091254e04bfd7f8a6dcb3452235eea2cb1",
+          "size": 33287,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/linddun-pro.md",
+          "upstreamPath": "methods/linddun-pro.md",
+          "sha": "7970ba41bd66943593e064a44dda6247e9eda433",
+          "size": 33838,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/misuse-abuse-cases.md",
+          "upstreamPath": "methods/misuse-abuse-cases.md",
+          "sha": "db8e1104d8a85ce9d0ce40475396d26eee758cec",
+          "size": 24722,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/nist-data-centric.md",
+          "upstreamPath": "methods/nist-data-centric.md",
+          "sha": "5594c371c3a0939f42312af095fed90d8ddb3b55",
+          "size": 28255,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/octave-allegro.md",
+          "upstreamPath": "methods/octave-allegro.md",
+          "sha": "632ba78b0086e5095ffda85ad287663030912e79",
+          "size": 29231,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/pasta.md",
+          "upstreamPath": "methods/pasta.md",
+          "sha": "e9de3d1cf26e11a06f190933cc9284b204e4b039",
+          "size": 28360,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/persona-non-grata.md",
+          "upstreamPath": "methods/persona-non-grata.md",
+          "sha": "e9d767269fcd9c4e709bbadf7c108e2620e5d870",
+          "size": 31148,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/security-cards.md",
+          "upstreamPath": "methods/security-cards.md",
+          "sha": "161e21b705b341fdcde75d17b2eab73c5a8ffa78",
+          "size": 31968,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/security-use-cases.md",
+          "upstreamPath": "methods/security-use-cases.md",
+          "sha": "1ceebf4f29f43e58cdf218f5411e273fedf349b8",
+          "size": 25435,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/stpa-sec.md",
+          "upstreamPath": "methods/stpa-sec.md",
+          "sha": "9532fa89837792ff9a1a980831fb988540137f06",
+          "size": 32625,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/stpa.md",
+          "upstreamPath": "methods/stpa.md",
+          "sha": "16d3727d41193455507f65856cdaa2324237dce6",
+          "size": 32261,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/stride-per-element.md",
+          "upstreamPath": "methods/stride-per-element.md",
+          "sha": "8f06c951db99766c5a1907409edc5f8e1a0120b8",
+          "size": 24978,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/stride-per-interaction.md",
+          "upstreamPath": "methods/stride-per-interaction.md",
+          "sha": "fb1d731849bc782a68cafc8c0ee61c0867337267",
+          "size": 24928,
+          "mode": "100644"
+        },
+        {
+          "path": "methods/trike.md",
+          "upstreamPath": "methods/trike.md",
+          "sha": "62737d64b288750b4a5841fd17271d32489351d7",
+          "size": 32974,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/README.md",
+          "upstreamPath": "privacy/README.md",
+          "sha": "f1e8d97e0e34a9b069ddc42be169f2906c9ca12d",
+          "size": 6311,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/acceptance-walkthrough.md",
+          "upstreamPath": "privacy/acceptance-walkthrough.md",
+          "sha": "5ac017c85ecc23e3312fa8866253daaf6c757f3b",
+          "size": 7370,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/00-scope-and-evidence.md",
+          "upstreamPath": "privacy/deep/00-scope-and-evidence.md",
+          "sha": "997f6d44c18219ea0440ecf31439e69afe895fef",
+          "size": 4022,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/01-processing-model.md",
+          "upstreamPath": "privacy/deep/01-processing-model.md",
+          "sha": "2aa869cfe613aa4d9dfe530bf0246b70fba7eb95",
+          "size": 3646,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/02-privacy-analysis.md",
+          "upstreamPath": "privacy/deep/02-privacy-analysis.md",
+          "sha": "d99a3af0e9f17e60fb5658e114f4a2970c0f80a4",
+          "size": 4253,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/03-challenge-and-consolidate.md",
+          "upstreamPath": "privacy/deep/03-challenge-and-consolidate.md",
+          "sha": "8ce9edf3045689dace0f6db1ec629b4d79973038",
+          "size": 3740,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/04-treatment-and-validation.md",
+          "upstreamPath": "privacy/deep/04-treatment-and-validation.md",
+          "sha": "0fa12fc15915b5258d168d05f12aef84c766d4b1",
+          "size": 3804,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/deep/05-report-and-handoff.md",
+          "upstreamPath": "privacy/deep/05-report-and-handoff.md",
+          "sha": "cc444e2394df30e9b8a6ae08066426ef5f1b2328",
+          "size": 3971,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/examples.md",
+          "upstreamPath": "privacy/examples.md",
+          "sha": "89cf2ff20d0684b4556fcbe5af983ec88f1422a8",
+          "size": 10282,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/profiles/ccpa-cpra.md",
+          "upstreamPath": "privacy/profiles/ccpa-cpra.md",
+          "sha": "0cedcd97d8e666446cf7c057f39583a6b0757556",
+          "size": 8533,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/profiles/gdpr.md",
+          "upstreamPath": "privacy/profiles/gdpr.md",
+          "sha": "8bc1331d7cf2d52e7a917b4cc5582371b3ea67c5",
+          "size": 6429,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/profiles/other-regimes-screening.md",
+          "upstreamPath": "privacy/profiles/other-regimes-screening.md",
+          "sha": "27d15d990a4ec36a6f3631e4340593f351adf666",
+          "size": 5224,
+          "mode": "100644"
+        },
+        {
+          "path": "privacy/quick.md",
+          "upstreamPath": "privacy/quick.md",
+          "sha": "bb2acbd6906c2ddefee5a7deb74a2f8b8ce2e7b2",
+          "size": 4622,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/agentic-ai.md",
+          "upstreamPath": "quick/agentic-ai.md",
+          "sha": "fa4cd24af65e519fb69ca68c2a4034e731c9cb3a",
+          "size": 44836,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/ai-ml.md",
+          "upstreamPath": "quick/ai-ml.md",
+          "sha": "802ada169da7d9c42f289ab460949c4f337167cb",
+          "size": 45586,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/api.md",
+          "upstreamPath": "quick/api.md",
+          "sha": "a2a3371267a0832873b1c823efd49c3248a47427",
+          "size": 48415,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/batch-workflows.md",
+          "upstreamPath": "quick/batch-workflows.md",
+          "sha": "b102ad79eb94ed39b288a811a8fe61b4ec927931",
+          "size": 44319,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/blockchain-smart-contracts.md",
+          "upstreamPath": "quick/blockchain-smart-contracts.md",
+          "sha": "1922787b61063a3c029bcd4df06f957a93720abd",
+          "size": 45909,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/browser-extension.md",
+          "upstreamPath": "quick/browser-extension.md",
+          "sha": "8c080131d81d9bb7315ffe8573dab9390addb680",
+          "size": 45360,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/cicd-supply-chain.md",
+          "upstreamPath": "quick/cicd-supply-chain.md",
+          "sha": "a827a67f154c80183994dff81956137ddadfc43f",
+          "size": 45602,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/cli-developer-tools.md",
+          "upstreamPath": "quick/cli-developer-tools.md",
+          "sha": "6f9d0e366c230aff5d71aa701384090a52297388",
+          "size": 48359,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/cloud-control-plane.md",
+          "upstreamPath": "quick/cloud-control-plane.md",
+          "sha": "678c98a18e8e2531a43b3ab00db0ccd2d5c08fd4",
+          "size": 45323,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/collaboration-realtime.md",
+          "upstreamPath": "quick/collaboration-realtime.md",
+          "sha": "e239e69804f54b75cbce14b470f2767158402034",
+          "size": 45055,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/container-platform.md",
+          "upstreamPath": "quick/container-platform.md",
+          "sha": "e303f9eae6fd6d4a3a1933ffa886fcaabc2355bc",
+          "size": 46322,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/content-media-delivery.md",
+          "upstreamPath": "quick/content-media-delivery.md",
+          "sha": "40e78f8f88e51e3f830a6e444110a32efc18b8df",
+          "size": 46042,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/cyber-physical-robotics.md",
+          "upstreamPath": "quick/cyber-physical-robotics.md",
+          "sha": "2af4369f3661f6a5bd5e3ef111b5ac68a8a7446c",
+          "size": 45641,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/data-platform.md",
+          "upstreamPath": "quick/data-platform.md",
+          "sha": "101d95df07bfcd9406ec36dae2046d81372e5ae8",
+          "size": 45781,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/desktop.md",
+          "upstreamPath": "quick/desktop.md",
+          "sha": "c0e703edd3fe7ce7e4f0e746b017196788931053",
+          "size": 43668,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/embedded-firmware.md",
+          "upstreamPath": "quick/embedded-firmware.md",
+          "sha": "1ef9094d515f7fc2dc0ef0128aae2c6f1af7c7a8",
+          "size": 44638,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/enterprise-integration.md",
+          "upstreamPath": "quick/enterprise-integration.md",
+          "sha": "353bba6df8c2936ba477c61918b22172b8e1726c",
+          "size": 43453,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/event-driven.md",
+          "upstreamPath": "quick/event-driven.md",
+          "sha": "44bb656f222035f1852f30200472886c9fb04c4a",
+          "size": 45348,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/high-assurance-isolated.md",
+          "upstreamPath": "quick/high-assurance-isolated.md",
+          "sha": "b114b439ceb816e01d3a6eef8a76466ba4c8353f",
+          "size": 46424,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/hybrid-multicloud.md",
+          "upstreamPath": "quick/hybrid-multicloud.md",
+          "sha": "4073a50d97b936aac904b23ed9cb6c4078ed4a2e",
+          "size": 43490,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/identity-federation.md",
+          "upstreamPath": "quick/identity-federation.md",
+          "sha": "6bb9fde4a71e0d2818eb42e8a21431e6e432c9ca",
+          "size": 45144,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/iot-edge.md",
+          "upstreamPath": "quick/iot-edge.md",
+          "sha": "a455b30610a9893c708ba93dae291b56e3379c16",
+          "size": 44327,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/microservices.md",
+          "upstreamPath": "quick/microservices.md",
+          "sha": "03644b40018bfcad5db2c7ff481adf37e367a513",
+          "size": 44063,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/mobile.md",
+          "upstreamPath": "quick/mobile.md",
+          "sha": "fb229c617faccd1348c9e351cb3f5973681095d3",
+          "size": 44880,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/modular-monolith.md",
+          "upstreamPath": "quick/modular-monolith.md",
+          "sha": "98ea446db0a240731641c0ca21e14b2da18acca4",
+          "size": 47035,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/monolith.md",
+          "upstreamPath": "quick/monolith.md",
+          "sha": "c70e21ab8d6893ea887fd72f8c93bca7625ac400",
+          "size": 44347,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/multi-tenant-saas.md",
+          "upstreamPath": "quick/multi-tenant-saas.md",
+          "sha": "abcaab9f2635bb939b6d6dad652f76d2be495625",
+          "size": 45662,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/offline-first-sync.md",
+          "upstreamPath": "quick/offline-first-sync.md",
+          "sha": "b9cd4cb41f4778144fa3272ff241c8a11954b19f",
+          "size": 43295,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/ot-ics.md",
+          "upstreamPath": "quick/ot-ics.md",
+          "sha": "0f108188bc2c3acceac52921dd0b8a1378f57202",
+          "size": 45114,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/payments-transactions.md",
+          "upstreamPath": "quick/payments-transactions.md",
+          "sha": "9a943952c26dc6f0d2246de0d66fa3825bea71c6",
+          "size": 48151,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/peer-to-peer.md",
+          "upstreamPath": "quick/peer-to-peer.md",
+          "sha": "ddc6e7a8fe75bcc7040e6c9b7809b30dce66495b",
+          "size": 44998,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/rag.md",
+          "upstreamPath": "quick/rag.md",
+          "sha": "53853b5e1361ca864be9a588100acc710d756b85",
+          "size": 43915,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/real-time-streaming.md",
+          "upstreamPath": "quick/real-time-streaming.md",
+          "sha": "50d19cd6bcffe5a9c1581073a1fb980a06d18241",
+          "size": 46222,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/serverless.md",
+          "upstreamPath": "quick/serverless.md",
+          "sha": "f3c1a4d502221e3bbd4eb991c7ad6f2810dae77c",
+          "size": 43968,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/service-oriented.md",
+          "upstreamPath": "quick/service-oriented.md",
+          "sha": "781073cabbba472af0b1fbe375b24aed1467a762",
+          "size": 46453,
+          "mode": "100644"
+        },
+        {
+          "path": "quick/web.md",
+          "upstreamPath": "quick/web.md",
+          "sha": "9f1092d82f4c8e8b86e3c9a8c313e57b14a6fee2",
+          "size": 44501,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/README.md",
+          "upstreamPath": "reference/README.md",
+          "sha": "4094d99aee9b3aecec623aecb4431c12bade8ac3",
+          "size": 3852,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/artifact-contract.md",
+          "upstreamPath": "reference/artifact-contract.md",
+          "sha": "7dd9d3483b2f5280dd2281a17df1f1624da52ca4",
+          "size": 49434,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/challenge-and-consolidation-pattern.md",
+          "upstreamPath": "reference/challenge-and-consolidation-pattern.md",
+          "sha": "5d3cf0ed7da112d4d84d1eba552cb76191fc887e",
+          "size": 30042,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/composition-guide.md",
+          "upstreamPath": "reference/composition-guide.md",
+          "sha": "3c2b01ec072f9d3d9347b074a53ae619d161c471",
+          "size": 11375,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/privacy-analysis-pattern.md",
+          "upstreamPath": "reference/privacy-analysis-pattern.md",
+          "sha": "aa267db9e698b5bc34747058af276c610f8f320b",
+          "size": 15825,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/privacy-evidence-pattern.md",
+          "upstreamPath": "reference/privacy-evidence-pattern.md",
+          "sha": "4d2edece6ea1b2e2759838b5bca9a6ed738454c3",
+          "size": 10351,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/privacy-profile-pattern.md",
+          "upstreamPath": "reference/privacy-profile-pattern.md",
+          "sha": "e9e455403f76590fcd16b9a7a03615408abe8407",
+          "size": 5423,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/quick-analysis-pattern.md",
+          "upstreamPath": "reference/quick-analysis-pattern.md",
+          "sha": "c095c4c7e3f24e611a452612bd7542895837a755",
+          "size": 37666,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/report-and-handoff-pattern.md",
+          "upstreamPath": "reference/report-and-handoff-pattern.md",
+          "sha": "55b11fe51c64267b4bc8e06502bed87bae22b39c",
+          "size": 25873,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/scope-and-evidence-pattern.md",
+          "upstreamPath": "reference/scope-and-evidence-pattern.md",
+          "sha": "f230070b760bfb9475ab275216321a91eb30024c",
+          "size": 24208,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/system-model-pattern.md",
+          "upstreamPath": "reference/system-model-pattern.md",
+          "sha": "65028cfaa1725f02f24c85ee42fb292796c96852",
+          "size": 25241,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/threat-analysis-pattern.md",
+          "upstreamPath": "reference/threat-analysis-pattern.md",
+          "sha": "382f930f24aef7af71f207b3104aaa9723f267da",
+          "size": 31432,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/tool-credential-boundaries.md",
+          "upstreamPath": "reference/tool-credential-boundaries.md",
+          "sha": "31ebdf2234ab06f722ed83a9e98e8a64e504fdd1",
+          "size": 13214,
+          "mode": "100644"
+        },
+        {
+          "path": "reference/treatment-and-validation-pattern.md",
+          "upstreamPath": "reference/treatment-and-validation-pattern.md",
+          "sha": "51cc28d4da7cb6ac30da8ed296a348b3d5422ef8",
+          "size": 29225,
+          "mode": "100644"
+        },
+        {
+          "path": "runbook.md",
+          "upstreamPath": "runbook.md",
+          "sha": "557bd4e5b17d4371cc645232fa242f1d217b9904",
+          "size": 36575,
+          "mode": "100644"
+        },
+        {
+          "path": "skills/threat-model/SKILL.md",
+          "upstreamPath": "skills/threat-model/SKILL.md",
+          "sha": "40d75ccd71df25013a7a0f2f77d4724ac5b1b2ce",
+          "size": 5352,
+          "mode": "100644"
+        },
+        {
+          "path": "start-here.md",
+          "upstreamPath": "start-here.md",
+          "sha": "1313e0b6370439cf579127239d022be3e85661a1",
+          "size": 27284,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "timeline-report",
       "repository": "https://github.com/thedotmack/claude-mem",
       "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
