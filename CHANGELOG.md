@@ -7,10 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Fixed
-- Mission runtime with small local models: the tool history the model sees now names each call (`read_file {"path":"src/a.py"}: ok; ...`, written content replaced by its size), so a model no longer re-reads a file it cannot identify and trips the repetition guard. When a model proposes several tool calls in one turn, only the first runs instead of the turn being discarded; one call per turn is unchanged.
+## [0.6.2] - 2026-12-12
 
 ### Added
+- Offline bundled library: **248 / 253 skills** physically vendored under `skills/` and locked in `catalog/bundled-skills.json` with pinned upstream provenance, verified licenses, and SHA-1 blob hashes validated offline (`fetch` forbidden). Five explicit exceptions remain documented (`lemo-opuscar`, `agent-cost-report`, `video-shotcraft`, `3dviz-pro-max`, `brag`).
 - Original `production-readiness` skill v1.1: explicit one-line invocation, autonomous audit/fix/test/validate loops, 93 risk-based controls, 52 applicable release gates, three reference files and evidence-based release verdicts. Catalog installation and sync remain opt-in.
 - Mission runtime: remote workspaces. `--workspace mcp:<server>/w-<12 hex>` runs the four workspace tools (`list_files`, `read_file`, `write_file`, `verify`) on an executor declared in the central MCP manifest, such as a sandboxed DEV01 host, while the loop, budgets, the changed-then-tested gate, checkpoints and permission checks stay local. The executor is told the workspace by the runtime only; a tool argument named `workspace` is refused. Results keep up to 12,000 characters (`probeMcpServer` gains `resultLimit`, default unchanged at 500). The queue accepts such labels without a schema change.
 - Optional [100x Engineer](docs/100X_ENGINEER.md) `v0.1.1` (MIT) integration: catalog metadata for all 13 `100x*` skills, SHA-256 verified `.tgz` install/update/repair/uninstall (`src/extensions/hundredx.ts`, CLI `agent-commons 100x ...`, `doctor` diagnostics, Web UI `#hundredx-panel`), snapshots and client skill sync.
@@ -18,6 +18,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional specialist synergy in `universal-product-engineering` (`### 2.1`) for invariant verification, `stale`/`unproven` detection, seeded red proofs, bounded review rounds, and resume without nested loops.
 - Mission Control 100x view: execution stage/verdict, invariant counts and rows, must-not-break checks, review triage summary, anomalies, and path-validated visual artifact preview (`/api/mission-artifact`).
 - FR/EN smart skill routing triggers and UI translations for verification workflows and Mission Control profiles.
+
+### Fixed
+- Bounded offline ingestion engine (`src/library/ingest.ts`): pooled non-promisor bare cache per `(repository, ref)` (`GIT_NO_LAZY_FETCH=1`), batched `ls-tree`, mutex-held streaming with full-lifetime timeouts, stdio destruction on kill, tar EOF drain, 0-byte tar entries, high-confidence secret scan, and `installPaths`/nested `entrypoint` support.
+- Bundled installer & packaging: aligned limits (`400` files, `2 MiB`/file, `12 MiB`/skill) and nested `entrypoint` support in `bundled-skills.ts` and `skill-install.ts`; realigned `universal-product-engineering` pin to `36ae5b0`; removed 10 vendored `.gitignore` files excluded by `npm pack`; npm 11 JSON format support in `scripts/check-bundled-package.mjs`; O(N) cleanup in `bundled-skills.test.ts`.
+- Mission runtime with small local models: the tool history the model sees now names each call (`read_file {"path":"src/a.py"}: ok; ...`, written content replaced by its size), so a model no longer re-reads a file it cannot identify and trips the repetition guard. When a model proposes several tool calls in one turn, only the first runs instead of the turn being discarded; one call per turn is unchanged.
 
 ## [0.6.1] - 2026-11-28
 

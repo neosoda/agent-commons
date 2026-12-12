@@ -15,9 +15,9 @@
 
 Agent Commons centralise vos **skills**, vos serveurs **MCP** et leur synchronisation pour Codex, Claude Code, Gemini CLI, Antigravity, OpenCode et d'autres outils. Une interface locale, un catalogue consultable, des opérations prévisualisées et des sauvegardes : plus besoin de tout reconfigurer à la main.
 
-**Catalogue vérifié le 12 décembre 2026 :** 21 environnements IA reconnus, 253 **références** de skills (36 dépôts, dont 13 compétences [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 épinglées), 11 **références** MCP (dont XERJ et Sellbird). Les références ne sont pas des packages installés. Référence baseline : les 11 contrôles GitHub (6 OS/Node, 3 XERJ réels, Chromium et Windows portable) sont passés sur `main` `2570fabf`, publié en [v0.6.1](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) (recontrôler les PR en cours sur GitHub pour tout commit ultérieur).
+**Catalogue vérifié le 12 décembre 2026 :** 21 environnements IA reconnus, 253 **références** de skills (36 dépôts, dont **248** intégrés hors ligne sous `skills/` et 13 compétences [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 épinglées), 11 **références** MCP (dont XERJ et Sellbird). Les 5 exceptions restantes sont documentées dans [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Référence release : [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
 
-> **État de la release :** [v0.6.1](https://github.com/neosoda/agent-commons/releases/tag/v0.6.1) livre le correctif de sécurité Windows 8.3 et le **moteur de missions expérimental** depuis `main` (`2570fabf`). Ce moteur reste **expérimental** (sans sandbox OS ni recette matérielle LM Studio/RTX complète) ; l'archive Windows portable est **non signée** et aucune publication npm n'est effectuée. Voir [capacités et preuves](docs/CAPABILITIES.md).
+> **État de la release :** [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2) aligne la version du package sur le tag `v0.6.2` et publie la bibliothèque hors ligne de **248 / 253 skills** ainsi que le moteur d'ingestion durci. Le moteur de missions reste **expérimental** (sans sandbox OS ni recette matérielle LM Studio/RTX complète) ; l'archive Windows portable est **non signée** et la publication npm dépend du bootstrap OIDC (`NPM_PUBLISH_ENABLED=true`). Voir [capacités et preuves](docs/CAPABILITIES.md).
 
 ## Installation
 
