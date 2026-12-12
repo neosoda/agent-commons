@@ -51,6 +51,7 @@
     "dist/runtime",
     "dist/index.js",
     "dist/index.d.ts",
+    "dist/library",
     "dist/index.js.map",
     "dist/types.js",
     "dist/types.d.ts",
@@ -73,7 +74,8 @@
     "catalog:generate": "npm run build && node scripts/build-catalog.mjs",
     "catalog:check": "node scripts/build-catalog.mjs --check",
     "web": "npm run build && node dist/cli/index.js web",
-    "package:check-bundled": "node scripts/check-bundled-package.mjs"
+    "package:check-bundled": "node scripts/check-bundled-package.mjs",
+    "library:ingest": "npm run build && node dist/library/ingest.js"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
