@@ -2394,6 +2394,30 @@
       ]
     },
     {
+      "id": "pick-ui-library",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/pick-ui-library",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/pick-ui-library/SKILL.md",
+          "sha": "0daa705dd8e988bebedbb9f5383667c421273c7e",
+          "size": 4726,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "plan-orchestrate",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -2530,6 +2554,37 @@
           "upstreamPath": "skills/prompt-optimizer/SKILL.md",
           "sha": "16ae27d10c3015f456d38f4344643ff56e764f70",
           "size": 16077,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "prototype",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/prototype",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "PICKER.md",
+          "upstreamPath": "skills/prototype/PICKER.md",
+          "sha": "f61186257d9b9f7a4ccd672754be030de6e1aec4",
+          "size": 7705,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/prototype/SKILL.md",
+          "sha": "56a648d217a8665f2acdf9d6f6a21bbfb5a325f3",
+          "size": 8095,
           "mode": "100644"
         }
       ]
@@ -2726,6 +2781,30 @@
       ]
     },
     {
+      "id": "remove-animations",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/remove-animations",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/remove-animations/SKILL.md",
+          "sha": "ccd6070c53575a9e96995de805eee9ad7d81bc58",
+          "size": 11555,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "repo-scan",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -2745,6 +2824,37 @@
           "upstreamPath": "skills/repo-scan/SKILL.md",
           "sha": "c2f40eee7ae20da55f5b9e60b658d0574e5cf18d",
           "size": 7242,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "review-animations",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/review-animations",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/review-animations/SKILL.md",
+          "sha": "70bb73c016d0dafc28c03272a205cd97ece9f06d",
+          "size": 8309,
+          "mode": "100644"
+        },
+        {
+          "path": "STANDARDS.md",
+          "upstreamPath": "skills/review-animations/STANDARDS.md",
+          "sha": "065db58d4331a93c8efe4ea4e9b5f62b599527dc",
+          "size": 10347,
           "mode": "100644"
         }
       ]
@@ -3103,6 +3213,30 @@
       ]
     },
     {
+      "id": "todo-discipline",
+      "repository": "https://github.com/frankxai/awesome-hermes-agent-skills",
+      "ref": "1f1ae5bd11bffc525fb675836c34225f2f41c2e9",
+      "path": "skills/todo-discipline",
+      "licenseEvidence": "https://github.com/frankxai/awesome-hermes-agent-skills/blob/1f1ae5bd11bffc525fb675836c34225f2f41c2e9/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "35c561069df33e8a005e771c78a6b4a33b3df582",
+          "size": 1063,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/todo-discipline/SKILL.md",
+          "sha": "ed6ba0e6ace449a83cfca6c6805f012eba352d65",
+          "size": 1647,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "transcribe",
       "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
       "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
@@ -3322,6 +3456,30 @@
           "upstreamPath": "skills/windows-desktop-e2e/SKILL.md",
           "sha": "f965b043cee51ed1c464088c08b91cf05710d65f",
           "size": 30577,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "write-swift",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/write-swift",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/write-swift/SKILL.md",
+          "sha": "9fdf55eaf5f490da0c5712a3fdcdfb30195c9fc0",
+          "size": 42776,
           "mode": "100644"
         }
       ]
