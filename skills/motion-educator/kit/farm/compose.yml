@@ -7,7 +7,7 @@ services:
     build:
       context: .
       dockerfile_inline: |
-        FROM mcr.microsoft.com/playwright:v1.63.0-noble
+        FROM mcr.microsoft.com/playwright:v1.66.0-noble
         RUN apt-get update && apt-get install -y --no-install-recommends mesa-vulkan-drivers ffmpeg git ca-certificates && apt-get clean
         RUN npm install -g playwright@1.63.0
         ENV NODE_PATH=/usr/lib/node_modules
