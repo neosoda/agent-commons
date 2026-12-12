@@ -858,6 +858,282 @@
       ]
     },
     {
+      "id": "ai-act-compliance",
+      "repository": "https://github.com/morellid/ai-act-skill",
+      "ref": "01e716f0b75f2cb0fafe1870bf03fd4e52b9b82b",
+      "path": ".",
+      "licenseEvidence": "https://github.com/morellid/ai-act-skill/blob/01e716f0b75f2cb0fafe1870bf03fd4e52b9b82b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": ".claude/launch.json",
+          "upstreamPath": ".claude/launch.json",
+          "sha": "aba3d8c785a2ef0b6f38b021ace0afd1ac13524c",
+          "size": 224,
+          "mode": "100644"
+        },
+        {
+          "path": ".github/workflows/release.yml",
+          "upstreamPath": ".github/workflows/release.yml",
+          "sha": "e38ecf03610f976e0022170c436738196f9be5a8",
+          "size": 2239,
+          "mode": "100644"
+        },
+        {
+          "path": ".gitignore",
+          "upstreamPath": ".gitignore",
+          "sha": "78c4755ae314d137147e015fcbcedb22ae82aeb7",
+          "size": 502,
+          "mode": "100644"
+        },
+        {
+          "path": "AGENTS.md",
+          "upstreamPath": "AGENTS.md",
+          "sha": "1465a7700ec7befef9d147d08784b8469c7bfe4b",
+          "size": 7702,
+          "mode": "100644"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "upstreamPath": "CHANGELOG.md",
+          "sha": "797e30d4fc096a9b01418d3c4d17caa4686447d7",
+          "size": 12645,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "128e6688e26d4d0e4da398654d9a413364bfccf8",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "README.md",
+          "sha": "e034c4f3b4033eda83980715301007c70aa39fcd",
+          "size": 12777,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "SKILL.md",
+          "sha": "330e00790d23e658919b1b899e4c55fe94b45a21",
+          "size": 10517,
+          "mode": "100644"
+        },
+        {
+          "path": "adapters/README.md",
+          "upstreamPath": "adapters/README.md",
+          "sha": "c2cbdda4329e9f860144cd8cfb4170dbe1a4ac29",
+          "size": 3504,
+          "mode": "100644"
+        },
+        {
+          "path": "adapters/copilot-instructions.md",
+          "upstreamPath": "adapters/copilot-instructions.md",
+          "sha": "b3c712f577339b0a0d4a029d93667173da778e5b",
+          "size": 4104,
+          "mode": "100644"
+        },
+        {
+          "path": "adapters/cursor-rule.mdc",
+          "upstreamPath": "adapters/cursor-rule.mdc",
+          "sha": "50f90dcc339d5a72cd19ddb3124d01f38f46af3a",
+          "size": 2978,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "agents/openai.yaml",
+          "sha": "1860c907c32e3b9510f8ae6f8c660302ca998637",
+          "size": 551,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-customer-service-chatbot/expected-output.md",
+          "upstreamPath": "examples/classify-customer-service-chatbot/expected-output.md",
+          "sha": "1790911faf666b53c2844804b91460a19d6f9a0d",
+          "size": 6513,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-customer-service-chatbot/input.md",
+          "upstreamPath": "examples/classify-customer-service-chatbot/input.md",
+          "sha": "87fc97aa4a6a3be38e43ddd20925ec61ddebf62c",
+          "size": 1345,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-customer-service-chatbot/note.md",
+          "upstreamPath": "examples/classify-customer-service-chatbot/note.md",
+          "sha": "807bb72535f672dae4a01ae2fd90b76096161d43",
+          "size": 2131,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-hr-emotion-recognition/expected-output.md",
+          "upstreamPath": "examples/classify-hr-emotion-recognition/expected-output.md",
+          "sha": "85b2839f43eb9ee28f161604657df6cd69103fdc",
+          "size": 6502,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-hr-emotion-recognition/input.md",
+          "upstreamPath": "examples/classify-hr-emotion-recognition/input.md",
+          "sha": "a78a479b42288f87636c2b9953e04a3b4865b1b2",
+          "size": 1511,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/classify-hr-emotion-recognition/note.md",
+          "upstreamPath": "examples/classify-hr-emotion-recognition/note.md",
+          "sha": "605b0b54f8d3a57dab9028e2565273b762bd6eca",
+          "size": 2868,
+          "mode": "100644"
+        },
+        {
+          "path": "install.sh",
+          "upstreamPath": "install.sh",
+          "sha": "0fa764d6a5233543e98a128da1a4169074f50c80",
+          "size": 5376,
+          "mode": "100755"
+        },
+        {
+          "path": "references/extracts/ai-act-annex-iii-high-risk-list.md",
+          "upstreamPath": "references/extracts/ai-act-annex-iii-high-risk-list.md",
+          "sha": "78d97f1fba28ed7537e15e465cbb9d358918e414",
+          "size": 8895,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-26-27-deployer-fria.md",
+          "upstreamPath": "references/extracts/ai-act-art-26-27-deployer-fria.md",
+          "sha": "c42b3749f0bca48124911af0595d9374754ef57c",
+          "size": 10108,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-3-definitions.md",
+          "upstreamPath": "references/extracts/ai-act-art-3-definitions.md",
+          "sha": "9b345991c48a210d63700491b677fc61b613a384",
+          "size": 9193,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-5-prohibited.md",
+          "upstreamPath": "references/extracts/ai-act-art-5-prohibited.md",
+          "sha": "be1eb7f428218210e0a4665e0184d376bce9b7ac",
+          "size": 9656,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-50-transparency.md",
+          "upstreamPath": "references/extracts/ai-act-art-50-transparency.md",
+          "sha": "d83ab08604bb944aca0db0a228e02900082e117d",
+          "size": 7122,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-51-55-gpai.md",
+          "upstreamPath": "references/extracts/ai-act-art-51-55-gpai.md",
+          "sha": "0938e15ab55d6b3d9bec65388e4c93569668ea2c",
+          "size": 11370,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ai-act-art-6-9-high-risk-classification.md",
+          "upstreamPath": "references/extracts/ai-act-art-6-9-high-risk-classification.md",
+          "sha": "448390b90ac287fd3de7563bf39c02113f41c297",
+          "size": 9818,
+          "mode": "100644"
+        },
+        {
+          "path": "references/extracts/ec-art50-transparency-guidelines.md",
+          "upstreamPath": "references/extracts/ec-art50-transparency-guidelines.md",
+          "sha": "66126037f7bd804c60c0d13de0c1714c721d67f7",
+          "size": 49323,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sources.yaml",
+          "upstreamPath": "references/sources.yaml",
+          "sha": "f258ad29d355c9b25af62382f06d6937b160b938",
+          "size": 25504,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/build_releases.sh",
+          "upstreamPath": "scripts/build_releases.sh",
+          "sha": "b7445216a7f0aa637bb50ff199620818ce32c055",
+          "size": 2081,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/fetch-references.sh",
+          "upstreamPath": "scripts/fetch-references.sh",
+          "sha": "a58011947b45d9d28c7643d9649d5d24a83e575a",
+          "size": 3876,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/validate.sh",
+          "upstreamPath": "scripts/validate.sh",
+          "sha": "75afecf513dabe7de7532b63dd416b5be471d6e4",
+          "size": 3735,
+          "mode": "100755"
+        },
+        {
+          "path": "tasks/check-deployer-obligations.md",
+          "upstreamPath": "tasks/check-deployer-obligations.md",
+          "sha": "80d260e02d727efc5039cd8a1b45457ed0ee33ee",
+          "size": 10545,
+          "mode": "100644"
+        },
+        {
+          "path": "tasks/check-gpai-provider.md",
+          "upstreamPath": "tasks/check-gpai-provider.md",
+          "sha": "7d8a5b23c6f6fe98b09e5c6b6c1b724b47b58df6",
+          "size": 11397,
+          "mode": "100644"
+        },
+        {
+          "path": "tasks/check-high-risk-provider.md",
+          "upstreamPath": "tasks/check-high-risk-provider.md",
+          "sha": "0e793bb04684a11fb5e261e83c1abfc2200e8c2b",
+          "size": 14321,
+          "mode": "100644"
+        },
+        {
+          "path": "tasks/check-prohibited-practices.md",
+          "upstreamPath": "tasks/check-prohibited-practices.md",
+          "sha": "acf976623e205507aa0548c063689771a8764e15",
+          "size": 14108,
+          "mode": "100644"
+        },
+        {
+          "path": "tasks/check-transparency.md",
+          "upstreamPath": "tasks/check-transparency.md",
+          "sha": "0fefad9fc993e50b805a1a6b45c0c891f378e7ec",
+          "size": 26747,
+          "mode": "100644"
+        },
+        {
+          "path": "tasks/classify-system.md",
+          "upstreamPath": "tasks/classify-system.md",
+          "sha": "a0517d3c1797f6c96a0539ef3825c1f6b09f1555",
+          "size": 19153,
+          "mode": "100644"
+        },
+        {
+          "path": "uninstall.sh",
+          "upstreamPath": "uninstall.sh",
+          "sha": "c4921e60db6e6b9ad115c5abb32d64198df36d94",
+          "size": 1470,
+          "mode": "100755"
+        }
+      ]
+    },
+    {
       "id": "ai-regression-testing",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1114,6 +1390,37 @@
           "upstreamPath": "skills/ask-sonner/SKILL.md",
           "sha": "368752157d59c75e7374f84406e26755f35ac8d8",
           "size": 7326,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "banner-design",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/banner-design",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/banner-design/SKILL.md",
+          "sha": "79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b",
+          "size": 7071,
+          "mode": "100644"
+        },
+        {
+          "path": "references/banner-sizes-and-styles.md",
+          "upstreamPath": ".claude/skills/banner-design/references/banner-sizes-and-styles.md",
+          "sha": "f72727be2e44ea042195730a7ae04f1371418817",
+          "size": 4993,
           "mode": "100644"
         }
       ]
@@ -1603,6 +1910,37 @@
           "upstreamPath": "skills/change-impact/SKILL.md",
           "sha": "b220205a5cb783df3acd5bddba46624ada473637",
           "size": 6216,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "chief-of-staff",
+      "repository": "https://github.com/mattpocock/skills",
+      "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "path": "skills/in-progress/chief-of-staff",
+      "licenseEvidence": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/in-progress/chief-of-staff/SKILL.md",
+          "sha": "22f0b6626f07bfdfa78b70d006742dfa2260e9c4",
+          "size": 4729,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/in-progress/chief-of-staff/agents/openai.yaml",
+          "sha": "080598b44ad9c843dc3457b6e0e32368aaeec84d",
+          "size": 184,
           "mode": "100644"
         }
       ]
@@ -4420,6 +4758,37 @@
       ]
     },
     {
+      "id": "retro",
+      "repository": "https://github.com/mattpocock/skills",
+      "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "path": "skills/engineering/retro",
+      "licenseEvidence": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/engineering/retro/SKILL.md",
+          "sha": "12149acf2dd23b4514dec57b04a6293eaa1352fa",
+          "size": 4369,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/engineering/retro/agents/openai.yaml",
+          "sha": "a2f0bac3f9cebf29beee2e79960cb876e0adc65d",
+          "size": 146,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "review-animations",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -5148,6 +5517,68 @@
       ]
     },
     {
+      "id": "to-spec",
+      "repository": "https://github.com/mattpocock/skills",
+      "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "path": "skills/engineering/to-spec",
+      "licenseEvidence": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/engineering/to-spec/SKILL.md",
+          "sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+          "size": 3043,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/engineering/to-spec/agents/openai.yaml",
+          "sha": "549e6f76f020a1b9ba65f52ccda336566ee6222a",
+          "size": 135,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "to-tickets",
+      "repository": "https://github.com/mattpocock/skills",
+      "ref": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "path": "skills/engineering/to-tickets",
+      "licenseEvidence": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+          "size": 1068,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/engineering/to-tickets/SKILL.md",
+          "sha": "9b77a01db9460c99c22d03c910c349f890f12c0e",
+          "size": 5812,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "upstreamPath": "skills/engineering/to-tickets/agents/openai.yaml",
+          "sha": "24605a5db64e4fc750b999aa94aea126bee814ee",
+          "size": 146,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "todo-discipline",
       "repository": "https://github.com/frankxai/awesome-hermes-agent-skills",
       "ref": "1f1ae5bd11bffc525fb675836c34225f2f41c2e9",
@@ -5270,6 +5701,30 @@
           "upstreamPath": "skills/unified-memory/SKILL.md",
           "sha": "2eb70c775d90ed081530f9eeb419cc5ba81be147",
           "size": 7871,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "universal-product-engineering",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "ref": "e120def63e34a90fa8720f645980d9f189f4339b",
+      "path": "skills/universal-product-engineering",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/e120def63e34a90fa8720f645980d9f189f4339b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "8cbc9b9821b62e6698074f59a90b0f4361fb0da0",
+          "size": 1083,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/universal-product-engineering/SKILL.md",
+          "sha": "8076dc46f0ef17dee2c0232f0c8810e500136a10",
+          "size": 15869,
           "mode": "100644"
         }
       ]
