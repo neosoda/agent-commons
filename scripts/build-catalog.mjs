@@ -36,9 +36,9 @@ function renderRepositoryCredits(language) {
     });
   const intro = language === 'fr'
     ? 'Le catalogue public référence **' + catalog.skills.length + ' skills provenant de ' +
-      byRepo.size + " dépôts sources**. Il s'agit **uniquement de métadonnées** : Agent Commons ne regroupe pas et n'installe pas automatiquement ces skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill."
+      byRepo.size + " dépôts sources**. Le catalogue contient des métadonnées et une bibliothèque locale en cours de constitution ; Agent Commons n'installe pas automatiquement les skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill."
     : 'The curated public catalog references **' + catalog.skills.length +
-      ' skills across ' + byRepo.size + ' upstream repositories**. These are **metadata-only references**: Agent Commons does not bundle or automatically install their skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.';
+      ' skills across ' + byRepo.size + ' upstream repositories**. The catalog includes metadata and a growing local library; Agent Commons does not automatically install skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.';
   return [
     intro,
     '',

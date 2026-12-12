@@ -6,6 +6,7 @@ import { detectAgents } from '../agents/detector.js';
 import { arePathsEqual, inspectPath, mkdtempSafe, removePhysicalDirectorySafe, writeFileAtomicSync } from '../core/links.js';
 import { readPublicCatalog, type PublicSkill } from './public-catalog.js';
 import type { EnvironmentContext } from '../types.js';
+import { readBundledSkill } from './bundled-skills.js';
 
 const MAX_FILES = 150;
 const MAX_LIBRARY_FILES = 400;
@@ -173,7 +174,8 @@ async function previewPinnedFiles(
   const { owner, name } = canonicalGitHubRepository(skill.repository);
   const url = 'https://api.github.com/repos/' + owner + '/' + name +
     '/git/trees/' + skill.ref + '?recursive=1';
-  const response = await fetchJson(url);
+  const bundled = fetchJson === githubJson ? readBundledSkill(skill) : null;
+  const response = await (bundled?.fetchJson ?? fetchJson)(url);
   if (!isRecord(response) || !Array.isArray(response.tree) || response.truncated === true ||
       response.tree.length > MAX_TREE_ENTRIES) {
     throw new Error('Invalid or truncated upstream Git tree.');
@@ -192,7 +194,7 @@ async function previewPinnedFiles(
     // a large upstream repository (e.g. Anatomy without pre-rendered PDFs).
     // The selection is validated offline, pinned to an immutable Git commit and
     // cannot be overridden by the caller.
-    if (selection && !selection.some(part =>
+    if (selection && relativePath !== bundled?.licensePath && !selection.some(part =>
       relativePath === part || relativePath.startsWith(part + '/'))) continue;
     if (!entryPathSafe(relativePath)) {
       throw new Error('Unsafe path in upstream skill tree.');
@@ -304,10 +306,11 @@ async function fetchPinnedBytes(
 async function stagePinnedFiles(
   staging: string, skill: PublicSkill, files: InstallFile[], fetchJson: FetchJson
 ): Promise<void> {
+  const transport = fetchJson === githubJson ? (readBundledSkill(skill)?.fetchJson ?? fetchJson) : fetchJson;
   const batchSize = 6;
   for (let offset = 0; offset < files.length; offset += batchSize) {
     const batch = files.slice(offset, offset + batchSize);
-    const content = await Promise.all(batch.map(file => fetchPinnedBytes(skill, file, fetchJson)));
+    const content = await Promise.all(batch.map(file => fetchPinnedBytes(skill, file, transport)));
     for (let index = 0; index < batch.length; index++) {
       const file = batch[index]!;
       const destination = path.join(staging, ...file.relativePath.split('/'));

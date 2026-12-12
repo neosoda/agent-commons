@@ -20,7 +20,7 @@ La CI et les tests simulés ne prouvent **pas** une recette complète Windows 11
 
 ## Prochaine action concrète
 
-**P0 de la [roadmap](docs/ROADMAP.md) :** réaliser la recette matérielle du moteur de missions dans un worktree Git jetable (Windows 11 + LM Studio + modèle `tool_calls` vérifié + RTX 5070 Ti) et consigner les mesures (latence, RAM/VRAM, tokens, stabilité) dans un rapport daté sous `docs/qa/`.
+**P0 bibliothèque autonome :** valider le premier lot via les 11 contrôles requis, puis réaligner le pin de `universal-product-engineering` et intégrer les ressources restantes par lots avec provenance, licences, intégrité et tests hors ligne. Le manifeste `catalog/bundled-skills.json` contient cinq entrées ; les autres restent à intégrer. La recette matérielle de la [roadmap](docs/ROADMAP.md) et le déploiement SentinelBrain restent à prouver.
 
 ## Reprise rapide pour un agent neuf
 

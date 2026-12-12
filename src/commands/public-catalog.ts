@@ -169,12 +169,12 @@ export function renderPublicCatalogMarkdown(): string {
     ' | ' + escape(categories.find(c => c.id === skill.category)?.label ?? skill.category) +
     ' | ' + escape(skill.author) + ' | [' + escape(skill.license) + '](' + skill.licenseEvidence + ') |');
   return '# Explore Agent Skills\n\n' +
-    'A metadata-only catalog of **' + catalog.skills.length +
+    'A catalog and incremental local library of **' + catalog.skills.length +
     ' upstream skills**. Sources and license texts were inspected on **' +
     catalog.generatedAt + '**; this does **not** certify code safety or grant additional redistribution rights.\n\n' +
     '| Skill | What it does | Category | Upstream / maintainer | Upstream license |\n' +
     '|:--|:--|:--|:--|:--|\n' + rows.join('\n') + '\n\n' +
-    'The links target upstream files pinned to a reviewed Git commit. Agent Commons does not copy the skills.\n\n' +
+    'The links target upstream files pinned to a reviewed Git commit. The bundled-skills manifest identifies the locally available subset; other entries remain references during migration.\n\n' +
     'Browse locally: `agent-commons catalog list`, `agent-commons catalog search <query>`, ' +
     '`agent-commons catalog info <id>`.\n\n' +
     '> Source and license metadata have been checked, but individual executable scripts have not been security-audited. ' +

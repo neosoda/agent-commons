@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "find-skills",
+      "repository": "https://github.com/vercel-labs/skills",
+      "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
+      "path": "skills/find-skills",
+      "licenseEvidence": "https://github.com/vercel-labs/skills/blob/92a9a34ac3bf88e695e468b90c7bf32f163d32c8/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "eabe3008f6c0275929faa8b07d406e82717648cc",
+          "size": 1069,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/find-skills/SKILL.md",
+          "sha": "a41bdd074bb587afd861332cf2f473f3154de4d7",
+          "size": 5472,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "improve",
+      "repository": "https://github.com/shadcn/improve",
+      "ref": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9",
+      "path": "skills/improve",
+      "licenseEvidence": "https://github.com/shadcn/improve/blob/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/LICENSE.md",
+      "licensePath": "LICENSE.md",
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "upstreamPath": "LICENSE.md",
+          "sha": "af4976ce11ba2e6599d815154b165af3e00b83fd",
+          "size": 1063,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/improve/SKILL.md",
+          "sha": "df5b9001adda5ee72697ab5f7d3efe74c212e478",
+          "size": 15092,
+          "mode": "100644"
+        },
+        {
+          "path": "references/audit-playbook.md",
+          "upstreamPath": "skills/improve/references/audit-playbook.md",
+          "sha": "6c2278cc8853522c2bce3c3af20630320b492d1b",
+          "size": 13343,
+          "mode": "100644"
+        },
+        {
+          "path": "references/closing-the-loop.md",
+          "upstreamPath": "skills/improve/references/closing-the-loop.md",
+          "sha": "f0e524f4b1e9d332f0c92d0c990da5a071cfb06b",
+          "size": 7317,
+          "mode": "100644"
+        },
+        {
+          "path": "references/plan-template.md",
+          "upstreamPath": "skills/improve/references/plan-template.md",
+          "sha": "f4ff6fcfa92a3fe817c46ae4eefe02793610b9ea",
+          "size": 8493,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "production-readiness",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "ref": "79711c8127752198756f997d51abd7398431699b",
+      "path": "skills/production-readiness",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/79711c8127752198756f997d51abd7398431699b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "8cbc9b9821b62e6698074f59a90b0f4361fb0da0",
+          "size": 1083,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/production-readiness/SKILL.md",
+          "sha": "7600c422fd87beed8afa273e2ed04cf4308135d0",
+          "size": 10749,
+          "mode": "100644"
+        },
+        {
+          "path": "references/checklist.md",
+          "upstreamPath": "skills/production-readiness/references/checklist.md",
+          "sha": "6e1307828344792c45d98c0cb6dc45a16f5517d4",
+          "size": 16000,
+          "mode": "100644"
+        },
+        {
+          "path": "references/report-template.md",
+          "upstreamPath": "skills/production-readiness/references/report-template.md",
+          "sha": "0632bfc43ac71de275e1cb4e55a4d3f9f57e1030",
+          "size": 1698,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sources.md",
+          "upstreamPath": "skills/production-readiness/references/sources.md",
+          "sha": "d4d61aa80eaa74d819a03b70eb8d30a063c491b9",
+          "size": 2883,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "scroll-world",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "ref": "b4a04b3250e59843cffdc677b9cee888c3e9288b",
+      "path": "skills/scroll-world",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/b4a04b3250e59843cffdc677b9cee888c3e9288b/skills/scroll-world/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "skills/scroll-world/LICENSE",
+          "sha": "083f5772340f7228a097bc7716911d3c0f29d0f2",
+          "size": 1060,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/scroll-world/SKILL.md",
+          "sha": "0fc44d5170d9fe531de5e4f08c00d78c79d2b8f7",
+          "size": 4227,
+          "mode": "100644"
+        },
+        {
+          "path": "references/index-template.html",
+          "upstreamPath": "skills/scroll-world/references/index-template.html",
+          "sha": "96ecc8a40fdcab72f9b078bfce97d24a7cc9e63d",
+          "size": 2713,
+          "mode": "100644"
+        },
+        {
+          "path": "references/knockout.py",
+          "upstreamPath": "skills/scroll-world/references/knockout.py",
+          "sha": "7b3bb1d326853fd14f266f920bee2494c4b162df",
+          "size": 2855,
+          "mode": "100644"
+        },
+        {
+          "path": "references/scrub-engine.js",
+          "upstreamPath": "skills/scroll-world/references/scrub-engine.js",
+          "sha": "d7d4c3b5ff8016a51b06d8481255726b9daf955c",
+          "size": 28697,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sources.md",
+          "upstreamPath": "skills/scroll-world/references/sources.md",
+          "sha": "eff2fa41799c7836051ec27c5c8b38a9bf08f233",
+          "size": 835,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ux-psychology",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "ref": "e09aea36e135a7341739231e4bdd567680f9dbe0",
+      "path": "skills/ux-psychology",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/e09aea36e135a7341739231e4bdd567680f9dbe0/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "8cbc9b9821b62e6698074f59a90b0f4361fb0da0",
+          "size": 1083,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ux-psychology/SKILL.md",
+          "sha": "4220d9ddff97ec8366d30b3ece2a25b1004bd0e3",
+          "size": 4923,
+          "mode": "100644"
+        },
+        {
+          "path": "references/audit-workflow.md",
+          "upstreamPath": "skills/ux-psychology/references/audit-workflow.md",
+          "sha": "4cb51b60b28619b12a5807a3b35a5201d11f71ec",
+          "size": 3811,
+          "mode": "100644"
+        },
+        {
+          "path": "references/patterns.md",
+          "upstreamPath": "skills/ux-psychology/references/patterns.md",
+          "sha": "17a964698d62a80713721169e5f3d8b330601ecc",
+          "size": 4361,
+          "mode": "100644"
+        },
+        {
+          "path": "references/principles.md",
+          "upstreamPath": "skills/ux-psychology/references/principles.md",
+          "sha": "635114053d82385b240eb9157d1f462b3b28cf7e",
+          "size": 8719,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sources.md",
+          "upstreamPath": "skills/ux-psychology/references/sources.md",
+          "sha": "80178eb24d328039134ab67a8c0ac27851b6e5ff",
+          "size": 1489,
+          "mode": "100644"
+        }
+      ]
+    }
+  ]
+}
