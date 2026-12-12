@@ -1,0 +1,39 @@
+{
+  "name": "agent-commons",
+  "description": "Curated, modular Agent Commons skills and opt-in MCP integrations.",
+  "owner": {
+    "name": "neosoda"
+  },
+  "plugins": [
+    {
+      "name": "agent-commons-core",
+      "source": "./plugins/agent-commons-core",
+      "description": "Autonomous workflows, Loop Engineering, context budgeting and approval gates."
+    },
+    {
+      "name": "agent-commons-dev",
+      "source": "./plugins/agent-commons-dev",
+      "description": "Development, architecture, tests, release readiness and DevOps."
+    },
+    {
+      "name": "agent-commons-design",
+      "source": "./plugins/agent-commons-design",
+      "description": "UX/UI, visual design systems, accessibility, motion and anti-slop review."
+    },
+    {
+      "name": "agent-commons-security",
+      "source": "./plugins/agent-commons-security",
+      "description": "Defensive security, threat modeling and dependency review."
+    },
+    {
+      "name": "agent-commons-marketing",
+      "source": "./plugins/agent-commons-marketing",
+      "description": "SEO/GEO, marketing psychology, positioning and launch planning."
+    },
+    {
+      "name": "agent-commons-mcp",
+      "source": "./plugins/agent-commons-mcp",
+      "description": "MCP development skills and optional local XERJ connector (preinstalled executable required)."
+    }
+  ]
+}

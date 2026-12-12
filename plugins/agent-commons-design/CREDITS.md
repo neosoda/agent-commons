@@ -1,0 +1,20 @@
+# Upstream credits
+
+Generated from the Agent Commons catalog. Original license files remain inside each skill directory.
+
+- ux-psychology: Agent Commons contributors — https://github.com/neosoda/agent-commons (MIT); pinned ref e09aea36e135a7341739231e4bdd567680f9dbe0. License: https://github.com/neosoda/agent-commons/blob/e09aea36e135a7341739231e4bdd567680f9dbe0/LICENSE
+- impeccable: pbakaus — https://github.com/pbakaus/impeccable (Apache-2.0); pinned ref 63469aab280ac4e0829ef97f85f7a224c85569ca. License: https://github.com/pbakaus/impeccable/blob/63469aab280ac4e0829ef97f85f7a224c85569ca/LICENSE
+- anti-ui-slop: UIZZE — https://github.com/uizze/uizze (Apache-2.0); pinned ref 63e3b0903250dcbefbd13dbcd212afadafc52850. License: https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/anti-ui-slop/LICENSE
+- frontend-design: Anthropic — https://github.com/anthropics/skills (Apache-2.0); pinned ref ca45fc496a3436251f191354091d557da31c15b5. License: https://github.com/anthropics/skills/blob/ca45fc496a3436251f191354091d557da31c15b5/skills/frontend-design/LICENSE.txt
+- frontend-design-direction: Affaan Mustafa / ECC contributors — https://github.com/affaan-m/ECC (MIT); pinned ref d2ef2680594f9a17526a6e1a2e18b3d242c5d17b. License: https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE
+- frontend-a11y: Affaan Mustafa / ECC contributors — https://github.com/affaan-m/ECC (MIT); pinned ref d2ef2680594f9a17526a6e1a2e18b3d242c5d17b. License: https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE
+- design-system: Next Level Builder — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill (MIT); pinned ref 28b3b8dee8c976df4fa3e94aed4e092ad43fcb03. License: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE
+- ui-design: UIZZE — https://github.com/uizze/uizze (Apache-2.0); pinned ref 63e3b0903250dcbefbd13dbcd212afadafc52850. License: https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/ui-design/LICENSE
+- ui-ux-pro-max: Next Level Builder — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill (MIT); pinned ref 28b3b8dee8c976df4fa3e94aed4e092ad43fcb03. License: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE
+- emil-design-eng: Emil Kowalski — https://github.com/emilkowalski/skills (MIT); pinned ref f2a50de0df80919bea4a498af1c7d2b38bce5ebf. License: https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE
+- image-to-ui: UIZZE — https://github.com/uizze/uizze (MIT); pinned ref 63e3b0903250dcbefbd13dbcd212afadafc52850. License: https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/image-to-ui/LICENSE
+- animation-performance: Emil Kowalski — https://github.com/emilkowalski/skills (MIT); pinned ref f2a50de0df80919bea4a498af1c7d2b38bce5ebf. License: https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE
+- improve-animations: Emil Kowalski — https://github.com/emilkowalski/skills (MIT); pinned ref f2a50de0df80919bea4a498af1c7d2b38bce5ebf. License: https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE
+- review-animations: Emil Kowalski — https://github.com/emilkowalski/skills (MIT); pinned ref f2a50de0df80919bea4a498af1c7d2b38bce5ebf. License: https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE
+- uizze-ui: UIZZE — https://github.com/uizze/uizze (MIT); pinned ref 63e3b0903250dcbefbd13dbcd212afadafc52850. License: https://github.com/uizze/uizze/blob/63e3b0903250dcbefbd13dbcd212afadafc52850/skills/uizze-ui/LICENSE
+- scroll-world: Agent Commons contributors — https://github.com/neosoda/agent-commons (MIT); pinned ref b4a04b3250e59843cffdc677b9cee888c3e9288b. License: https://github.com/neosoda/agent-commons/blob/b4a04b3250e59843cffdc677b9cee888c3e9288b/skills/scroll-world/LICENSE
