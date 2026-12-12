@@ -122,6 +122,240 @@
       ]
     },
     {
+      "id": "agent-self-evaluation",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agent-self-evaluation",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agent-self-evaluation/SKILL.md",
+          "sha": "4e241380aa8c9b26ea249d7208d78edea9e5f397",
+          "size": 7625,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/high-score-example.md",
+          "upstreamPath": "skills/agent-self-evaluation/examples/high-score-example.md",
+          "sha": "46d045879d7a6dd47ec187b69adb91bff919eba2",
+          "size": 3545,
+          "mode": "100644"
+        },
+        {
+          "path": "examples/low-score-example.md",
+          "upstreamPath": "skills/agent-self-evaluation/examples/low-score-example.md",
+          "sha": "6fff99f678e949cb1c59edbafe0666bd66704ab2",
+          "size": 3702,
+          "mode": "100644"
+        },
+        {
+          "path": "references/evaluation-criteria.md",
+          "upstreamPath": "skills/agent-self-evaluation/references/evaluation-criteria.md",
+          "sha": "fbb3cf90ac2b614f946c8fe9704bf06143ef2641",
+          "size": 5820,
+          "mode": "100644"
+        },
+        {
+          "path": "references/hook-integration.md",
+          "upstreamPath": "skills/agent-self-evaluation/references/hook-integration.md",
+          "sha": "2bb3c3edeead55e6a6996f4c693244b61528f089",
+          "size": 2500,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/evaluate.py",
+          "upstreamPath": "skills/agent-self-evaluation/scripts/evaluate.py",
+          "sha": "1cd6fb51eb67c4f852cc789cadc4beb4ff50655f",
+          "size": 15334,
+          "mode": "100755"
+        },
+        {
+          "path": "templates/evaluation-report.md",
+          "upstreamPath": "skills/agent-self-evaluation/templates/evaluation-report.md",
+          "sha": "bbc06d4ba2a2bf48f4a5f6c789701f53a225a8f2",
+          "size": 3485,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "agentic-engineering",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/agentic-engineering",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/agentic-engineering/SKILL.md",
+          "sha": "263e7fc2eb35c3ecdd65254ea6e4be7466fb9903",
+          "size": 5527,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ai-regression-testing",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/ai-regression-testing",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ai-regression-testing/SKILL.md",
+          "sha": "e8dac65b1792ead1289090e3db0326ec00c26fbf",
+          "size": 11659,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "architecture-decision-records",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/architecture-decision-records",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/architecture-decision-records/SKILL.md",
+          "sha": "84f2dd608b4589f7e74e876927ddce866e12a3d1",
+          "size": 7182,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "benchmark-methodology",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/benchmark-methodology",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/benchmark-methodology/SKILL.md",
+          "sha": "18722edceb629773fb88ee6c0888dfe1a52950d5",
+          "size": 9942,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "browser-qa",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/browser-qa",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/browser-qa/SKILL.md",
+          "sha": "f6358d6ac8b43edb7cb894481de56c53e19b3cf2",
+          "size": 4104,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "change-impact",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/change-impact",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/change-impact/SKILL.md",
+          "sha": "b220205a5cb783df3acd5bddba46624ada473637",
+          "size": 6216,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "coding-standards",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/coding-standards",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/coding-standards/SKILL.md",
+          "sha": "051cccec47d1191129207aeadaf2a749c0b7c4e4",
+          "size": 12866,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-skills",
       "repository": "https://github.com/vercel-labs/skills",
       "ref": "92a9a34ac3bf88e695e468b90c7bf32f163d32c8",
