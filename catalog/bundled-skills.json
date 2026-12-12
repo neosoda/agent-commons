@@ -1236,6 +1236,78 @@
       ]
     },
     {
+      "id": "python-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/python-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/python-patterns/SKILL.md",
+          "sha": "ced3d588d816fb6880dfef4d67f30cab9d1b82df",
+          "size": 16914,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "react-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/react-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/react-patterns/SKILL.md",
+          "sha": "66acd2a6c84eb0bbcf72eaeb43ba4be37e8dddff",
+          "size": 11466,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "repo-scan",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/repo-scan",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/repo-scan/SKILL.md",
+          "sha": "c2f40eee7ae20da55f5b9e60b658d0574e5cf18d",
+          "size": 7242,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "scroll-world",
       "repository": "https://github.com/neosoda/agent-commons",
       "ref": "b4a04b3250e59843cffdc677b9cee888c3e9288b",
@@ -1283,6 +1355,126 @@
           "upstreamPath": "skills/scroll-world/references/sources.md",
           "sha": "eff2fa41799c7836051ec27c5c8b38a9bf08f233",
           "size": 835,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "skill-host-compat",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/skill-host-compat",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/skill-host-compat/SKILL.md",
+          "sha": "220e8b3117056b3924ed1c9c11e28b5de09f9293",
+          "size": 3788,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "skill-scout",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/skill-scout",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/skill-scout/SKILL.md",
+          "sha": "8a55c548ccd47e4f5adf738cf5becf0b8b9ad9e7",
+          "size": 4486,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "tdd-workflow",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/tdd-workflow",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/tdd-workflow/SKILL.md",
+          "sha": "be54868e89477e418105f0d63187b0d5973d5338",
+          "size": 22502,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "team-agent-orchestration",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/team-agent-orchestration",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/team-agent-orchestration/SKILL.md",
+          "sha": "7f4d75b6f521c946123fca98682a8f6be840014e",
+          "size": 4897,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "team-builder",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/team-builder",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/team-builder/SKILL.md",
+          "sha": "2de7d028b6af3e67fb88ab54b631b10fb3e779a8",
+          "size": 7478,
           "mode": "100644"
         }
       ]
