@@ -1612,6 +1612,149 @@
       ]
     },
     {
+      "id": "brand",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/brand",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/brand/SKILL.md",
+          "sha": "3eddf309084e6c4493fa19a6b31e755703ba5e86",
+          "size": 3926,
+          "mode": "100644"
+        },
+        {
+          "path": "references/approval-checklist.md",
+          "upstreamPath": ".claude/skills/brand/references/approval-checklist.md",
+          "sha": "0ce4bb69d7c14116f86fa37b53b1427efe78d9b7",
+          "size": 4224,
+          "mode": "100644"
+        },
+        {
+          "path": "references/asset-organization.md",
+          "upstreamPath": ".claude/skills/brand/references/asset-organization.md",
+          "sha": "5c69677e16b9abeb90f52c03d9ba59d83c4e0574",
+          "size": 5110,
+          "mode": "100644"
+        },
+        {
+          "path": "references/brand-guideline-template.md",
+          "upstreamPath": ".claude/skills/brand/references/brand-guideline-template.md",
+          "sha": "63c481efb19a1f4186118ad4a0bee2f596f4e2fe",
+          "size": 3572,
+          "mode": "100644"
+        },
+        {
+          "path": "references/color-palette-management.md",
+          "upstreamPath": ".claude/skills/brand/references/color-palette-management.md",
+          "sha": "042e29c5a4b926692cd2bfa33fe993e1135165ee",
+          "size": 4254,
+          "mode": "100644"
+        },
+        {
+          "path": "references/consistency-checklist.md",
+          "upstreamPath": ".claude/skills/brand/references/consistency-checklist.md",
+          "sha": "918f3ed9239aaa7ba52567a8c888fad1644db267",
+          "size": 1926,
+          "mode": "100644"
+        },
+        {
+          "path": "references/logo-usage-rules.md",
+          "upstreamPath": ".claude/skills/brand/references/logo-usage-rules.md",
+          "sha": "64d84cb984621e964d3a612168c4e24154df7e2b",
+          "size": 5464,
+          "mode": "100644"
+        },
+        {
+          "path": "references/messaging-framework.md",
+          "upstreamPath": ".claude/skills/brand/references/messaging-framework.md",
+          "sha": "983e8431ccd58bcf132ef5990c6ac7f4f187b5f7",
+          "size": 1763,
+          "mode": "100644"
+        },
+        {
+          "path": "references/typography-specifications.md",
+          "upstreamPath": ".claude/skills/brand/references/typography-specifications.md",
+          "sha": "0e7b620bd97d55ddaed52c6963f25568ee0bb670",
+          "size": 5042,
+          "mode": "100644"
+        },
+        {
+          "path": "references/update.md",
+          "upstreamPath": ".claude/skills/brand/references/update.md",
+          "sha": "23d3978e6a08353f30006a97eb1f45eade688d6b",
+          "size": 3842,
+          "mode": "100644"
+        },
+        {
+          "path": "references/visual-identity.md",
+          "upstreamPath": ".claude/skills/brand/references/visual-identity.md",
+          "sha": "93f4ed1ccffd0a666ec60570e7e406600e5e5672",
+          "size": 1884,
+          "mode": "100644"
+        },
+        {
+          "path": "references/voice-framework.md",
+          "upstreamPath": ".claude/skills/brand/references/voice-framework.md",
+          "sha": "cdc26ab51f444723d9b1de0b651e17416b3a2ae8",
+          "size": 1997,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/extract-colors.cjs",
+          "upstreamPath": ".claude/skills/brand/scripts/extract-colors.cjs",
+          "sha": "73aa6d4cb3cb235dfece6c98954dee46d87ae01d",
+          "size": 9182,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/inject-brand-context.cjs",
+          "upstreamPath": ".claude/skills/brand/scripts/inject-brand-context.cjs",
+          "sha": "04073071934d7426ef18757a17f47de00bfea2b0",
+          "size": 9677,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/sync-brand-to-tokens.cjs",
+          "upstreamPath": ".claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
+          "sha": "c44b466afa4d6f14dfbcca793516811465d46eeb",
+          "size": 15233,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_sync_brand_to_tokens.py",
+          "upstreamPath": ".claude/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+          "sha": "3d97d1adc580a1105f4387fd92269ebf2b8c877a",
+          "size": 14370,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/validate-asset.cjs",
+          "upstreamPath": ".claude/skills/brand/scripts/validate-asset.cjs",
+          "sha": "1bd4c929f98c89ee4dfe10d90505c2b7a359d8c7",
+          "size": 10173,
+          "mode": "100755"
+        },
+        {
+          "path": "templates/brand-guidelines-starter.md",
+          "upstreamPath": ".claude/skills/brand/templates/brand-guidelines-starter.md",
+          "sha": "eb98dd0a525e3e82e897ec8ce4605d3c526ec30e",
+          "size": 6638,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "break-ui",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -2739,6 +2882,289 @@
       ]
     },
     {
+      "id": "design",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/design",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/design/SKILL.md",
+          "sha": "0dda90057cd5aa19b127c51ac1227fbf8a1465c2",
+          "size": 14196,
+          "mode": "100644"
+        },
+        {
+          "path": "data/cip/deliverables.csv",
+          "upstreamPath": ".claude/skills/design/data/cip/deliverables.csv",
+          "sha": "bf139ee1dfe28755428104a3821ef75686f7ad0c",
+          "size": 13385,
+          "mode": "100644"
+        },
+        {
+          "path": "data/cip/industries.csv",
+          "upstreamPath": ".claude/skills/design/data/cip/industries.csv",
+          "sha": "ecb02b3f5bad70df2ea443d24f2b9d65e1f0a7a5",
+          "size": 4935,
+          "mode": "100644"
+        },
+        {
+          "path": "data/cip/mockup-contexts.csv",
+          "upstreamPath": ".claude/skills/design/data/cip/mockup-contexts.csv",
+          "sha": "a1592c2a3543aeb8456b925fba2446c44bc55b1a",
+          "size": 5205,
+          "mode": "100644"
+        },
+        {
+          "path": "data/cip/styles.csv",
+          "upstreamPath": ".claude/skills/design/data/cip/styles.csv",
+          "sha": "7ba7ee875ca88368f8ee5188be856b7b5da26cac",
+          "size": 5967,
+          "mode": "100644"
+        },
+        {
+          "path": "data/icon/styles.csv",
+          "upstreamPath": ".claude/skills/design/data/icon/styles.csv",
+          "sha": "dad8bb1e649145fabe3923db8ad376887696a9da",
+          "size": 2250,
+          "mode": "100644"
+        },
+        {
+          "path": "data/logo/colors.csv",
+          "upstreamPath": ".claude/skills/design/data/logo/colors.csv",
+          "sha": "e049e2397aef251430a900dc968258fc3050da32",
+          "size": 10674,
+          "mode": "100644"
+        },
+        {
+          "path": "data/logo/industries.csv",
+          "upstreamPath": ".claude/skills/design/data/logo/industries.csv",
+          "sha": "2c259dee0e7aa80a8d4f2c1a4f654b6233064fab",
+          "size": 13274,
+          "mode": "100644"
+        },
+        {
+          "path": "data/logo/styles.csv",
+          "upstreamPath": ".claude/skills/design/data/logo/styles.csv",
+          "sha": "a691812dec65dc08cd421a0cd9e6030aba2b8462",
+          "size": 13678,
+          "mode": "100644"
+        },
+        {
+          "path": "references/banner-sizes-and-styles.md",
+          "upstreamPath": ".claude/skills/design/references/banner-sizes-and-styles.md",
+          "sha": "f72727be2e44ea042195730a7ae04f1371418817",
+          "size": 4993,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cip-deliverable-guide.md",
+          "upstreamPath": ".claude/skills/design/references/cip-deliverable-guide.md",
+          "sha": "4c9524e17fdd707b7a60bbee8269082403e8a955",
+          "size": 1735,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cip-design.md",
+          "upstreamPath": ".claude/skills/design/references/cip-design.md",
+          "sha": "877ae712a89bf46880c57938499053997449c0f7",
+          "size": 4385,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cip-prompt-engineering.md",
+          "upstreamPath": ".claude/skills/design/references/cip-prompt-engineering.md",
+          "sha": "57bb178547e90bd5dd7bdfa2b357b681a38067ba",
+          "size": 2493,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cip-style-guide.md",
+          "upstreamPath": ".claude/skills/design/references/cip-style-guide.md",
+          "sha": "76328be91ce6ac3cde23e220372a61e3614bdab2",
+          "size": 2357,
+          "mode": "100644"
+        },
+        {
+          "path": "references/design-routing.md",
+          "upstreamPath": ".claude/skills/design/references/design-routing.md",
+          "sha": "4d745bd267994d1500aa9ffe12577cf3350cc94b",
+          "size": 5778,
+          "mode": "100644"
+        },
+        {
+          "path": "references/icon-design.md",
+          "upstreamPath": ".claude/skills/design/references/icon-design.md",
+          "sha": "961cdacc20391d0ed43f29b0a34312596dbae4ad",
+          "size": 4151,
+          "mode": "100644"
+        },
+        {
+          "path": "references/logo-color-psychology.md",
+          "upstreamPath": ".claude/skills/design/references/logo-color-psychology.md",
+          "sha": "6ce29fb7b8148fd1a1db4d9e922823a40740ee56",
+          "size": 3341,
+          "mode": "100644"
+        },
+        {
+          "path": "references/logo-design.md",
+          "upstreamPath": ".claude/skills/design/references/logo-design.md",
+          "sha": "7b83120e510ec665ed6cd8a5b3758a983e7eb2dc",
+          "size": 4253,
+          "mode": "100644"
+        },
+        {
+          "path": "references/logo-prompt-engineering.md",
+          "upstreamPath": ".claude/skills/design/references/logo-prompt-engineering.md",
+          "sha": "c91db39db3ea2fb6db0cd82b5a163ec5c5ec52e2",
+          "size": 4314,
+          "mode": "100644"
+        },
+        {
+          "path": "references/logo-style-guide.md",
+          "upstreamPath": ".claude/skills/design/references/logo-style-guide.md",
+          "sha": "1db8aa1c278709b1f0b4855eed104d9574f50e90",
+          "size": 3435,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides-copywriting-formulas.md",
+          "upstreamPath": ".claude/skills/design/references/slides-copywriting-formulas.md",
+          "sha": "87352fc24996bbc268835d03e95a98a0ec9edcab",
+          "size": 2580,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides-create.md",
+          "upstreamPath": ".claude/skills/design/references/slides-create.md",
+          "sha": "55b79a1349fb4c8b4e8f3a87dcfade9b08955290",
+          "size": 153,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides-html-template.md",
+          "upstreamPath": ".claude/skills/design/references/slides-html-template.md",
+          "sha": "8b5a178f6c28c3bacc4f411c587c1495a48c778c",
+          "size": 9004,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides-layout-patterns.md",
+          "upstreamPath": ".claude/skills/design/references/slides-layout-patterns.md",
+          "sha": "0949ab0fa240b5ffb5ff823be521a647977c2614",
+          "size": 3667,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides-strategies.md",
+          "upstreamPath": ".claude/skills/design/references/slides-strategies.md",
+          "sha": "eae5b131f596490f4bdef4aedaa80b4194eef95c",
+          "size": 2691,
+          "mode": "100644"
+        },
+        {
+          "path": "references/slides.md",
+          "upstreamPath": ".claude/skills/design/references/slides.md",
+          "sha": "748577ddb3183189d0e22faba0ada84ba651b8ce",
+          "size": 1742,
+          "mode": "100644"
+        },
+        {
+          "path": "references/social-photos-design.md",
+          "upstreamPath": ".claude/skills/design/references/social-photos-design.md",
+          "sha": "1dc1fdc533c16b1ef2adb13e167977e685b7d1a4",
+          "size": 11294,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/cip/core.py",
+          "upstreamPath": ".claude/skills/design/scripts/cip/core.py",
+          "sha": "5e6b7a902ceabbc2f7a9ef425923774c9435f9da",
+          "size": 8062,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/cip/generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/cip/generate.py",
+          "sha": "394b06de244392b9b13317f2097cbfd0087116d0",
+          "size": 20631,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/cip/render-html.py",
+          "upstreamPath": ".claude/skills/design/scripts/cip/render-html.py",
+          "sha": "34e378261f642ea98303ee4a7718568b78ec8520",
+          "size": 13941,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/cip/search.py",
+          "upstreamPath": ".claude/skills/design/scripts/cip/search.py",
+          "sha": "894f4841979ef66920e5b96b8f41c89c896b8f6a",
+          "size": 4524,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/icon/generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/icon/generate.py",
+          "sha": "375f7896e531be6ad0c5719052f4a5ba50eaf166",
+          "size": 18999,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/logo/core.py",
+          "upstreamPath": ".claude/skills/design/scripts/logo/core.py",
+          "sha": "b3de30c5d7c4afecb1c8a51c52688184530ea300",
+          "size": 6023,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/logo/generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/logo/generate.py",
+          "sha": "3b5773f82d60464a769627ad0ba12670f2771f52",
+          "size": 29116,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/logo/search.py",
+          "upstreamPath": ".claude/skills/design/scripts/logo/search.py",
+          "sha": "e8437537b449cc96b3528703f2c025b7fa6e1d64",
+          "size": 4745,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/logo/tests/test_generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/logo/tests/test_generate.py",
+          "sha": "e0ca6cadab72b3b7339a01b78ddf04f18243d7ec",
+          "size": 16414,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_cip_generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/tests/test_cip_generate.py",
+          "sha": "26e3d3b98a4429dcfef0be39f898ac023b652048",
+          "size": 4996,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_icon_generate.py",
+          "upstreamPath": ".claude/skills/design/scripts/tests/test_icon_generate.py",
+          "sha": "7fb777ab85bec2493dcb93d067fa79318a8c5720",
+          "size": 7024,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "design-is",
       "repository": "https://github.com/thedotmack/claude-mem",
       "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
@@ -2758,6 +3184,212 @@
           "upstreamPath": "plugin/skills/design-is/SKILL.md",
           "sha": "0a40756c4011d790a4a2af444e99d71604eb5e0e",
           "size": 18817,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "design-system",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/design-system",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/design-system/SKILL.md",
+          "sha": "804e553325fedc49dd7e75c30c6cffeebaa6650b",
+          "size": 7458,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-backgrounds.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-backgrounds.csv",
+          "sha": "1150484c42bfc5fd23bcbe2611f384c6e7cc1806",
+          "size": 1038,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-charts.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-charts.csv",
+          "sha": "373648eca29297d14f3a5f454cb6e4e58becfc25",
+          "size": 8631,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-color-logic.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-color-logic.csv",
+          "sha": "d9481d6a233ca3b83eb056014b99516917448a5d",
+          "size": 877,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-copy.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-copy.csv",
+          "sha": "ed448c056d8b9c6b19f8e5c86e2c7366fc80ef5f",
+          "size": 6427,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-layout-logic.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-layout-logic.csv",
+          "sha": "a673bec60549ef6dd1b52a61452ee9e763e38a21",
+          "size": 981,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-layouts.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-layouts.csv",
+          "sha": "708be11b6a147b4acf35bfc18e68ef39f0cc1153",
+          "size": 8760,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-strategies.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-strategies.csv",
+          "sha": "1aa276028569841312becbea790cb9ba1d768455",
+          "size": 8232,
+          "mode": "100644"
+        },
+        {
+          "path": "data/slide-typography.csv",
+          "upstreamPath": ".claude/skills/design-system/data/slide-typography.csv",
+          "sha": "204243ce59a89fe35d8faf68efd2ba1dad06f3c5",
+          "size": 735,
+          "mode": "100644"
+        },
+        {
+          "path": "references/component-specs.md",
+          "upstreamPath": ".claude/skills/design-system/references/component-specs.md",
+          "sha": "cc7821b33a86faa8200b9defb1c522401aa21cf9",
+          "size": 6914,
+          "mode": "100644"
+        },
+        {
+          "path": "references/component-tokens.md",
+          "upstreamPath": ".claude/skills/design-system/references/component-tokens.md",
+          "sha": "912ab9da54b19c9ce631bacec8d17e96245f9dea",
+          "size": 4986,
+          "mode": "100644"
+        },
+        {
+          "path": "references/primitive-tokens.md",
+          "upstreamPath": ".claude/skills/design-system/references/primitive-tokens.md",
+          "sha": "eb251a278ffa9769af03fb0e32dd0b25e1fb9088",
+          "size": 4562,
+          "mode": "100644"
+        },
+        {
+          "path": "references/semantic-tokens.md",
+          "upstreamPath": ".claude/skills/design-system/references/semantic-tokens.md",
+          "sha": "b441010e5a45bfc7bd61fdbb11b49651e44f3792",
+          "size": 4245,
+          "mode": "100644"
+        },
+        {
+          "path": "references/states-and-variants.md",
+          "upstreamPath": ".claude/skills/design-system/references/states-and-variants.md",
+          "sha": "64b808a6aaf202c66527e3787d476bb84dc91f28",
+          "size": 4771,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tailwind-integration.md",
+          "upstreamPath": ".claude/skills/design-system/references/tailwind-integration.md",
+          "sha": "c632788c9aafa347406b487ac2f18f734094aac8",
+          "size": 5633,
+          "mode": "100644"
+        },
+        {
+          "path": "references/token-architecture.md",
+          "upstreamPath": ".claude/skills/design-system/references/token-architecture.md",
+          "sha": "e13ed2bba5a9c6eb78d2e96b9ee888e8c3115dbf",
+          "size": 5365,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/embed-tokens.cjs",
+          "upstreamPath": ".claude/skills/design-system/scripts/embed-tokens.cjs",
+          "sha": "e677f0cd768f0a87fbaef48a485a0f66a9a763d7",
+          "size": 2726,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/fetch-background.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/fetch-background.py",
+          "sha": "08a997079c685325c042ea5cb3dc1859fd612a2d",
+          "size": 13116,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/generate-slide.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/generate-slide.py",
+          "sha": "2de390d905d4dc2d22a43b7a16d3f208d221161d",
+          "size": 28595,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/generate-tokens.cjs",
+          "upstreamPath": ".claude/skills/design-system/scripts/generate-tokens.cjs",
+          "sha": "73cc7d7ae98a3d053d618a1ae1756a025510b407",
+          "size": 4968,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/html-token-validator.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/html-token-validator.py",
+          "sha": "2b9c5d08fab6f1522f451ad263713822af19cd83",
+          "size": 13187,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/search-slides.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/search-slides.py",
+          "sha": "fc9ce74b8f991ab8cc0943ec0b44001bc5b263a4",
+          "size": 9674,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/slide-token-validator.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/slide-token-validator.py",
+          "sha": "22548614b86ee9415c8d258aac1bc7b9bd2d59f9",
+          "size": 973,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/slide_search_core.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/slide_search_core.py",
+          "sha": "0c98e85baad80db673f2b74317a40a3cb5fd47b8",
+          "size": 14756,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/tests/test_validate_tokens.py",
+          "upstreamPath": ".claude/skills/design-system/scripts/tests/test_validate_tokens.py",
+          "sha": "675424675459e93c1a8c845c50c6e766d5e8537e",
+          "size": 1895,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/validate-tokens.cjs",
+          "upstreamPath": ".claude/skills/design-system/scripts/validate-tokens.cjs",
+          "sha": "9839ed2486c0dee8671140fc1e4ff24eb1c3e62a",
+          "size": 5942,
+          "mode": "100644"
+        },
+        {
+          "path": "templates/design-tokens-starter.json",
+          "upstreamPath": ".claude/skills/design-system/templates/design-tokens-starter.json",
+          "sha": "0c775e87ec1f5ec2ba863cdb764f95328c411aac",
+          "size": 7184,
           "mode": "100644"
         }
       ]
@@ -14245,6 +14877,667 @@
       ]
     },
     {
+      "id": "saas-product-demo-video",
+      "repository": "https://github.com/noamdorr/saas-product-demo-video",
+      "ref": "c93c00ff44a65eea25ac1bb773a4565c68893ff9",
+      "path": "skills/saas-product-demo-video",
+      "licenseEvidence": "https://github.com/noamdorr/saas-product-demo-video/blob/c93c00ff44a65eea25ac1bb773a4565c68893ff9/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "276d3278df4215972101f63042c2e4ab0918f54a",
+          "size": 1066,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/saas-product-demo-video/SKILL.md",
+          "sha": "16ab7284aa6d7a56283f9308fdcb21538692f9b8",
+          "size": 20692,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/BRollLayer.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/BRollLayer.tsx",
+          "sha": "d7199fabbe0d3c7bb344c94b1fd14e77acf97ae1",
+          "size": 2663,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/Counter.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/Counter.tsx",
+          "sha": "60f4d94fc4b9d4608aae9eac53454e653841a074",
+          "size": 2207,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/DebugClickTargets.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/DebugClickTargets.tsx",
+          "sha": "d8b43a19289c6a3022cd92709854c70ecd7fdd8d",
+          "size": 1416,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/FloatingElements.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/FloatingElements.tsx",
+          "sha": "b7fdc51da3ce5f26c64b03846e21cf04a3fb73c0",
+          "size": 2036,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/IceCrack.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/IceCrack.tsx",
+          "sha": "3348345422648bbfe46fd50e190a949bf3df03b3",
+          "size": 3587,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/Marker.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/Marker.tsx",
+          "sha": "f1fe27e76bf2bfd302651ba8b22b513c4172b956",
+          "size": 1749,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/MasterVertical.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/MasterVertical.tsx",
+          "sha": "0d179ae17a0f22904d9dd723afd76e02a2d3d4aa",
+          "size": 2322,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/SchematicApiPanel.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/SchematicApiPanel.tsx",
+          "sha": "402207b6403422751ee389d366f052f963e2b0fe",
+          "size": 2364,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/SchematicEmailComposer.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/SchematicEmailComposer.tsx",
+          "sha": "21346f139d71299792735ccab7e98eb710437466",
+          "size": 3429,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/SchematicProfileCard.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/SchematicProfileCard.tsx",
+          "sha": "bd33c660633f625fddc000462a20d0f7a92b0833",
+          "size": 5245,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/Sfx.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/Sfx.tsx",
+          "sha": "14537308138c4ac1fda13ac3dbcaa4237107213b",
+          "size": 2392,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/Stage.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/Stage.tsx",
+          "sha": "65a2e493f2786cf19bf57be43344144416b452c4",
+          "size": 13715,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/TestBed.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/TestBed.tsx",
+          "sha": "665e9e24abae8f7d22fe48a48590355bdfcc92af",
+          "size": 2628,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/components/Title.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/components/Title.tsx",
+          "sha": "3975f119ff4804f83e8d3561fefc56306f2aa131",
+          "size": 6285,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/prompt-templates/asset-intake-questionnaire.md",
+          "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/asset-intake-questionnaire.md",
+          "sha": "670e7cda9506f5f5da5137b5b62dc8d3f7d3200d",
+          "size": 4389,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/prompt-templates/brief.md",
+          "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/brief.md",
+          "sha": "f1c3883fa4a76ce291bd53bbb8aed281cb415905",
+          "size": 2862,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/prompt-templates/checkpoint.html",
+          "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/checkpoint.html",
+          "sha": "eebc1d93daea95a36c4caab1aed808c4ed21bf42",
+          "size": 2576,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/prompt-templates/handoff.md",
+          "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/handoff.md",
+          "sha": "2d66af0cb0f75625ac865d475faf78e397f41232",
+          "size": 4118,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/prompt-templates/scene-brief.md",
+          "upstreamPath": "skills/saas-product-demo-video/assets/prompt-templates/scene-brief.md",
+          "sha": "122b394304206f7274e37701ca8a595106bcb21d",
+          "size": 6435,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/.gitignore",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/.gitignore",
+          "sha": "ef0961bde7b8be50f8bfb0940c57838fdb54fe07",
+          "size": 45,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/beats.json",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/beats.json",
+          "sha": "65687001b866325aaafbe533edffb39672a2a3c5",
+          "size": 1272,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/package.json",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/package.json",
+          "sha": "0b5ec3f4c390f188f6593c6e9b8f550a6b269116",
+          "size": 768,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/remotion.config.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/remotion.config.ts",
+          "sha": "736d01eff7557c8a47f1cd4d29ebc412e49fdc10",
+          "size": 498,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/Master.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/Master.tsx",
+          "sha": "83ee581547be90c535345a9a891ec7e8563f7bf4",
+          "size": 2762,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/Root.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/Root.tsx",
+          "sha": "d0cc03b90e837f3aceaf55d0a928566377fe8795",
+          "size": 3148,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/SubClock.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/SubClock.tsx",
+          "sha": "33e0170f77d8aef38c15877307dd9509261733a7",
+          "size": 1613,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/Cursor.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/Cursor.tsx",
+          "sha": "26ad216e4c09c97f79b7d2f943924fc0ac1ad02b",
+          "size": 6026,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/MaskReveal.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/MaskReveal.tsx",
+          "sha": "d6f761aeb66ae6e619e5652f85a07cc970b67c5f",
+          "size": 2538,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/PopIn.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/PopIn.tsx",
+          "sha": "584d7f772f156eff278d48c8a7f685d4c1331819",
+          "size": 2853,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/Sfx.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/Sfx.tsx",
+          "sha": "14537308138c4ac1fda13ac3dbcaa4237107213b",
+          "size": 2392,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/TypedText.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/TypedText.tsx",
+          "sha": "6598a6fd0b6181d62fdd331b54d423910bee5440",
+          "size": 4547,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/components/ZoomPunch.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/components/ZoomPunch.tsx",
+          "sha": "b02f545594ad08127f9709b24622801d6a322f4e",
+          "size": 1950,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/easings.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/easings.ts",
+          "sha": "43ed49175aadb39c1f1663cd71417c69adaca685",
+          "size": 1554,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/index.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/index.ts",
+          "sha": "f31c790edb3e2f1611a701c7637cc396353d1ff7",
+          "size": 109,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/scene-frames.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/scene-frames.ts",
+          "sha": "092ce728be75c8f9979b9ee24b8af651baf9c648",
+          "size": 2465,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/scenes/ExampleScene.tsx",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/scenes/ExampleScene.tsx",
+          "sha": "a69a6aadcda31979b12027ec2c5636175335bbdd",
+          "size": 4101,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/theme.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/theme.ts",
+          "sha": "849a90c43e3f7cae06fe8a83ae782035dc52c762",
+          "size": 1970,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/src/timing.ts",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/src/timing.ts",
+          "sha": "3bcbb728ac61f24a64949de2d70ea050314d0d13",
+          "size": 5193,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/dump-timing.mjs",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/dump-timing.mjs",
+          "sha": "39d6c3cbaeb87598d7c8495a44bb3ad870e65df2",
+          "size": 7495,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/jerk.py",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/jerk.py",
+          "sha": "b0844bfe6776f53e06caad3a972502bd2c9eaa24",
+          "size": 5534,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/blend.py",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/blend.py",
+          "sha": "dc0ff6f7474fb6640d2176415b2d662a36cbf843",
+          "size": 2854,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/encode.sh",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/encode.sh",
+          "sha": "08dc99f6028edecdd0a3a38696ac891ceb036f7d",
+          "size": 2249,
+          "mode": "100755"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/join.sh",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/join.sh",
+          "sha": "09dfafeda8a9d259055b46596ada6641001cb8e0",
+          "size": 2777,
+          "mode": "100755"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/plan.py",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/plan.py",
+          "sha": "72627c6ae3a7d4a472263b1cd40540ab4e67b851",
+          "size": 2243,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/sample.mjs",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/sample.mjs",
+          "sha": "8572e57e8db7f5d7ea753e93040787da86cfb533",
+          "size": 7749,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/mb/tile.py",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/mb/tile.py",
+          "sha": "77e7445792339352d7021f91d46ec12055e001e0",
+          "size": 1269,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/sheets.py",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/sheets.py",
+          "sha": "7d7b7ae4291d67fb8ebe3357be2e60a633770d93",
+          "size": 4963,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tools/stills.mjs",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tools/stills.mjs",
+          "sha": "8140c62f37ad4e55c47edcab25556d8696f938b3",
+          "size": 5449,
+          "mode": "100644"
+        },
+        {
+          "path": "assets/scaffold/tsconfig.json",
+          "upstreamPath": "skills/saas-product-demo-video/assets/scaffold/tsconfig.json",
+          "sha": "4f1ad3364d86bb818d9e73e788b747227b97b33b",
+          "size": 427,
+          "mode": "100644"
+        },
+        {
+          "path": "references/3d-world.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/3d-world.md",
+          "sha": "01ec28bb0c931cfbfcf8aac6d6f1b804d28ea941",
+          "size": 10222,
+          "mode": "100644"
+        },
+        {
+          "path": "references/animation-patterns.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/animation-patterns.md",
+          "sha": "6b33b93cf0cfe69f651b76baa5a28d73cc6b7221",
+          "size": 51350,
+          "mode": "100644"
+        },
+        {
+          "path": "references/asset-intake.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/asset-intake.md",
+          "sha": "9925545538bf58f2d88b89e899900bb41ac56fc4",
+          "size": 9417,
+          "mode": "100644"
+        },
+        {
+          "path": "references/b-roll-integration.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/b-roll-integration.md",
+          "sha": "769485fa7b9a6388b2b2f9ac03671a57b71f8211",
+          "size": 8015,
+          "mode": "100644"
+        },
+        {
+          "path": "references/beat-sync.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/beat-sync.md",
+          "sha": "3f84410c7cf837fa18d76675d21982c00d4bd90a",
+          "size": 27331,
+          "mode": "100644"
+        },
+        {
+          "path": "references/click-positioning.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/click-positioning.md",
+          "sha": "4cefb36075e3a4a74518addd2a6e68a9a0060676",
+          "size": 6288,
+          "mode": "100644"
+        },
+        {
+          "path": "references/creative-direction.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/creative-direction.md",
+          "sha": "05858dab29cc6d315b5f2e378e71c96cbe2251cb",
+          "size": 9923,
+          "mode": "100644"
+        },
+        {
+          "path": "references/cursor-math.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/cursor-math.md",
+          "sha": "716a90dd51b4714858bc2219dac17d7e2d905797",
+          "size": 9169,
+          "mode": "100644"
+        },
+        {
+          "path": "references/delegation.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/delegation.md",
+          "sha": "f180c9b8336d35ecd5747e9140c26f43c7620d68",
+          "size": 7272,
+          "mode": "100644"
+        },
+        {
+          "path": "references/gotchas.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/gotchas.md",
+          "sha": "ebf2785f8ef9779dc6fc036043171f89e195cd4c",
+          "size": 60903,
+          "mode": "100644"
+        },
+        {
+          "path": "references/iteration-playbook.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/iteration-playbook.md",
+          "sha": "e37f53c27fe5cdc18fc6d203eac84291e52278ca",
+          "size": 25951,
+          "mode": "100644"
+        },
+        {
+          "path": "references/motion-language.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/motion-language.md",
+          "sha": "6ff5cffb47fb1637c9d81a620941c198854fb71a",
+          "size": 5011,
+          "mode": "100644"
+        },
+        {
+          "path": "references/music-sourcing.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/music-sourcing.md",
+          "sha": "8ee3a289f0103adf763a73bf5dca1d54a6307d19",
+          "size": 3753,
+          "mode": "100644"
+        },
+        {
+          "path": "references/product-ui-from-site.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/product-ui-from-site.md",
+          "sha": "39296972a967c4dc2bbaf391ed509080bb11d203",
+          "size": 7475,
+          "mode": "100644"
+        },
+        {
+          "path": "references/project-scaffold.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/project-scaffold.md",
+          "sha": "daec6a45be4947ebf6e8e07416b1b8f1846d57b9",
+          "size": 9948,
+          "mode": "100644"
+        },
+        {
+          "path": "references/reference-atlas.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/reference-atlas.md",
+          "sha": "5a25534d8ca80e7b6f971efcc9ff8c45a07c0e11",
+          "size": 7980,
+          "mode": "100644"
+        },
+        {
+          "path": "references/reference-video-vibe.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/reference-video-vibe.md",
+          "sha": "b24b3cd7ca5e7635960acaf6bb877c1c558f33f8",
+          "size": 10573,
+          "mode": "100644"
+        },
+        {
+          "path": "references/render-export.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/render-export.md",
+          "sha": "20fa4dcd69d20bb92f89b78e2350602b57785ccb",
+          "size": 17791,
+          "mode": "100644"
+        },
+        {
+          "path": "references/schematic-ui-fidelity.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/schematic-ui-fidelity.md",
+          "sha": "712906587c0c6e8a291fcf53ae9b918ec16ffc5e",
+          "size": 11987,
+          "mode": "100644"
+        },
+        {
+          "path": "references/script-development.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/script-development.md",
+          "sha": "d534ffa7472af832a19cadaff5b0a91a950e4d89",
+          "size": 10475,
+          "mode": "100644"
+        },
+        {
+          "path": "references/self-check.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/self-check.md",
+          "sha": "687edaf014ca0f4ef4113d3ae0b7c0544cf80abf",
+          "size": 12128,
+          "mode": "100644"
+        },
+        {
+          "path": "references/setup.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/setup.md",
+          "sha": "c0f0dcd7ce9db4d72fcce35190a7fde00b576638",
+          "size": 3842,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shot-design.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/shot-design.md",
+          "sha": "fab5ccc627c8bb23cdb9f6d97045fe17b1e630c2",
+          "size": 4495,
+          "mode": "100644"
+        },
+        {
+          "path": "references/sound-effects.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/sound-effects.md",
+          "sha": "9961d08a323fa87c6cccb4a5ac51f290bf693f84",
+          "size": 10185,
+          "mode": "100644"
+        },
+        {
+          "path": "references/taste-review.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/taste-review.md",
+          "sha": "016e3397313a962b1abef5ccb0d1856b8385adcc",
+          "size": 3909,
+          "mode": "100644"
+        },
+        {
+          "path": "references/vertical-port.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/vertical-port.md",
+          "sha": "213d7bc615796e46aa5defff224baa48f5ad4a75",
+          "size": 8574,
+          "mode": "100644"
+        },
+        {
+          "path": "references/workflow.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/workflow.md",
+          "sha": "72bbb80893e9673cfe27adb5bf56d2f37fb193e7",
+          "size": 6466,
+          "mode": "100644"
+        },
+        {
+          "path": "references/writing-style.md",
+          "upstreamPath": "skills/saas-product-demo-video/references/writing-style.md",
+          "sha": "d89174d691eb11c96977e86bdc2cef67c2252aad",
+          "size": 8181,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/align-internal-events.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/align-internal-events.py",
+          "sha": "11421284b49a038a14b3f2e7aaf18fac705b00fe",
+          "size": 3837,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/analyze-reference-video.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/analyze-reference-video.sh",
+          "sha": "4dfffb493145bedd1c4e58ddaba25783b7577897",
+          "size": 3882,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/check-contrast.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/check-contrast.py",
+          "sha": "cc6a044d8403b3eac565e2cc8b273b85d2a44dc2",
+          "size": 3117,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/check-copy.mjs",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/check-copy.mjs",
+          "sha": "45f56b62ba61866e610a51acb0aaeb1305ee3241",
+          "size": 7685,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/check-sfx.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/check-sfx.py",
+          "sha": "f4074110fdd39c6ee5467187d903088651744329",
+          "size": 5917,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/check-typing-budget.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/check-typing-budget.py",
+          "sha": "9b5b928fcf4ec3493c4564fb567c24be0c2fac09",
+          "size": 3255,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/detect-beats.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/detect-beats.py",
+          "sha": "de77ce561ec3bfb66e1446e16797ab77b27356eb",
+          "size": 19589,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/make-sfx.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/make-sfx.sh",
+          "sha": "2bf608d28975b88a10eb793937e5846f9a99e0ee",
+          "size": 2634,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/measure-lead.py",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/measure-lead.py",
+          "sha": "569bbfa327c6e6d55de939c9d51c98cf9171136d",
+          "size": 3012,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/reference-video-prompt.md",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/reference-video-prompt.md",
+          "sha": "9ac19cc9231cb22b58302b4d1ae51c6caedb880f",
+          "size": 2641,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/render-stills.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/render-stills.sh",
+          "sha": "3e387316265e66ea553799abaeb575165a003646",
+          "size": 2700,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/sample-reference-frames.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/sample-reference-frames.sh",
+          "sha": "f8ef5db9a466ff898737dd1ee68b6e965329c696",
+          "size": 8665,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/side-by-side.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/side-by-side.sh",
+          "sha": "16939a0deea0906496807c49dd7a047691414ad1",
+          "size": 1553,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/verify-scaffold.sh",
+          "upstreamPath": "skills/saas-product-demo-video/scripts/verify-scaffold.sh",
+          "sha": "affcbcc3e42ed9cd77ad12937da776fce839630d",
+          "size": 3329,
+          "mode": "100755"
+        }
+      ]
+    },
+    {
       "id": "safe-refactor",
       "repository": "https://github.com/JuliusBrussee/caveman",
       "ref": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
@@ -16152,6 +17445,1230 @@
       ]
     },
     {
+      "id": "ui-styling",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/ui-styling",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/.claude/skills/ui-styling/LICENSE.txt",
+      "licensePath": "LICENSE.txt",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstreamPath": ".claude/skills/ui-styling/LICENSE.txt",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "size": 11357,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/ui-styling/SKILL.md",
+          "sha": "b5a9acb9643e10b3629c0b9cac7e616c1080b597",
+          "size": 10945,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/ArsenalSC-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+          "sha": "1dad6ca6de2b041ef35c0f5009239ede4567e1f4",
+          "size": 4373,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/ArsenalSC-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/ArsenalSC-Regular.ttf",
+          "sha": "fe5409b22e6b22a0ce80c65bdbb333d7d96e7a6a",
+          "size": 165848,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BigShoulders-Bold.ttf",
+          "sha": "fc5f8fddee4c9e5810b1ab0e518a69acee3d2c50",
+          "size": 94528,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+          "sha": "b220280e780d0b52a1efb259f44f332cfa9dcab4",
+          "size": 4397,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BigShoulders-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BigShoulders-Regular.ttf",
+          "sha": "de8308ce32f3d6759e491dcdce37f65f538d6ac7",
+          "size": 94396,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Boldonse-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt",
+          "sha": "1890cb1c226f32e581a9ca30cb06e01f2d251168",
+          "size": 4390,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Boldonse-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Boldonse-Regular.ttf",
+          "sha": "43fa30affce39b3649e6e94122fbe17cc5536dd2",
+          "size": 77168,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "sha": "f3b1deda1c594859a1f5197644142f73e2a85868",
+          "size": 90952,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+          "sha": "fc2b2167c3ccc6fa6f41ab38cb5bde9b3b808769",
+          "size": 4403,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "sha": "0674ae3e4fc8c3f7baa53dbb582dd420ea73f224",
+          "size": 90920,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-Bold.ttf",
+          "sha": "58730fb4c7b999b46537d613ab629b8e465251ad",
+          "size": 107352,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-Italic.ttf",
+          "sha": "786a1bd66d38006d94a7cb96db1f93a2f439b08e",
+          "size": 108828,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+          "sha": "f976fdc910257e3de8f4b24475963edb81b6ba46",
+          "size": 4394,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/CrimsonPro-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/CrimsonPro-Regular.ttf",
+          "sha": "f5666b9beb8fb808ee56e78726a5b754e67d1ae7",
+          "size": 106696,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/DMMono-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt",
+          "sha": "5b17f0c628c0a76ceb057e1b44d0112ab9a63ad2",
+          "size": 4392,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/DMMono-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/DMMono-Regular.ttf",
+          "sha": "7efe813da72c7b1c0294cae782e88f262ecb75be",
+          "size": 48852,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/EricaOne-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt",
+          "sha": "490d012017f42bee136a3d3cb0d79ef9c3ba4561",
+          "size": 4410,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/EricaOne-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/EricaOne-Regular.ttf",
+          "sha": "8bd91d11773f5b035a9e6b6d1bab2e59b08051e3",
+          "size": 24872,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/GeistMono-Bold.ttf",
+          "sha": "736ff7c3b1483081322cacc7c64e0995b52d8af6",
+          "size": 78304,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt",
+          "sha": "679a685a2343079632b0dd836fecb7cefbea6f0d",
+          "size": 4388,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/GeistMono-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/GeistMono-Regular.ttf",
+          "sha": "1a30262ab749ea7a56aedd91410d8be3787db548",
+          "size": 78232,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Gloock-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt",
+          "sha": "363acd33d9e37e60b9941229448244b6a2d22461",
+          "size": 4381,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Gloock-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Gloock-Regular.ttf",
+          "sha": "3e58c4e455cc143e9b02d05fdcb054fac62ed7ab",
+          "size": 95156,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Bold.ttf",
+          "sha": "247979caeb26c286a33cfd33234188d370c1c0ff",
+          "size": 136008,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+          "sha": "e423b74780b16934a073769bd147d46479ceb8b2",
+          "size": 4363,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexMono-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Regular.ttf",
+          "sha": "601ae945ebe1a717ac3ab7ed393288975da83b32",
+          "size": 133796,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "sha": "78f6e500de7faaec05bbbc60ccfc81083440b1c8",
+          "size": 161000,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "sha": "369b89d261b2d6d186e46b49a5b1959d9e95b5d4",
+          "size": 169840,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "sha": "a4d859a77f0e52e36bf699cf55469c31a4664c18",
+          "size": 170004,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "sha": "35f454ceac6b101ea3f9bed9f57a68a61519b401",
+          "size": 160380,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-Bold.ttf",
+          "sha": "f602dcef23bb96d8d2f5c74c595ecf400c5ec722",
+          "size": 68084,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "sha": "122b27305b6de88f6946bb171c055bd428124fc3",
+          "size": 70004,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-Italic.ttf",
+          "sha": "4b98fb8dd753453f6e355a6dd1d4f483961c4017",
+          "size": 69900,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+          "sha": "4bb99142f612dfaa0053377934b47e466800b20e",
+          "size": 4403,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSans-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSans-Regular.ttf",
+          "sha": "14c6113cdd3abcfa360f8d27bb42034aa91accc0",
+          "size": 68028,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSerif-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Italic.ttf",
+          "sha": "8fa958d9baf94bdf86c45d5340dc2ba171e2eb2c",
+          "size": 70868,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/InstrumentSerif-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Regular.ttf",
+          "sha": "976303184a522174d92bc8d1a82d7960850a94b0",
+          "size": 69312,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Italiana-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt",
+          "sha": "ba8af215bb486cc7f3f9acfa5df895d5ba2d89ae",
+          "size": 4394,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Italiana-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Italiana-Regular.ttf",
+          "sha": "a9b828c0f308eaf07a172cbf2aae823e0f762210",
+          "size": 27184,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Bold.ttf",
+          "sha": "1926c804b95bcd44835689b0ddf1ac10d0b7a805",
+          "size": 114828,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+          "sha": "5ceee0025da23d2cd5fd14b28569708a8db4db2b",
+          "size": 4399,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/JetBrainsMono-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Regular.ttf",
+          "sha": "436c982ff3209357305892181e61565d1e01d439",
+          "size": 114904,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Jura-Light.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Jura-Light.ttf",
+          "sha": "dffbb3397409ebc91d53f4c4b29b7988c26a49f6",
+          "size": 154308,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Jura-Medium.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Jura-Medium.ttf",
+          "sha": "4bf91a33951b960e4d579eb2e57cce624e4aec0a",
+          "size": 154488,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Jura-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt",
+          "sha": "64ad4c67d29fb44d037a400881c3c7a3d227cacf",
+          "size": 4380,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/LibreBaskerville-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+          "sha": "8c531fa56848a48577f9aa3b3e8051f3682e87f4",
+          "size": 4449,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/LibreBaskerville-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/LibreBaskerville-Regular.ttf",
+          "sha": "c1abc2645f623b8ab8d71724df32746b1aa627aa",
+          "size": 147584,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Lora-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Lora-Bold.ttf",
+          "sha": "edae21eb689cda1c1a7b7b1a69277b3c01112a4c",
+          "size": 133828,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Lora-BoldItalic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Lora-BoldItalic.ttf",
+          "sha": "12dea8c6f5f3af6c7e066b9c6ae5c8b33741e45e",
+          "size": 140332,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Lora-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Lora-Italic.ttf",
+          "sha": "e24b69b26b0e14a48fdbb65fd29db51ce1e95aad",
+          "size": 139328,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Lora-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt",
+          "sha": "4cf1b950d308edaee72401989e45410ea99e76a4",
+          "size": 4423,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Lora-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Lora-Regular.ttf",
+          "sha": "dc751db00dc171fc19737d9da800d7a583bb2c6d",
+          "size": 133888,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/NationalPark-Bold.ttf",
+          "sha": "f4d7c021b6e0edd88bb152d8cee73154efa086c1",
+          "size": 79208,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt",
+          "sha": "f4ec3fba915df6e072b72fed691f1032d440544d",
+          "size": 4399,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/NationalPark-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/NationalPark-Regular.ttf",
+          "sha": "e4cbfbf5eb9569b2f0bcfe2f55ea1625123fc14c",
+          "size": 76424,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "sha": "c81eccdee9a75cebdd400cc39ff5a0bb7bd1eaa3",
+          "size": 4363,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "sha": "b086bced91e7b587e8cbe5d7e13e3363e18bc812",
+          "size": 32020,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Outfit-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Outfit-Bold.ttf",
+          "sha": "f9f2f72afdee8011d61048072576ceee2f95ea60",
+          "size": 55392,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Outfit-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt",
+          "sha": "fd0cb995c0cadfa28394e7f9b88b7e43c783b453",
+          "size": 4389,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Outfit-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Outfit-Regular.ttf",
+          "sha": "3939ab246e0736f7283a571a458db274088ed7b6",
+          "size": 54912,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/PixelifySans-Medium.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/PixelifySans-Medium.ttf",
+          "sha": "95cd372534b533c9cb7ce35b782f0623ecb4de00",
+          "size": 51072,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/PixelifySans-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+          "sha": "b02d1b6767c0cd44a3a3afeddef03778f10e6ad2",
+          "size": 4395,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/PoiretOne-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+          "sha": "607bdad3fd41bf7915b74271cd4c67f3319c00e6",
+          "size": 4366,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/PoiretOne-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/PoiretOne-Regular.ttf",
+          "sha": "b339511b02ea2c25722c8c975e7018e8efcaa217",
+          "size": 45244,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/RedHatMono-Bold.ttf",
+          "sha": "a6e3cf157ad71c0620620c9da48a8c8d0ca26cdf",
+          "size": 34420,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+          "sha": "16cf394bb1bd5100686703ebc4a3772a568e0e6a",
+          "size": 4394,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/RedHatMono-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/RedHatMono-Regular.ttf",
+          "sha": "3bf6a698bbb3ab2caefdd2cd0456fc08b35ecf1d",
+          "size": 34488,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Silkscreen-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+          "sha": "a1fe7d5fbe4182d1071a23f8a8c46b9766eec81c",
+          "size": 4394,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Silkscreen-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Silkscreen-Regular.ttf",
+          "sha": "8abaa7c500d4555073f9e303ec2e5e343d3b8f3f",
+          "size": 31960,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/SmoochSans-Medium.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/SmoochSans-Medium.ttf",
+          "sha": "0af9ead07bc2b95a691a63c72d328595b93183a0",
+          "size": 59704,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/SmoochSans-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+          "sha": "4c2f033ac0e041f61d88d255c4bb02ee28b6f3cb",
+          "size": 4396,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Tektur-Medium.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Tektur-Medium.ttf",
+          "sha": "34fc797195169923bad8e76181d60ae02019fef0",
+          "size": 76248,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Tektur-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt",
+          "sha": "2cad55f1b2d239571560773c92801166cb2be635",
+          "size": 4385,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/Tektur-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/Tektur-Regular.ttf",
+          "sha": "f280fba407441453779b16f7021a286219421486",
+          "size": 75604,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Bold.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/WorkSans-Bold.ttf",
+          "sha": "5c97989292020632435b96e6622c74b1f1c6e5cd",
+          "size": 191304,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-BoldItalic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/WorkSans-BoldItalic.ttf",
+          "sha": "54418b8a6303d1b0cd6b6a206ca3014eba71bc3a",
+          "size": 175772,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Italic.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/WorkSans-Italic.ttf",
+          "sha": "40529b68f7784c96872fa7ed9bfb46d72bf699e2",
+          "size": 174280,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt",
+          "sha": "070f3416c4767c3396120b5942627f6d3d5bab10",
+          "size": 4397,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/WorkSans-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/WorkSans-Regular.ttf",
+          "sha": "d24586cc0336949d49a1c2bf3fb3b306c47b431e",
+          "size": 188916,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/YoungSerif-OFL.txt",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+          "sha": "f09443cbe4dfca41153edf6f9dd8fd63138a24b3",
+          "size": 4398,
+          "mode": "100644"
+        },
+        {
+          "path": "canvas-fonts/YoungSerif-Regular.ttf",
+          "upstreamPath": ".claude/skills/ui-styling/canvas-fonts/YoungSerif-Regular.ttf",
+          "sha": "f454fbedd4c8b00833d17fffa1f89acb5149b02c",
+          "size": 105136,
+          "mode": "100644"
+        },
+        {
+          "path": "references/canvas-design-system.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/canvas-design-system.md",
+          "sha": "6f99bee54c461c435aea10135435e2defd085585",
+          "size": 7888,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shadcn-accessibility.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/shadcn-accessibility.md",
+          "sha": "d1cef4d9390e61c2887c0f80690bfb20e18c6be1",
+          "size": 9976,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shadcn-components.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/shadcn-components.md",
+          "sha": "b6c60b371f808116ea9e95a1199c86f56e5be5c2",
+          "size": 11155,
+          "mode": "100644"
+        },
+        {
+          "path": "references/shadcn-theming.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/shadcn-theming.md",
+          "sha": "989c5d363b6715d457b1d50359652284a7833cd5",
+          "size": 8672,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tailwind-customization.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/tailwind-customization.md",
+          "sha": "b77ff3e7fe4fbaf2c0170d4f80677c6bc80cab8d",
+          "size": 10171,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tailwind-responsive.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/tailwind-responsive.md",
+          "sha": "f252e1857bb2f5f5a884711fcf983ea945ce45e7",
+          "size": 8270,
+          "mode": "100644"
+        },
+        {
+          "path": "references/tailwind-utilities.md",
+          "upstreamPath": ".claude/skills/ui-styling/references/tailwind-utilities.md",
+          "sha": "7b7b12363f2dbe40961cd7a11446419046a921af",
+          "size": 9980,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/.coverage",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/.coverage",
+          "sha": "43821425940ddaf25a0ae1505e659d19ab5e4f6d",
+          "size": 53248,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/requirements.txt",
+          "sha": "75f72ca91d5c2eca4e9d3d1621a9db07f7d25dd3",
+          "size": 444,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/shadcn_add.py",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/shadcn_add.py",
+          "sha": "6168df7f9f1d3341c044738370067c13f5ebb8f1",
+          "size": 8799,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tailwind_config_gen.py",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+          "sha": "8dc6a0f8fa012eb91649cbe826bd1f10b6b316cc",
+          "size": 15712,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/coverage-ui.json",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/tests/coverage-ui.json",
+          "sha": "2a205687d7cc671581d6a49df617c84ba30dae4f",
+          "size": 35121,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/requirements.txt",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/tests/requirements.txt",
+          "sha": "3a0f66d56fd0c7701273b67ca06d210497e14188",
+          "size": 52,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_shadcn_add.py",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+          "sha": "806b6a4f7244b822811c8d8ef58c59597ac6b191",
+          "size": 9919,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_tailwind_config_gen.py",
+          "upstreamPath": ".claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+          "sha": "4eb06debf4a279b49a79e3c32668b38e00ca8feb",
+          "size": 19154,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "licenseEvidence": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/28b3b8dee8c976df4fa3e94aed4e092ad43fcb03/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "size": 1075,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+          "sha": "41f8e2fd7f8c568228d0b55186ebe3f7b4007377",
+          "size": 15969,
+          "mode": "100644"
+        },
+        {
+          "path": "data/app-interface.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/app-interface.csv",
+          "sha": "95e328c807a23be02c9c32c736d0fa19109c6076",
+          "size": 11046,
+          "mode": "100644"
+        },
+        {
+          "path": "data/catalog-summary.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/catalog-summary.json",
+          "sha": "f911c3ae48fac5863a5a5e210866ec5cabece164",
+          "size": 2392,
+          "mode": "100644"
+        },
+        {
+          "path": "data/charts.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/charts.csv",
+          "sha": "c6f4f875fd5b34379f24dbb541539492366a1058",
+          "size": 23365,
+          "mode": "100644"
+        },
+        {
+          "path": "data/colors.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/colors.csv",
+          "sha": "5d2bf7389105f8a824b504b57cc93c00dc1d7e0a",
+          "size": 37940,
+          "mode": "100644"
+        },
+        {
+          "path": "data/data-provenance.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/data-provenance.json",
+          "sha": "e41d2e553bdc7e5a8e6d16f5daab565faf372188",
+          "size": 36686,
+          "mode": "100644"
+        },
+        {
+          "path": "data/google-font-licenses.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/google-font-licenses.json",
+          "sha": "3ac2c34e80665bc902e265c52ab6c27b1654524c",
+          "size": 433127,
+          "mode": "100644"
+        },
+        {
+          "path": "data/google-fonts.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/google-fonts.csv",
+          "sha": "d7f87e3e0159b1caba083b9954793d9852256aa0",
+          "size": 747241,
+          "mode": "100644"
+        },
+        {
+          "path": "data/icons.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/icons.csv",
+          "sha": "cfc3f1eccd7e5aee15d8d70f86d8fa17ba737958",
+          "size": 57945,
+          "mode": "100644"
+        },
+        {
+          "path": "data/landing.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/landing.csv",
+          "sha": "34858160aa2789c49dca274d48bb116d51dd3f0a",
+          "size": 25449,
+          "mode": "100644"
+        },
+        {
+          "path": "data/motion.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/motion.csv",
+          "sha": "8e0ca9ceb0e4cd4832aee60ac74713e1e1830de8",
+          "size": 14679,
+          "mode": "100644"
+        },
+        {
+          "path": "data/phosphor-icons-upstream.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+          "sha": "ec1d76b8117ccbfdce5df214bf0d993e41a75318",
+          "size": 823933,
+          "mode": "100644"
+        },
+        {
+          "path": "data/products.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/products.csv",
+          "sha": "9f40f1d1f9743c4a81603076dfbfd115bbb55246",
+          "size": 75623,
+          "mode": "100644"
+        },
+        {
+          "path": "data/react-performance.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/react-performance.csv",
+          "sha": "425a8e76c6b3bae40e8c633ffbf7ad6222c9f73a",
+          "size": 15080,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/angular.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/angular.csv",
+          "sha": "5a1878dbee2b3c55c6468cbb18699b84d1a8c4d2",
+          "size": 19863,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/astro.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/astro.csv",
+          "sha": "1fd2492420b20a0b311295ab883597fadb8245a6",
+          "size": 14591,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/avalonia.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+          "sha": "c67f4117105865587eda9020c57d8c209f3a929a",
+          "size": 27327,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/flutter.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/flutter.csv",
+          "sha": "731805c4076bd9f2755ca4bd7def5be6f6df7e9c",
+          "size": 14192,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/html-tailwind.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+          "sha": "9089eb0fc821ff0c8d135f8ee503be345e8fcb84",
+          "size": 16551,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/javafx.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/javafx.csv",
+          "sha": "744bd80f437f12bfb5bb9c84630a58022604675a",
+          "size": 33577,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/jetpack-compose.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+          "sha": "8daa0b8f9a2ca3f0f1711664d9d677cd1c38dd9e",
+          "size": 12295,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/laravel.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/laravel.csv",
+          "sha": "ed11b0fba457e02857f996d1542fb0b8e1271756",
+          "size": 20163,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/nextjs.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+          "sha": "acdaf097dff26ba0d3b22ab4544bf6169c87afd4",
+          "size": 18687,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/nuxt-ui.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+          "sha": "e2aaeca45faa8b987bf94010162b14d458811dde",
+          "size": 28700,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/nuxtjs.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+          "sha": "ceab9cf3358d2788af0bd7dc14cb3fab769740d0",
+          "size": 23014,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/react-native.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/react-native.csv",
+          "sha": "a5aea45dc1d0341b11ee42076a86db842d4d2a19",
+          "size": 14049,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/react.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/react.csv",
+          "sha": "fe8f001e695a978733449e04e99d7135af0f1bf3",
+          "size": 21166,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/shadcn.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+          "sha": "0e8bedf3084e7a40d6310bcd3011c437efcb1700",
+          "size": 23184,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/svelte.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/svelte.csv",
+          "sha": "51684fe70448e15333cd16207db7da8aea0508e6",
+          "size": 15078,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/swiftui.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+          "sha": "ea9b95e8922e663b2adf27a7346e2c2f44c7a215",
+          "size": 15323,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/threejs.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/threejs.csv",
+          "sha": "f62286320038beabbdc5e11e07ca2818d8e959a4",
+          "size": 46769,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/uno.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/uno.csv",
+          "sha": "9cab32326b4ad3a3cf43451a3c24553a41126cc1",
+          "size": 30091,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/uwp.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/uwp.csv",
+          "sha": "04a84ea092a7657fef11e5daa97982be52dc6f59",
+          "size": 24692,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/vue.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/vue.csv",
+          "sha": "83997c515775170f22b638635aae0a67a46dfc87",
+          "size": 12813,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/winui.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/winui.csv",
+          "sha": "107ecead11728a83ec0ea10d815a9d1f43a35792",
+          "size": 27890,
+          "mode": "100644"
+        },
+        {
+          "path": "data/stacks/wpf.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/stacks/wpf.csv",
+          "sha": "4e88d6750833a74f85ba487cf2b8f4ff6ebd2f4a",
+          "size": 24158,
+          "mode": "100644"
+        },
+        {
+          "path": "data/styles.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/styles.csv",
+          "sha": "d1eb2c216e453005ffa8232ffb94491c183afe3c",
+          "size": 149478,
+          "mode": "100644"
+        },
+        {
+          "path": "data/typography.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/typography.csv",
+          "sha": "70d107d107de30150863c965767320ec33ef29ad",
+          "size": 49997,
+          "mode": "100644"
+        },
+        {
+          "path": "data/ui-reasoning.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/ui-reasoning.csv",
+          "sha": "8931d4c809f8e22ddac00ce612ce0c35f34a59b6",
+          "size": 77360,
+          "mode": "100644"
+        },
+        {
+          "path": "data/ux-guidelines.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/data/ux-guidelines.csv",
+          "sha": "4e7d52b296537a03513b18b2c3f2b946cc802051",
+          "size": 27516,
+          "mode": "100644"
+        },
+        {
+          "path": "references/pro-rules.md",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
+          "sha": "b2ce233287e37ec9ca13476c4014b922e9d5a0e9",
+          "size": 10909,
+          "mode": "100644"
+        },
+        {
+          "path": "references/quick-reference.md",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
+          "sha": "7acc7e7540ca6981d878a90aae4455c1638e2385",
+          "size": 24526,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/core.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/core.py",
+          "sha": "80319d689460ae23aaea2309be03319878ec3f2b",
+          "size": 41242,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/design_system.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/design_system.py",
+          "sha": "d5fe1575f00d839f919603bd09b44fe7e9def4fb",
+          "size": 71537,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/reasoning_contract.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+          "sha": "63652a666b130c249ea1e2954316f1ac8a5a73d5",
+          "size": 5824,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/search.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/search.py",
+          "sha": "5038aa875a0d39f24dea803a4c73b38f8f56915f",
+          "size": 9373,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/google-api.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+          "sha": "eacf1bb4559875808247df711376e8cc47c4f7c4",
+          "size": 1079,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/google-catalog.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+          "sha": "4eb89d4d3312b670ef70d44563bf2ffd5cf814bb",
+          "size": 1772,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/google-existing.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+          "sha": "83279e0f218e9725b8a14486a558fa10ff134949",
+          "size": 480,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/google-metadata.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+          "sha": "43edcbec14c4a5e68d373eda8466c235f2ee7e9b",
+          "size": 328,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/google-overrides.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+          "sha": "162fd1830b08dc1a7b8b891f92f16dbb8b7015f2",
+          "size": 97,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/icons-curated.csv",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+          "sha": "3171bfc7a0a6b3b36745b4f7f0c7743f0afad953",
+          "size": 495,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/phosphor-core.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+          "sha": "be0edd337f2c731af41b8a745d37089172c5dc60",
+          "size": 571,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/phosphor-package.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+          "sha": "ad9e6ef4b835e65a6c0bd0ad9d11f0517fd718c1",
+          "size": 370,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+          "sha": "4a0b4587ce9876acac1904831ea774bbf8c69edf",
+          "size": 87,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+          "sha": "a0db183da61e63f3a8f9e3fbfba7405144f41c1e",
+          "size": 81,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/relevance-baseline.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+          "sha": "0894a44cc154a01d3b2d624a66c30e7ac3e1a3d5",
+          "size": 89426,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/relevance-cases.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+          "sha": "a1fbb87835bda252ba8ae7f15e7090cee580cb42",
+          "size": 36734,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/fixtures/relevance-thresholds.json",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+          "sha": "1f90e9891fa96bcf9f27db54bcc4bc1eb41328a7",
+          "size": 5079,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_catalog_refresh.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+          "sha": "8379cc3a224bb9f3dca2a3ebd561cd92b7e05ae4",
+          "size": 19466,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_catalog_summary_line_endings.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+          "sha": "056c8e5e7d8ba69c87c31c8ad7bcd32ca3d7223c",
+          "size": 2947,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_core.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+          "sha": "b30c0ae54c25f38ec91b37a56cda04426b2510a9",
+          "size": 16680,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_core_data_quality.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+          "sha": "6d36c79b1f9f8c68c4b02f86a09c5e5f9ba410fe",
+          "size": 8954,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_data_contracts.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+          "sha": "312dc383b3f6548d7200e928c192673a907b5016",
+          "size": 19513,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_design_system_mode.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+          "sha": "44c80c1caa159058a7a5858284ea269bcb561449",
+          "size": 9815,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_design_system_stack.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+          "sha": "50f0080300b56f4891014d878edddb781b36d7de",
+          "size": 2261,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_native_desktop_stack_freshness.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+          "sha": "79e07f4f5f9c88025506cb3d7bb5aad01dbbd339",
+          "size": 8375,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_relevance_evaluator.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+          "sha": "ed158e2d4e39a342090b29435dee25bcf5c4444f",
+          "size": 8430,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_skill_script_paths.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+          "sha": "36514964d7ea6edcadc169e0d713c18b1cc0bb09",
+          "size": 4305,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_style_taxonomy.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+          "sha": "09ec131ea6d609e21aaf81327a2e3ffe1ea59d4c",
+          "size": 7425,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_text_layout_resilience.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+          "sha": "8db3b873f958b93906abb8f4e4d6ef75a344c76e",
+          "size": 5874,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/tests/test_web_stack_freshness.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+          "sha": "2d4dc307dd7c5467dbc746e0c226d56880b06554",
+          "size": 8288,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/validate_data.py",
+          "upstreamPath": ".claude/skills/ui-ux-pro-max/scripts/validate_data.py",
+          "sha": "8b6c7941f6ad3e51cb9d412b11185133e7763001",
+          "size": 52230,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "uizze-ui",
       "repository": "https://github.com/uizze/uizze",
       "ref": "63e3b0903250dcbefbd13dbcd212afadafc52850",
@@ -16403,6 +18920,114 @@
           "sha": "c01472e1db4123b33dda60342d18ec39d95be313",
           "size": 803,
           "mode": "100755"
+        }
+      ]
+    },
+    {
+      "id": "video-engine",
+      "repository": "https://github.com/ninjasweb/video-engine-skill",
+      "ref": "cf35b05a9ecf3e878eff30c9ffaa8a911248d7c5",
+      "path": ".",
+      "licenseEvidence": "https://github.com/ninjasweb/video-engine-skill/blob/cf35b05a9ecf3e878eff30c9ffaa8a911248d7c5/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": ".gitignore",
+          "upstreamPath": ".gitignore",
+          "sha": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+          "size": 10,
+          "mode": "100644"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "upstreamPath": "CHANGELOG.md",
+          "sha": "3896e97678149fb52b339a90186ab36f42ece6bb",
+          "size": 1655,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "1fb7e25450b0dafefaac77c8837200293eebf38f",
+          "size": 1066,
+          "mode": "100644"
+        },
+        {
+          "path": "README.md",
+          "upstreamPath": "README.md",
+          "sha": "d170eca7fb7bd78544f438030aa3e0142f4537fa",
+          "size": 2455,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "SKILL.md",
+          "sha": "772a9162d080ef2e01c1f117368bd8158cf7a507",
+          "size": 14503,
+          "mode": "100644"
+        },
+        {
+          "path": "references/animation-remotion.md",
+          "upstreamPath": "references/animation-remotion.md",
+          "sha": "335d19b9c8f1a6f475b9b7924cbfa236a461c3b8",
+          "size": 4350,
+          "mode": "100644"
+        },
+        {
+          "path": "references/formats-and-niches.md",
+          "upstreamPath": "references/formats-and-niches.md",
+          "sha": "802e8d2dc75421f37dd004e76337db3f596fc27c",
+          "size": 2911,
+          "mode": "100644"
+        },
+        {
+          "path": "references/project-layout.md",
+          "upstreamPath": "references/project-layout.md",
+          "sha": "2cce2208defa9518db4a5813bfad9cfee2318b4e",
+          "size": 5241,
+          "mode": "100644"
+        },
+        {
+          "path": "references/qa-and-validation.md",
+          "upstreamPath": "references/qa-and-validation.md",
+          "sha": "f369fa17f9e290ad757791e259752dc4710936ab",
+          "size": 2188,
+          "mode": "100644"
+        },
+        {
+          "path": "references/render-and-performance.md",
+          "upstreamPath": "references/render-and-performance.md",
+          "sha": "8fc94e103abbfd4878c1b021f0a56bab455006d7",
+          "size": 2790,
+          "mode": "100644"
+        },
+        {
+          "path": "references/style-design.md",
+          "upstreamPath": "references/style-design.md",
+          "sha": "ecd3891df50148e1e8747c029f1b219a625b6f4c",
+          "size": 4214,
+          "mode": "100644"
+        },
+        {
+          "path": "references/textures-and-rendering-looks.md",
+          "upstreamPath": "references/textures-and-rendering-looks.md",
+          "sha": "67d9bad470847188c97c3a518f3affcffcc60e6e",
+          "size": 2393,
+          "mode": "100644"
+        },
+        {
+          "path": "references/timeline-and-audio.md",
+          "upstreamPath": "references/timeline-and-audio.md",
+          "sha": "822908e75b6751fb64480030f45ea4b838ee7a46",
+          "size": 4528,
+          "mode": "100644"
+        },
+        {
+          "path": "references/voice-and-alignment.md",
+          "upstreamPath": "references/voice-and-alignment.md",
+          "sha": "a1515cbd1a03f8f99b0553deeba04187ed7e37b7",
+          "size": 13348,
+          "mode": "100644"
         }
       ]
     },
