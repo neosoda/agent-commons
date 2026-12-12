@@ -1344,6 +1344,30 @@
       ]
     },
     {
+      "id": "api-design",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/api-design",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/api-design/SKILL.md",
+          "sha": "655d730e64492b997bded91038c52f75398c5563",
+          "size": 13224,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "apple-design",
       "repository": "https://github.com/emilkowalski/skills",
       "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
@@ -1466,6 +1490,30 @@
           "upstreamPath": "plugin/skills/babysit/SKILL.md",
           "sha": "850bef67b894cf429213968cc3049777e80b81ea",
           "size": 4354,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "backend-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/backend-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/backend-patterns/SKILL.md",
+          "sha": "1142d0a51de34808f8493bac40b68aa745dcd80e",
+          "size": 13349,
           "mode": "100644"
         }
       ]
@@ -2297,6 +2345,131 @@
       ]
     },
     {
+      "id": "continuous-learning-v2",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/continuous-learning-v2",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/continuous-learning-v2/SKILL.md",
+          "sha": "397b3d334dd1fdf5d7648dd619b6a744cd4734a5",
+          "size": 14149,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/observer-loop.sh",
+          "upstreamPath": "skills/continuous-learning-v2/agents/observer-loop.sh",
+          "sha": "bce0d2d7cecd1bce128706991badbb22af861bb0",
+          "size": 19899,
+          "mode": "100755"
+        },
+        {
+          "path": "agents/observer.md",
+          "upstreamPath": "skills/continuous-learning-v2/agents/observer.md",
+          "sha": "57c09b7341399625d60705b501e4e1a8579b2a5f",
+          "size": 6892,
+          "mode": "100644"
+        },
+        {
+          "path": "agents/session-guardian.sh",
+          "upstreamPath": "skills/continuous-learning-v2/agents/session-guardian.sh",
+          "sha": "39fd748525d71f6764da9b012368911f9dd04981",
+          "size": 6392,
+          "mode": "100755"
+        },
+        {
+          "path": "agents/start-observer.sh",
+          "upstreamPath": "skills/continuous-learning-v2/agents/start-observer.sh",
+          "sha": "d00ffcf06bdaa10350a775fbf52b28b44af9498f",
+          "size": 8643,
+          "mode": "100755"
+        },
+        {
+          "path": "config.json",
+          "upstreamPath": "skills/continuous-learning-v2/config.json",
+          "sha": "84f622095f8c5929b6f41983698268a77b506d47",
+          "size": 135,
+          "mode": "100644"
+        },
+        {
+          "path": "hooks/observe.sh",
+          "upstreamPath": "skills/continuous-learning-v2/hooks/observe.sh",
+          "sha": "aecb29a074e35d987768a36b0fabc9b6138a1610",
+          "size": 30957,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/detect-project.sh",
+          "upstreamPath": "skills/continuous-learning-v2/scripts/detect-project.sh",
+          "sha": "ddf8f41500f0fc15e376c9e859fc78698ee5e696",
+          "size": 11036,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/instinct-cli.py",
+          "upstreamPath": "skills/continuous-learning-v2/scripts/instinct-cli.py",
+          "sha": "edb029f06222e4926dc2a0ca6cd4179c0b46fd0e",
+          "size": 91424,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/lib/homunculus-dir.sh",
+          "upstreamPath": "skills/continuous-learning-v2/scripts/lib/homunculus-dir.sh",
+          "sha": "27f9adb84258fdebbab6302e1d98207f0644816c",
+          "size": 1010,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/migrate-homunculus.sh",
+          "upstreamPath": "skills/continuous-learning-v2/scripts/migrate-homunculus.sh",
+          "sha": "3453b92948d5fc067b48e3f8e7c4026936f8e3cd",
+          "size": 2256,
+          "mode": "100755"
+        },
+        {
+          "path": "scripts/test_parse_instinct.py",
+          "upstreamPath": "skills/continuous-learning-v2/scripts/test_parse_instinct.py",
+          "sha": "e05c92bd322cd7c0d02221c1816b4b5113c73eb4",
+          "size": 56243,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "cost-aware-llm-pipeline",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/cost-aware-llm-pipeline",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/cost-aware-llm-pipeline/SKILL.md",
+          "sha": "e38c15c6d355dfb97c44b9de40f7cb235bfd3f9f",
+          "size": 5992,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "create-short",
       "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
       "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
@@ -2400,6 +2573,30 @@
       ]
     },
     {
+      "id": "deployment-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/deployment-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/deployment-patterns/SKILL.md",
+          "sha": "b9d279f8a99889b6f36db99b17b762374474dc99",
+          "size": 11113,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "design-is",
       "repository": "https://github.com/thedotmack/claude-mem",
       "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",
@@ -2443,6 +2640,30 @@
           "upstreamPath": "plugin/skills/do/SKILL.md",
           "sha": "c0171ec5626b639cf57ecf45a8dc1e4c702555e5",
           "size": 2049,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "docker-patterns",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/docker-patterns",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/docker-patterns/SKILL.md",
+          "sha": "36e792966e771f84ea0f2ebf48dc9577b05a07a9",
+          "size": 16807,
           "mode": "100644"
         }
       ]
@@ -2567,6 +2788,30 @@
           "upstreamPath": "skills/emil-design-eng/SKILL.md",
           "sha": "5155a4bf33e99028645dbdad4c049a3d209b1f21",
           "size": 28257,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "eval-harness",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/eval-harness",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/eval-harness/SKILL.md",
+          "sha": "133193446a3116e96648081aabcf4f2ea863b0e0",
+          "size": 8738,
           "mode": "100644"
         }
       ]
@@ -3040,6 +3285,30 @@
       ]
     },
     {
+      "id": "frontend-a11y",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/frontend-a11y",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/frontend-a11y/SKILL.md",
+          "sha": "a39419935900b1ac1003827d83c896610350b619",
+          "size": 12861,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "frontend-design",
       "repository": "https://github.com/anthropics/skills",
       "ref": "ca45fc496a3436251f191354091d557da31c15b5",
@@ -3337,6 +3606,54 @@
           "upstreamPath": "skills/homelab-pihole-dns/SKILL.md",
           "sha": "3dfa5b1b2ce6940f27f98df244f6d978d2aca0f9",
           "size": 9592,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "homelab-vlan-segmentation",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/homelab-vlan-segmentation",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/homelab-vlan-segmentation/SKILL.md",
+          "sha": "bd1927bc5f8f072fcdd39f653722bc5be9c93c1c",
+          "size": 10290,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "homelab-wireguard-vpn",
+      "repository": "https://github.com/affaan-m/ECC",
+      "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+      "path": "skills/homelab-wireguard-vpn",
+      "licenseEvidence": "https://github.com/affaan-m/ECC/blob/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "b832b6f642312312367c07688dc7426db40a82ed",
+          "size": 1071,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/homelab-wireguard-vpn/SKILL.md",
+          "sha": "abddf8acab9e6d96ddd738d452777c748940c81b",
+          "size": 10628,
           "mode": "100644"
         }
       ]
