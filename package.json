@@ -78,7 +78,7 @@
     "library:ingest": "npm run build && node dist/library/ingest.js"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.6",
     "typescript": "^5.7.0"
   },
   "dependencies": {
