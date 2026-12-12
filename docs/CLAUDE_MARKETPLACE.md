@@ -21,7 +21,7 @@ In a terminal: `claude plugin marketplace add neosoda/agent-commons`, then `clau
 - **agent-commons-marketing** (5 skills): SEO/GEO, marketing psychology, positioning and launch planning.
 - **agent-commons-mcp** (3 skills): MCP development skills and optional local XERJ connector (preinstalled executable required).
 
-Only install packs relevant to the task. Claude discovers their descriptions and loads full skill instructions on demand; this is not Agent Commons' own context router. Existing manually installed or synchronized copies may cause duplicates; avoid enabling both for the same skill. Optional upstream scripts, dependencies and external services are not implicitly trusted. Skills are copied intact, including their license and references; some workflows may still need local tooling or other skills. This is an initial curated subset, not the entire catalogue.
+Only install packs relevant to the task. Claude discovers their descriptions and loads full skill instructions on demand; this is not Agent Commons' own context router. Existing manually installed or synchronized copies may cause duplicates; avoid enabling both for the same skill. Optional upstream scripts, dependencies and external services are not implicitly trusted. Skills are copied intact, including their license and references; two nested libraries (Grim Prompter and Claude SEO) receive generated root adapters for discovery. Claude SEO is reference-only, not the upstream native runtime; some workflows may still need local tooling or other skills. This is an initial curated subset, not the entire catalogue.
 
 ### MCP: explicit opt-in
 
