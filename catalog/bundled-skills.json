@@ -1088,6 +1088,37 @@
       ]
     },
     {
+      "id": "ask-sonner",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/ask-sonner",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "API.md",
+          "upstreamPath": "skills/ask-sonner/API.md",
+          "sha": "74c883d5ffbe43cb6f6044c396e4a303c2917a54",
+          "size": 4663,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/ask-sonner/SKILL.md",
+          "sha": "368752157d59c75e7374f84406e26755f35ac8d8",
+          "size": 7326,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "benchmark-methodology",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1107,6 +1138,37 @@
           "upstreamPath": "skills/benchmark-methodology/SKILL.md",
           "sha": "18722edceb629773fb88ee6c0888dfe1a52950d5",
           "size": 9942,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "break-ui",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/break-ui",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "CATALOG.md",
+          "upstreamPath": "skills/break-ui/CATALOG.md",
+          "sha": "40e348ba2c469cb8e36768223e4b1c0dd135e4fd",
+          "size": 8215,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/break-ui/SKILL.md",
+          "sha": "52be42ffb02f252e889b8ac3a45b97d9f7a0c36c",
+          "size": 14660,
           "mode": "100644"
         }
       ]
@@ -1155,6 +1217,37 @@
           "upstreamPath": "skills/change-impact/SKILL.md",
           "sha": "b220205a5cb783df3acd5bddba46624ada473637",
           "size": 6216,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "choreograph",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/choreograph",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "RECIPES.md",
+          "upstreamPath": "skills/choreograph/RECIPES.md",
+          "sha": "35461d735091b12a97a52e7669df5c425b825e7f",
+          "size": 10079,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/choreograph/SKILL.md",
+          "sha": "965f7b1ee991adbbc301401cf2f6f6890b247572",
+          "size": 15666,
           "mode": "100644"
         }
       ]
@@ -1449,6 +1542,54 @@
       ]
     },
     {
+      "id": "emil-design-eng",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/emil-design-eng",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/emil-design-eng/SKILL.md",
+          "sha": "5155a4bf33e99028645dbdad4c049a3d209b1f21",
+          "size": 28257,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "find-animation-opportunities",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/find-animation-opportunities",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/find-animation-opportunities/SKILL.md",
+          "sha": "8a72a1931e82d21ae24cd00834f4f0aaebf58a60",
+          "size": 9884,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "find-footage",
       "repository": "https://github.com/DojoCodingLabs/remotion-superpowers",
       "ref": "970efd2d2f4ce2492231a31ee684c2ead883f4bc",
@@ -1492,6 +1633,51 @@
           "upstreamPath": "skills/find-skills/SKILL.md",
           "sha": "a41bdd074bb587afd861332cf2f473f3154de4d7",
           "size": 5472,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "fix-layout-shift",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/fix-layout-shift",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "CATALOG.md",
+          "upstreamPath": "skills/fix-layout-shift/CATALOG.md",
+          "sha": "e47a90ddf0a61e378ca5b9e11117b65ef3963fa5",
+          "size": 14865,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/fix-layout-shift/SKILL.md",
+          "sha": "9889832e0aa2651d4a701628717f8861dacdab92",
+          "size": 11957,
+          "mode": "100644"
+        },
+        {
+          "path": "Untitled",
+          "upstreamPath": "skills/fix-layout-shift/Untitled",
+          "sha": "7a24109a0e928f775d5f4342c7a7ca30e23590e6",
+          "size": 46,
+          "mode": "100644"
+        },
+        {
+          "path": "scripts/shifts.cjs",
+          "upstreamPath": "skills/fix-layout-shift/scripts/shifts.cjs",
+          "sha": "fc273c66c1a78a700e399fbdb17f5c1642fc9701",
+          "size": 13029,
           "mode": "100644"
         }
       ]
@@ -1619,6 +1805,30 @@
           "upstreamPath": "skills/generate-image/SKILL.md",
           "sha": "86896860aeb3e96da272ab60b8e5fc3acc794bfb",
           "size": 5916,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "gestures",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/gestures",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/gestures/SKILL.md",
+          "sha": "94c0e891ff6dc4479eca3c5582b34b6d591d76dd",
+          "size": 9469,
           "mode": "100644"
         }
       ]
@@ -1796,6 +2006,44 @@
       ]
     },
     {
+      "id": "improve-animations",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/improve-animations",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "AUDIT.md",
+          "upstreamPath": "skills/improve-animations/AUDIT.md",
+          "sha": "bde2a512b062ca768c01a6b18fc65a42c531bb15",
+          "size": 8062,
+          "mode": "100644"
+        },
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "PLAN-TEMPLATE.md",
+          "upstreamPath": "skills/improve-animations/PLAN-TEMPLATE.md",
+          "sha": "53fb58d5f17b3a5505a0110942a883db65c87ec3",
+          "size": 2915,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/improve-animations/SKILL.md",
+          "sha": "fb85fcc8c1707010ac0c64250d8a56ed0a68fe2d",
+          "size": 8666,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "iterative-retrieval",
       "repository": "https://github.com/affaan-m/ECC",
       "ref": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
@@ -1839,6 +2087,30 @@
           "upstreamPath": "skills/knowledge-ops/SKILL.md",
           "sha": "298449d70858abe1c44a667bc182d52a1a13916e",
           "size": 6752,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "learn-taste",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/learn-taste",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/learn-taste/SKILL.md",
+          "sha": "9ea9da36bf557e063723df8641ce6b56594170d4",
+          "size": 9251,
           "mode": "100644"
         }
       ]
@@ -1918,6 +2190,30 @@
           "upstreamPath": "skills/mcp-server-patterns/SKILL.md",
           "sha": "503c31bad5ef287368e3badf23226314fad68dbe",
           "size": 4192,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "id": "mobile-native",
+      "repository": "https://github.com/emilkowalski/skills",
+      "ref": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "path": "skills/mobile-native",
+      "licenseEvidence": "https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+          "size": 1070,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/mobile-native/SKILL.md",
+          "sha": "b97d73d9bd5f6b283b03588b852b7a2ad3764673",
+          "size": 16904,
           "mode": "100644"
         }
       ]
