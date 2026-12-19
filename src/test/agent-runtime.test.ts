@@ -247,6 +247,43 @@ describe('bounded local agent runtime',()=>{
       assert.equal(r.tested,true);assert.match(fs.readFileSync(path.join(f.root,'a.ts'),'utf8'),/x = 3/);
     }finally{f.cleanup();}
   });
+  it('reports an anti-loop stop on a tested change as partial, not completed',async()=>{
+    const f=fixture();try{
+      fs.writeFileSync(path.join(f.root,'package.json'),JSON.stringify({private:true,scripts:{test:'node -e "process.exit(0)"'}}));
+      const turns=[request('read_file',{path:'a.ts'}),request('write_file',{path:'a.ts',content:'export const x = 2;\n'}),
+        request('verify',{check:'test'}),request('verify',{check:'test'})];
+      const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix code'));
+      assert.equal(r.status,'partial');assert.equal(r.calls,3);assert.match(r.reason,/^Anti-loop stop: tests passed/);
+    }finally{f.cleanup();}
+  });
+  it('keeps blocking a repeated action when the change was never tested successfully',async()=>{
+    const f=fixture();try{
+      fs.writeFileSync(path.join(f.root,'package.json'),JSON.stringify({private:true,scripts:{test:'node -e "process.exit(1)"'}}));
+      const turns=[request('read_file',{path:'a.ts'}),request('write_file',{path:'a.ts',content:'export const x = 2;\n'}),
+        request('verify',{check:'test'}),request('verify',{check:'test'})];
+      const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix code'));
+      assert.equal(r.status,'blocked');assert.equal(r.calls,3);assert.match(r.reason,/Repeated identical/);
+    }finally{f.cleanup();}
+  });
+  it('does not report completed when a later check fails on the tested change',async()=>{
+    for (const [scripts,expected] of [[{test:'node -e "process.exit(0)"',typecheck:'node -e "process.exit(1)"'},'partial'],
+      [{test:'node -e "process.exit(0)"'},'completed']] as const) {
+      const f=fixture();try{
+        fs.writeFileSync(path.join(f.root,'package.json'),JSON.stringify({private:true,scripts}));
+        const turns=[request('read_file',{path:'a.ts'}),request('write_file',{path:'a.ts',content:'export const x = 2;\n'}),
+          request('verify',{check:'test'}),request('verify',{check:'typecheck'}),{finish:'done'}];
+        const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix code'));
+        assert.equal(r.status,expected,r.reason);
+      }finally{f.cleanup();}
+    }
+  });
+  it('keeps blocking repeated reads in a read-only mission',async()=>{
+    const f=fixture();try{
+      const r=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'}),request('read_file',{path:'a.ts'})]),
+        new WorkspaceTools(f.root,false,false),shortLimits).run(f.store.create('Read'));
+      assert.equal(r.status,'blocked');
+    }finally{f.cleanup();}
+  });
   it('does not confuse distinct case-sensitive Linux files',async()=>{
     if (process.platform === 'win32') return;
     const f=fixture();try{

@@ -5,6 +5,9 @@ import type { ExecutionProfileName } from '../extensions/hundredx.js';
 import { redactSecrets } from '../security/scrubber.js';
 import { ModelUnavailableError } from './provider.js';
 
+/** Anti-loop stop on a tested change: never `completed`, which only an explicit finish grants. */
+const UNDECLARED_STOP = 'Anti-loop stop: tests passed after the last change, but the model never declared the task finished; review the diff';
+
 export type MissionStatus = 'queued' | 'planning' | 'running' | 'verifying' | 'paused' |
   'waiting_for_model' | 'completed' | 'partial' | 'blocked' | 'needs_approval' | 'failed' | 'cancelled' | 'needs-approval';
 export type ToolName = 'list_files' | 'read_file' | 'write_file' | 'verify' | 'mcp_call';
@@ -13,6 +16,8 @@ export interface ToolResult {
   ok: boolean; output: string; progress: boolean; changed?: boolean; tested?: boolean;
   /** The command ran to completion with an exit code: a failure is a known outcome, not an uncertain one. */
   settled?: boolean;
+  /** A project check ran and failed: earlier test success no longer proves the change. */
+  invalidates?: boolean;
 }
 export interface ModelTurn { call?: ToolRequest; finish?: string; text?: string; tokens?: number }
 export interface ModelClient {
@@ -324,6 +329,8 @@ export class MissionRunner {
         if (state.idleSteps >= 2 && !escalate('model unavailable')) return stop('blocked', 'Model requests failed repeatedly');
         continue;
       }
+      // Green tests do not prove the goal was met: without a finish the result stays to be reviewed.
+      const testedChange = () => state.inspected && state.changed && state.tested;
       state.tokens += Math.max(0, Math.trunc(turn.tokens ?? 0));
       // An operator may pause/cancel while the model response is in flight.
       // Never dispatch a tool call produced before that control was observed.
@@ -361,7 +368,10 @@ export class MissionRunner {
         const rereadAfterReload = (name === 'read_file' || name === 'list_files') &&
           state.fingerprints[fingerprint] === 2 && rereadableAfterReload.delete(fingerprint);
         if (state.fingerprints[fingerprint] >= 2 && !rereadAfterReload) {
-          if (!escalate('identical action repeated without workspace change')) return stop('blocked', 'Repeated identical action detected');
+          if (!escalate('identical action repeated without workspace change')) {
+            if (testedChange()) return stop('partial', UNDECLARED_STOP);
+            return stop('blocked', 'Repeated identical action detected');
+          }
           continue;
         }
         if (!authorized()) return stop('blocked', 'Execution authority lost before tool dispatch');
@@ -435,6 +445,7 @@ export class MissionRunner {
           state.changed = true; state.tested = false; state.revision++; state.fingerprints = {};
         }
         if (result.tested && result.ok) state.tested = true;
+        else if (result.invalidates) state.tested = false;
         if (name === 'mcp_call' && result.ok) state.mcpCalls = (state.mcpCalls ?? 0) + 1;
         // Persist only metadata and a hash: tool output may contain private source, paths or tokens.
         const digest = SHA(result.output).slice(0, 12);
@@ -445,7 +456,10 @@ export class MissionRunner {
       state.observations = state.observations.slice(-12);
       this.store.save(state);
       if (state.idleSteps >= this.limits.maxIdleSteps) {
-        if (!escalate('no measurable progress')) return stop('blocked', 'No measurable progress');
+        if (!escalate('no measurable progress')) {
+          if (testedChange()) return stop('partial', UNDECLARED_STOP);
+          return stop('blocked', 'No measurable progress');
+        }
       }
     }
   }
