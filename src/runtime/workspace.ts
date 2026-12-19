@@ -86,9 +86,11 @@ export class WorkspaceTools implements ToolExecutor {
   }
   private safe(input: unknown, file = false): string {
     if (typeof input !== 'string' || input.length > 512 || path.isAbsolute(input) || input.includes('\0') || input.includes(':')) throw new Error('Invalid relative path');
-    const parts = input.replace(/\\/g, '/').split('/');
-    if (parts.some(p => p === '..' || p === '.' || isProtectedPart(p))) throw new Error('Protected path');
-    const resolved = path.resolve(this.root, input || '.');
+    // A lone `.` segment names the current directory (models often send "." or "./src"):
+    // drop it before the checks; `..` and every protected name are still refused.
+    const parts = input.replace(/\\/g, '/').split('/').filter(p => p !== '.');
+    if (parts.some(p => p === '..' || isProtectedPart(p))) throw new Error('Protected path');
+    const resolved = path.resolve(this.root, parts.join('/') || '.');
     if (resolved !== this.root && !resolved.startsWith(this.root + path.sep)) throw new Error('Path escapes workspace');
     let current = this.root;
     for (const part of path.relative(this.root, resolved).split(path.sep).filter(Boolean)) {

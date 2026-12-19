@@ -82,6 +82,18 @@ describe('bounded local agent runtime',()=>{
       }
     }finally{f.cleanup();}
   });
+  it('treats "." segments as the current directory without opening protected paths',async()=>{
+    const f=fixture();try{
+      fs.mkdirSync(path.join(f.root,'.git','hooks'),{recursive:true});
+      const tool=new WorkspaceTools(f.root,true,false);
+      for(const p of ['.','./','']){
+        const r=await tool.execute({name:'list_files',arguments:{path:p}});
+        assert.equal(r.ok,true,p);
+      }
+      for(const p of ['./.git','./.git/hooks','./../x','.././x','./.env','a/./../../x'])
+        assert.equal((await tool.execute({name:p.includes('git')?'list_files':'read_file',arguments:{path:p}})).ok,false,p);
+    }finally{f.cleanup();}
+  });
   it('reports filesystem failures without absolute private paths',async()=>{
     const f=fixture();try{
       const tool=new WorkspaceTools(f.root,true,false);
