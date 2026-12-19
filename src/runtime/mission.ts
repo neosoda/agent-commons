@@ -5,6 +5,8 @@ import type { ExecutionProfileName } from '../extensions/hundredx.js';
 import { redactSecrets } from '../security/scrubber.js';
 import { ModelUnavailableError } from './provider.js';
 
+const VERIFIED_STOP = 'Verified change: tests passed after the last modification; repeated action stopped instead of an explicit finish';
+
 export type MissionStatus = 'queued' | 'planning' | 'running' | 'verifying' | 'paused' |
   'waiting_for_model' | 'completed' | 'partial' | 'blocked' | 'needs_approval' | 'failed' | 'cancelled' | 'needs-approval';
 export type ToolName = 'list_files' | 'read_file' | 'write_file' | 'verify' | 'mcp_call';
@@ -324,6 +326,9 @@ export class MissionRunner {
         if (state.idleSteps >= 2 && !escalate('model unavailable')) return stop('blocked', 'Model requests failed repeatedly');
         continue;
       }
+      // Same evidence the finish gate demands for a changed workspace: inspected, changed, then tested.
+      const verifiedChange = () => state.evidence > 0 && state.inspected && state.changed && state.tested &&
+        state.pendingAction === undefined;
       state.tokens += Math.max(0, Math.trunc(turn.tokens ?? 0));
       // An operator may pause/cancel while the model response is in flight.
       // Never dispatch a tool call produced before that control was observed.
@@ -361,7 +366,11 @@ export class MissionRunner {
         const rereadAfterReload = (name === 'read_file' || name === 'list_files') &&
           state.fingerprints[fingerprint] === 2 && rereadableAfterReload.delete(fingerprint);
         if (state.fingerprints[fingerprint] >= 2 && !rereadAfterReload) {
-          if (!escalate('identical action repeated without workspace change')) return stop('blocked', 'Repeated identical action detected');
+          if (!escalate('identical action repeated without workspace change')) {
+            // The loop stops either way; only the label changes when the change is already proven.
+            if (verifiedChange()) return stop('completed', VERIFIED_STOP);
+            return stop('blocked', 'Repeated identical action detected');
+          }
           continue;
         }
         if (!authorized()) return stop('blocked', 'Execution authority lost before tool dispatch');
@@ -445,7 +454,10 @@ export class MissionRunner {
       state.observations = state.observations.slice(-12);
       this.store.save(state);
       if (state.idleSteps >= this.limits.maxIdleSteps) {
-        if (!escalate('no measurable progress')) return stop('blocked', 'No measurable progress');
+        if (!escalate('no measurable progress')) {
+          if (verifiedChange()) return stop('completed', VERIFIED_STOP);
+          return stop('blocked', 'No measurable progress');
+        }
       }
     }
   }
