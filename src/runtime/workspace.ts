@@ -147,7 +147,7 @@ export class WorkspaceTools implements ToolExecutor {
         const parent = path.dirname(file);
         if (!fs.statSync(parent).isDirectory()) throw new Error('Parent must already exist');
         const old = fs.existsSync(file) ? fs.readFileSync(file) : null;
-        if (old && old.equals(Buffer.from(a['content']))) return {ok:true,progress:false,output:'No change'};
+        if (old && old.equals(Buffer.from(a['content']))) return {ok:true,progress:false,output:'No change: the file already has exactly this content. Do not write it again; run verify or finish.'};
         const mode = old ? fs.statSync(file).mode & 0o777 : 0o600;
         const tmp = path.join(parent, `.${path.basename(file)}.${crypto.randomBytes(5).toString('hex')}.tmp`);
         try {
@@ -155,7 +155,7 @@ export class WorkspaceTools implements ToolExecutor {
           fs.renameSync(tmp,file);
         } finally { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); }
         this.revision++;
-        return {ok:true,progress:true,changed:true,output:'Workspace file changed (not committed)'};
+        return {ok:true,progress:true,changed:true,output:'Workspace file changed (not committed). Next: run verify to check the change.'};
       }
       if (call.name === 'verify') {
         if (Object.keys(a).some(k=>k!=='check')) throw new Error('Unexpected argument');
