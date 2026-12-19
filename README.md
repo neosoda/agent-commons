@@ -96,7 +96,7 @@ Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.
 | Diagnostiquer et tester | [Diagnostics](docs/DIAGNOSTICS.md) · [Recette Windows](docs/qa/RELEASE_ACCEPTANCE.md) |
 | Historique de versions et sources anciennes | [Changelog](CHANGELOG.md) · [Archives](docs/archive/INDEX.md) |
 
-Agent Commons est **indépendant de SentinelBrain** : modèle sur un autre PC, distribution de skills/MCP sur le LAN et services mutualisés sont des **pistes futures**, pas un déploiement annoncé.
+Agent Commons reste **indépendant de SentinelBrain**. Un profil de poste SentinelBrain peut protéger Codex de la synchronisation des skills et MCP avec le marqueur `~/.codex/agent-commons-no-sync` ; les autres assistants continuent à se synchroniser. Les skills déjà présents dans `~/.agents/skills` restent visibles des clients qui lisent ce dossier nativement. Cette intégration ne signifie pas qu'un déploiement a été effectué.
 
 **[Uizze gratuit](docs/UIZZE.md)** : cinq skills UI/UX épinglés, utilisables sans abonnement ; aucun MCP Uizze, aucun compte ni ressource premium installé.
 
