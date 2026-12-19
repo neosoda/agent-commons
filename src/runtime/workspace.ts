@@ -166,7 +166,7 @@ export class WorkspaceTools implements ToolExecutor {
         const args = check === 'diff' ? ['diff','--check'] : ['run', check === 'test' ? 'test' : 'typecheck'];
         const result = await runFixed(command,args,this.root,check === 'diff' ? 15000 : 120000,signal);
         const key = `verify:${check}:${this.revision}`; const progress = result.code === 0 && !this.seen.has(key); this.seen.add(key);
-        return {ok:result.code===0,progress,tested:result.code===0 && check==='test',output:result.code === 0 ? `${check}: passed` : `${check}: failed; ${result.output.slice(0,2000)}`};
+        return {ok:result.code===0,progress,tested:result.code===0 && check==='test',settled:result.code>=0,output:result.code === 0 ? `${check}: passed` : `${check}: failed; ${result.output.slice(0,2000)}`};
       }
       throw new Error('Unknown tool');
     } catch (err) { return {ok:false,progress:false,output:toolError(err)}; }

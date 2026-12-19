@@ -299,6 +299,17 @@ describe('bounded local agent runtime',()=>{
       assert.equal(r.status,'completed');assert.equal(r.tested,true);
     }finally{f.cleanup();}
   });
+  it('treats a completed failing test run as evidence, not as an uncertain effect',async()=>{
+    const f=fixture();try{
+      const check="process.exit(require('fs').readFileSync('a.ts','utf8').includes('3')?0:1)";
+      fs.writeFileSync(path.join(f.root,'package.json'),JSON.stringify({private:true,scripts:{test:`node -e "${check}"`}}));
+      const turns=[request('verify',{check:'test'}),request('read_file',{path:'a.ts'}),
+        request('write_file',{path:'a.ts',content:'export const x = 3;\n'}),
+        request('verify',{check:'test'}),{finish:'Failure reproduced, fixed and re-tested'}];
+      const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix the value'));
+      assert.equal(r.status,'completed');assert.equal(r.tested,true);assert.equal(r.pendingAction,undefined);
+    }finally{f.cleanup();}
+  });
   it('keeps tests opt-in and exposes honest check results',async()=>{
     const f=fixture();try{
       const tool=new WorkspaceTools(f.root,true,false);

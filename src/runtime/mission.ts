@@ -9,7 +9,11 @@ export type MissionStatus = 'queued' | 'planning' | 'running' | 'verifying' | 'p
   'waiting_for_model' | 'completed' | 'partial' | 'blocked' | 'needs_approval' | 'failed' | 'cancelled' | 'needs-approval';
 export type ToolName = 'list_files' | 'read_file' | 'write_file' | 'verify' | 'mcp_call';
 export interface ToolRequest { name: ToolName; arguments: Record<string, unknown> }
-export interface ToolResult { ok: boolean; output: string; progress: boolean; changed?: boolean; tested?: boolean }
+export interface ToolResult {
+  ok: boolean; output: string; progress: boolean; changed?: boolean; tested?: boolean;
+  /** The command ran to completion with an exit code: a failure is a known outcome, not an uncertain one. */
+  settled?: boolean;
+}
 export interface ModelTurn { call?: ToolRequest; finish?: string; text?: string; tokens?: number }
 export interface ModelClient {
   next(input: { goal: string; observations: string[]; guidance?: string; mcpTools?: string[] }): Promise<ModelTurn>;
@@ -404,7 +408,9 @@ export class MissionRunner {
         if (threw && uncertain) {
           return stop('needs_approval', 'Tool threw during a potentially effectful action; outcome must be reconciled');
         }
-        if (uncertain && !result.ok) {
+        // A test run that exited with a failing code is evidence (the planner often asks to see the
+        // failure first); only an interrupted, timed-out or unstarted effect stays uncertain.
+        if (uncertain && !result.ok && !(name === 'verify' && result.settled)) {
           return stop('needs_approval', 'Side-effecting tool failed with an uncertain outcome; reconcile before retrying');
         }
         state.pendingAction = undefined;
