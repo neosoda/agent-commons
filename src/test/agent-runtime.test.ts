@@ -82,6 +82,18 @@ describe('bounded local agent runtime',()=>{
       }
     }finally{f.cleanup();}
   });
+  it('treats "." segments as the current directory without opening protected paths',async()=>{
+    const f=fixture();try{
+      fs.mkdirSync(path.join(f.root,'.git','hooks'),{recursive:true});
+      const tool=new WorkspaceTools(f.root,true,false);
+      for(const p of ['.','./','']){
+        const r=await tool.execute({name:'list_files',arguments:{path:p}});
+        assert.equal(r.ok,true,p);
+      }
+      for(const p of ['./.git','./.git/hooks','./../x','.././x','./.env','a/./../../x'])
+        assert.equal((await tool.execute({name:p.includes('git')?'list_files':'read_file',arguments:{path:p}})).ok,false,p);
+    }finally{f.cleanup();}
+  });
   it('reports filesystem failures without absolute private paths',async()=>{
     const f=fixture();try{
       const tool=new WorkspaceTools(f.root,true,false);
@@ -114,11 +126,12 @@ describe('bounded local agent runtime',()=>{
       const first=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'})]),
         new WorkspaceTools(f.root,false,false),{...shortLimits,maxSteps:1}).run(state);
       assert.equal(first.calls,1);
-      const second=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'})]),
+      // The reloaded model lost the file content: one re-read is allowed, the next one blocks.
+      const second=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'}),request('read_file',{path:'a.ts'})]),
         new WorkspaceTools(f.root,false,false),shortLimits).run(f.store.load(state.id));
       assert.equal(second.status,'blocked');
       assert.match(second.reason,/Repeated identical/);
-      assert.equal(second.calls,1);
+      assert.equal(second.calls,2);
     }finally{f.cleanup();}
   });
   it('retains the stagnation counter when reloading a checkpoint',async()=>{
@@ -285,6 +298,17 @@ describe('bounded local agent runtime',()=>{
         request('verify',{check:'test'}),{finish:'Code changed and test executed'}];
       const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix the value'));
       assert.equal(r.status,'completed');assert.equal(r.tested,true);
+    }finally{f.cleanup();}
+  });
+  it('treats a completed failing test run as evidence, not as an uncertain effect',async()=>{
+    const f=fixture();try{
+      const check="process.exit(require('fs').readFileSync('a.ts','utf8').includes('3')?0:1)";
+      fs.writeFileSync(path.join(f.root,'package.json'),JSON.stringify({private:true,scripts:{test:`node -e "${check}"`}}));
+      const turns=[request('verify',{check:'test'}),request('read_file',{path:'a.ts'}),
+        request('write_file',{path:'a.ts',content:'export const x = 3;\n'}),
+        request('verify',{check:'test'}),{finish:'Failure reproduced, fixed and re-tested'}];
+      const r=await new MissionRunner(f.store,sequence(turns),new WorkspaceTools(f.root,true,true),shortLimits).run(f.store.create('Fix the value'));
+      assert.equal(r.status,'completed');assert.equal(r.tested,true);assert.equal(r.pendingAction,undefined);
     }finally{f.cleanup();}
   });
   it('keeps tests opt-in and exposes honest check results',async()=>{
