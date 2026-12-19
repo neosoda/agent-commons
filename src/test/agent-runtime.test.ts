@@ -126,11 +126,12 @@ describe('bounded local agent runtime',()=>{
       const first=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'})]),
         new WorkspaceTools(f.root,false,false),{...shortLimits,maxSteps:1}).run(state);
       assert.equal(first.calls,1);
-      const second=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'})]),
+      // The reloaded model lost the file content: one re-read is allowed, the next one blocks.
+      const second=await new MissionRunner(f.store,sequence([request('read_file',{path:'a.ts'}),request('read_file',{path:'a.ts'})]),
         new WorkspaceTools(f.root,false,false),shortLimits).run(f.store.load(state.id));
       assert.equal(second.status,'blocked');
       assert.match(second.reason,/Repeated identical/);
-      assert.equal(second.calls,1);
+      assert.equal(second.calls,2);
     }finally{f.cleanup();}
   });
   it('retains the stagnation counter when reloading a checkpoint',async()=>{

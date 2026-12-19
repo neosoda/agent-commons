@@ -216,6 +216,9 @@ export class MissionRunner {
     // A second opinion is useful only if the local run has progressed since the previous one.
     let evidenceAtLastAdvice = -1;
     const liveObservations = state.observations.slice(-12);
+    // Checkpoints keep only hashes of tool output, so after a reload the model has lost what it read.
+    // Each read already seen before this run may be replayed once; a further repetition still blocks.
+    const rereadableAfterReload = new Set(Object.keys(state.fingerprints));
     const stop = (status: MissionStatus, reason: string) => { state.status = status; state.reason = short(reason); this.store.save(state); return state; };
     const processControl = (): MissionState | null => {
       const command = this.store.readControl(state.id);
@@ -355,7 +358,9 @@ export class MissionRunner {
         }
         const fingerprint = SHA(`${state.revision}:${name}:${JSON.stringify(args)}`);
         state.fingerprints[fingerprint] = (state.fingerprints[fingerprint] ?? 0) + 1;
-        if (state.fingerprints[fingerprint] >= 2) {
+        const rereadAfterReload = (name === 'read_file' || name === 'list_files') &&
+          state.fingerprints[fingerprint] === 2 && rereadableAfterReload.delete(fingerprint);
+        if (state.fingerprints[fingerprint] >= 2 && !rereadAfterReload) {
           if (!escalate('identical action repeated without workspace change')) return stop('blocked', 'Repeated identical action detected');
           continue;
         }
