@@ -172,6 +172,25 @@ describe('Agent Commons - Intensive Hardening & Security Test Suite', () => {
   });
 
   describe('3. Paths with Spaces, Parentheses & Special Characters', () => {
+    it('protects opted-out Codex while synchronizing other clients even with force', () => {
+      const ctx = createEnvironmentContext({ homeDir: sandboxDir });
+      writeSkill(ctx.centralSkillsDir, 'shared-skill');
+      fs.writeFileSync(ctx.centralMcpPath, JSON.stringify({ mcpServers: { legacy: { command: 'legacy' } } }));
+      const codex = path.join(sandboxDir, '.codex');
+      fs.mkdirSync(codex, { recursive: true });
+      fs.mkdirSync(path.join(sandboxDir, '.claude'), { recursive: true });
+      const config = path.join(codex, 'config.toml');
+      const original = 'model = "gpt-6.1-terra"\n[mcp_servers.sentinelbrain]\ncommand = "existing"\n';
+      fs.writeFileSync(config, original);
+      fs.writeFileSync(path.join(codex, 'agent-commons-no-sync'), '');
+      const report = runSync(ctx, { force: true, adopt: true });
+      assert.equal(report.errors.length, 0);
+      assert.equal(fs.readFileSync(config, 'utf8'), original);
+      assert.equal(report.mcpResults.some((item) => item.agentId === 'codex'), false);
+      assert.equal(report.skillResults.some((item) => item.agentId === 'codex'), false);
+      assert.equal(inspectPath(path.join(sandboxDir, '.claude', 'skills', 'shared-skill')).state, 'link');
+      assert.equal(report.mcpResults.some((item) => item.agentId === 'claude-code'), true);
+    });
     it('synchronizes skills and MCP configs when home path contains spaces and special characters', () => {
       const specialHome = path.join(sandboxDir, 'User Name (Dev & QA) [2026]');
       fs.mkdirSync(specialHome, { recursive: true });
