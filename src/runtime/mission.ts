@@ -20,8 +20,10 @@ export interface ToolResult {
   invalidates?: boolean;
 }
 export interface ModelTurn { call?: ToolRequest; finish?: string; text?: string; tokens?: number }
+/** One live observation, with the call that produced it. Held in memory only, never checkpointed. */
+export interface LiveTurn { text: string; call?: ToolRequest }
 export interface ModelClient {
-  next(input: { goal: string; observations: string[]; guidance?: string; mcpTools?: string[] }): Promise<ModelTurn>;
+  next(input: { goal: string; observations: string[]; history?: LiveTurn[]; guidance?: string; mcpTools?: string[] }): Promise<ModelTurn>;
   /** Optional local-only plan; this is never treated as proof of progress. */
   plan?(goal: string): Promise<{ steps: string[]; tokens?: number }>; 
   /** Advisory-only fallback; never grants the cloud permission to execute workspace tools. */
@@ -220,7 +222,7 @@ export class MissionRunner {
     let usingCloud = false;
     // A second opinion is useful only if the local run has progressed since the previous one.
     let evidenceAtLastAdvice = -1;
-    const liveObservations = state.observations.slice(-12);
+    const live: LiveTurn[] = state.observations.slice(-12).map(text => ({ text }));
     // Checkpoints keep only hashes of tool output, so after a reload the model has lost what it read.
     // Each read already seen before this run may be replayed once; a further repetition still blocks.
     const rereadableAfterReload = new Set(Object.keys(state.fingerprints));
@@ -263,7 +265,7 @@ export class MissionRunner {
           evidenceAtLastAdvice === state.evidence) return false;
       usingCloud = true;
       state.observations.push(`Cloud advice requested: local agent blocked (${short(reason, 180)}).`);
-      liveObservations.push(state.observations[state.observations.length - 1]!);
+      live.push({ text: state.observations[state.observations.length - 1]! });
       state.observations = state.observations.slice(-12);
       this.store.save(state);
       return true;
@@ -281,7 +283,7 @@ export class MissionRunner {
         state.steps++;
         state.cloudCalls++;
         // Never expose tool output/source to the cloud unless explicitly opted in.
-        const input = { goal: state.goal, observations: (this.allowCloudSource ? liveObservations : state.observations).slice(-6) };
+        const input = { goal: state.goal, observations: (this.allowCloudSource ? live.map(turn => turn.text) : state.observations).slice(-6) };
         let advice: { text: string; tokens?: number };
         try {
           if (this.cloud!.advise) advice = await this.cloud!.advise(input);
@@ -302,7 +304,7 @@ export class MissionRunner {
         evidenceAtLastAdvice = state.evidence;
         state.observations.push(`Cloud advice received; sha256=${SHA(suggestion).slice(0, 12)}; bytes=${Buffer.byteLength(suggestion)}`);
         state.observations = state.observations.slice(-12);
-        liveObservations.push(`Cloud advice (untrusted, must be verified): ${suggestion}`);
+        live.push({ text: `Cloud advice (untrusted, must be verified): ${suggestion}` });
         state.idleSteps = 0;
         usingCloud = false; // Return execution and all tool permissions to the local model.
         this.store.save(state);
@@ -310,7 +312,7 @@ export class MissionRunner {
       }
       let turn: ModelTurn;
       state.steps++;
-      try { turn = await this.local.next({ goal: state.goal, observations: liveObservations.slice(-6),
+      try { turn = await this.local.next({ goal: state.goal, observations: live.slice(-6).map(entry => entry.text), history: live.slice(-6),
         guidance: [this.extensions.guidance ?? '', state.plan?.length ?
           'LOCAL PLAN (unverified, adapt based on tool evidence):\n' + state.plan.join('\n') : '']
           .filter(Boolean).join('\n\n'), mcpTools: this.extensions.mcpTools }); }
@@ -324,7 +326,7 @@ export class MissionRunner {
         }
         state.idleSteps++;
         state.observations.push('Model request failed; no action performed');
-        liveObservations.push('Model request failed; no action performed');
+        live.push({ text: 'Model request failed; no action performed' });
         this.store.save(state);
         if (state.idleSteps >= 2 && !escalate('model unavailable')) return stop('blocked', 'Model requests failed repeatedly');
         continue;
@@ -347,7 +349,7 @@ export class MissionRunner {
       if (!turn.call) {
         state.idleSteps++;
         state.observations.push('Model returned no usable action');
-        liveObservations.push('Model returned no usable action');
+        live.push({ text: 'Model returned no usable action' });
       } else {
         const name = turn.call.name;
         const args = turn.call.arguments;
@@ -451,7 +453,7 @@ export class MissionRunner {
         const digest = SHA(result.output).slice(0, 12);
         state.observations.push(`${name}: ${result.ok ? 'ok' : 'failed'}; output_sha256=${digest}; bytes=${Buffer.byteLength(result.output)}; changed=${!!result.changed}; tested=${!!result.tested}`);
         // Name the call (never written content) so a small model knows which file an output came from.
-        liveObservations.push(`${name} ${describeCall(name, args)}: ${result.ok ? 'ok' : 'failed'}; ${short(result.output, 11000)}`);
+        live.push({ call: turn.call, text: `${name} ${describeCall(name, args)}: ${result.ok ? 'ok' : 'failed'}; ${short(result.output, 11000)}` });
       }
       state.observations = state.observations.slice(-12);
       this.store.save(state);
