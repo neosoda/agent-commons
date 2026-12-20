@@ -25,7 +25,7 @@
         "unified-memory",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj", "sentinelbrain"],
+      "mcpEnabled": ["xerj", "sentinelbrain"],
       "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "playwright", "git"],
       "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
       "pluginsDisabled": [
@@ -83,7 +83,7 @@
         "typescript-patterns",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj", "sentinelbrain", "github"],
+      "mcpEnabled": ["xerj", "sentinelbrain", "github"],
       "mcpDisabled": ["context-mode", "filesystem", "fetch", "MCP_DOCKER", "playwright", "git"],
       "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled"],
       "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag", "computer-use@openai-bundled", "unified-computer-use@openai-bundled"]
@@ -100,7 +100,7 @@
         "webapp-testing",
         "verification-loop"
       ],
-      "mcpEnabled": ["serena", "xerj", "playwright"],
+      "mcpEnabled": ["xerj", "playwright"],
       "mcpDisabled": ["context-mode", "filesystem", "fetch", "github", "MCP_DOCKER", "git"],
       "pluginsEnabled": ["codex-app-tools@openai-bundled", "plan@openai-bundled", "browser@openai-bundled", "chrome@openai-bundled", "visualize@openai-bundled"],
       "pluginsDisabled": ["tokeneconomizer@tokeneconomizer", "brag@brag"]
