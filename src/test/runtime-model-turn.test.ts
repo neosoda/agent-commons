@@ -61,6 +61,44 @@ describe('model turns for small local models', () => {
     } finally { fs.rmSync(home, { recursive: true, force: true }); }
   });
 
+  it('replays results as native call/result pairs, with notes attached to the previous message', async () => {
+    let body: { messages: Array<Record<string, any>> } | undefined;
+    const server = http.createServer((req, res) => {
+      let raw = '';
+      req.on('data', chunk => { raw += chunk; });
+      req.on('end', () => { body = JSON.parse(raw); res.end(JSON.stringify({ choices: [{ message: { content: 'x' } }] })); });
+    });
+    await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
+    try {
+      const port = (server.address() as { port: number }).port;
+      const model = new OpenAICompatibleModel({ url: `http://127.0.0.1:${port}/v1/chat/completions`, model: 'm' });
+      const call = { name: 'write_file' as const, arguments: { path: 'a.ts', content: 'x = 1;' } };
+      await model.next({ goal: 'g', observations: [], history: [
+        { text: 'resumed' }, { call, text: 'write_file: ok' }, { text: 'Model returned no usable action' }] });
+      const messages = body!.messages;
+      assert.deepEqual(messages.map(m => m['role']), ['system', 'user', 'assistant', 'tool']);
+      assert.match(messages[1]!['content'], /NOTE: resumed$/);
+      assert.match(messages[2]!['tool_calls'][0].id, /^[a-zA-Z0-9]{9}$/);
+      assert.equal(messages[2]!['tool_calls'][0].id, messages[3]!['tool_call_id']);
+      assert.deepEqual(JSON.parse(messages[2]!['tool_calls'][0].function.arguments), call.arguments);
+      assert.equal(messages[3]!['content'], 'write_file: ok\n\nNOTE: Model returned no usable action');
+    } finally { await new Promise(resolve => server.close(resolve)); }
+  });
+
+  it('never checkpoints written content kept in the live history', async () => {
+    const home = fs.mkdtempSync(path.join(os.tmpdir(), 'agent-live-'));
+    try {
+      const project = path.join(home, 'project');
+      fs.mkdirSync(path.join(project, '.git'), { recursive: true });
+      const turns = [{ call: { name: 'write_file' as const, arguments: { path: 'a.ts', content: 'PRIVATE_BODY = 2;\n' } } }, { finish: 'done' }];
+      const store = new MissionStore(path.join(home, 'missions'));
+      const tools = new WorkspaceTools(project, true, false);
+      const state = store.create('Edit a.ts', tools.workspaceId);
+      await new MissionRunner(store, { next: async () => turns.shift()! }, tools).run(state);
+      assert.equal(fs.readFileSync(path.join(home, 'missions', `${state.id}.json`), 'utf8').includes('PRIVATE_BODY'), false);
+    } finally { fs.rmSync(home, { recursive: true, force: true }); }
+  });
+
   it('bounds the description of a call', () => {
     assert.equal(describeCall('read_file', { path: 'x'.repeat(500) }).length, 200);
     assert.equal(describeCall('verify', undefined), '{}');
