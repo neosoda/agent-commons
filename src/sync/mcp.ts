@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import type { SnapshotSession } from '../core/backup.js';
 import { inspectPath, writeFileAtomicSync } from '../core/links.js';
 import { redactSecrets } from '../security/scrubber.js';
@@ -309,6 +310,9 @@ export function syncMcpForAgents(
   );
 
   for (const agent of installedAgents) {
+    // Codex MCP endpoints are machine-specific and managed by the operator.
+    // A shared manifest must not restore retired servers or replace their paths.
+    if (agent.definition.id === 'codex' && inspectPath(path.join(ctx.homeDir, '.codex', 'agent-commons-no-sync')).state !== 'missing') continue;
     const configPath = agent.mcpConfigPath!;
     const format = agent.mcpFormat!;
 
