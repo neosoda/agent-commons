@@ -190,7 +190,7 @@ export function auditProject(root: string, options: { specId?: string; record?: 
 
   const known = new Set(listSpecs(root).map(spec => spec.id));
   for (const task of tasks) {
-    const context = { taskId: task.id, ...(task.specId === 'project' ? {} : { specId: task.specId }) };
+    const context = { taskId: task.id, ...(known.has(task.specId) || task.specId !== 'project' ? { specId: task.specId } : {}) };
     if (options.specId && task.specId !== options.specId) continue;
     if (!isTaskId(task.id)) add('error', 'invalid-task-id', 'A task ID does not follow the T-001 format.', context);
     if (task.specId !== 'project' && !known.has(task.specId)) add('error', 'unknown-spec', `Task ${task.id} refers to a specification that does not exist.`, context);
