@@ -11,8 +11,8 @@ import {
 export const STORE = ['.agent-commons', 'sdd'] as const;
 export const LEGACY_STORE = '.sentinel-sdd';
 export const STORE_LABEL = STORE.join('/');
-/** The integrity key and transient files must never reach Git. */
-export const STORE_GITIGNORE = 'integrity.key\n.lock\n*.tmp-*\n';
+/** Key, evidence, audits and logs stay on this machine: raw outputs prove nothing without the key. */
+export const STORE_GITIGNORE = ['integrity.key', 'audits/', 'validations/', 'logs/', '*.log', '.lock', '*.tmp-*', ''].join('\n');
 const MAX_JSON = 8 * 1024 * 1024;
 
 export const sha256 = (data: string | Buffer): string => crypto.createHash('sha256').update(data).digest('hex');

@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `agent-commons sdd doctor` lists Sentinel SDD leftovers without removing them.
 
 ### Changed
+- SDD: audits, validations, logs and the integrity key are ignored by Git by default (`sdd init`, `sdd migrate`) and kept on disk. In another clone, a completed task asks for its checks again. Existing projects keep their own `.gitignore`; see the [guide](docs/SDD.md#fichiers).
 - Compared with Sentinel SDD: evidence that predates a later change is a warning instead of an error; evidence signed on another machine is reported as unverifiable instead of tampered; identical audits are not recorded twice; evidence no longer stores local paths; a `|` in a task title no longer triggers a false drift.
 
 ### Fixed

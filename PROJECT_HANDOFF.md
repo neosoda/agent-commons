@@ -23,7 +23,7 @@
 
 - Marketplace Claude native : six packs optionnels, sélection initiale de 52 skills embarqués, générés depuis le catalogue ; XERJ local préinstallé uniquement dans le pack MCP. Contrôle de dérive `npm run marketplace:check` ; recette réelle Claude Code/Cowork et handshake MCP non attestés. [Guide](docs/CLAUDE_MARKETPLACE.md).
 
-- Module SDD natif optionnel (`src/sdd/`, `agent-commons sdd`, onglet Specs / SDD, skill `spec-driven-development`) : reprend Sentinel SDD, avec migration prévisualisée. [Guide](docs/SDD.md). À faire par l'opérateur : migrer les projets existants avant de supprimer l'ancien dépôt.
+- Module SDD natif optionnel (`src/sdd/`, `agent-commons sdd`, onglet Specs / SDD, skill `spec-driven-development`) : remplace Sentinel SDD, dont les projets sont migrés et l'ancien CLI retiré. Audits, validations, journaux et clé restent hors de Git. [Guide](docs/SDD.md).
 
 - Maintenance : Dependabot cible uniquement les dépendances propres au dépôt et les GitHub Actions. Les dépendances embarquées sous `skills/` et `plugins/` sont mises à jour par réingestion amont épinglée, pas par modification directe des snapshots.
 

@@ -209,7 +209,7 @@ export function auditProject(root: string, options: { specId?: string; record?: 
     }
     if (task.status === 'done' && !taskEvidence(task, evidence, fingerprint).length) {
       if (taskEvidence(task, evidence, null).length) add('warning', 'stale-evidence', `Evidence of completed task ${task.id} predates the current project state.`, context);
-      else add('error', 'missing-evidence', `Completed task ${task.id} has no verified evidence.`, context);
+      else add('error', 'missing-evidence', `Completed task ${task.id} has no verified evidence on this machine. Run its checks again.`, context);
     }
   }
   for (const spec of specs) {
@@ -299,7 +299,7 @@ function run(command: string[], cwd: string, timeoutMs: number): Promise<RunResu
   });
 }
 
-/** Evidence may be committed: strip known secret formats, sensitive environment values and local paths. */
+/** Evidence may still be shared or force-added: strip known secret formats, sensitive environment values and local paths. */
 export function scrubOutput(output: string, root: string, env: NodeJS.ProcessEnv = process.env): string {
   let result = output;
   for (const [name, value] of Object.entries(env)) {
