@@ -121,6 +121,9 @@ try {
 
   await page.locator('[data-page="sdd"]').click();
   await body.getByText('Brief for an assistant').waitFor();
+  await page.locator('#sdd-add-box summary').click();
+  await page.waitForLoadState('networkidle');
+  assert.ok(await page.locator('#sdd-path').isVisible(), 'a reload keeps the opened form');
   await add(legacy);
   await body.getByText('Import this Sentinel SDD project').waitFor();
   await shot('migration');

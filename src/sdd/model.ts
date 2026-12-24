@@ -15,7 +15,7 @@ export interface SddConfig { schemaVersion: 1; mode: SddMode; createdAt: string 
 export interface SpecManifest { version: 1; id: string; mode: SddMode; createdAt: string }
 export interface SddTask {
   id: string;
-  /** Specification ID, or `project` for work that belongs to no specification. */
+  /** Specification ID, or `project` for general work. Sentinel SDD also allowed a real `specs/project`. */
   specId: string;
   title: string;
   status: TaskStatus;
@@ -105,7 +105,7 @@ export const documentsForMode = (mode: SddMode): Discipline[] =>
   mode === 'quick' ? ['tasks', 'tests'] : mode === 'standard' ? ['prd', 'trd', 'tasks', 'tests'] : [...DISCIPLINES];
 
 const SPEC_ID = /^[a-z0-9][a-z0-9-]{1,63}$/;
-const RESERVED = /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9]|project)$/;
+const RESERVED = /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])$/;
 export const isSpecId = (value: unknown): value is string =>
   typeof value === 'string' && SPEC_ID.test(value) && !RESERVED.test(value);
 export function specId(value: unknown): string {
