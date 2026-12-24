@@ -15,7 +15,7 @@ In Claude Code (interactive):
 In a terminal: `claude plugin marketplace add neosoda/agent-commons`, then `claude plugin install agent-commons-core@agent-commons`. In a Claude interface that supports adding GitHub marketplaces, enter `neosoda/agent-commons`, then select individual plugins. Desktop/cloud support for local MCP processes may differ.
 
 - **agent-commons-core** (8 skills): Autonomous workflows, Loop Engineering, context budgeting and approval gates.
-- **agent-commons-dev** (12 skills): Development, architecture, tests, release readiness and DevOps.
+- **agent-commons-dev** (13 skills): Spec-driven development, architecture, tests, release readiness and DevOps.
 - **agent-commons-design** (16 skills): UX/UI, visual design systems, accessibility, motion and anti-slop review.
 - **agent-commons-security** (7 skills): Defensive security, threat modeling and dependency review.
 - **agent-commons-marketing** (5 skills): SEO/GEO, marketing psychology, positioning and launch planning.

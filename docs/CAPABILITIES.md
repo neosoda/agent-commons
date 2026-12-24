@@ -11,12 +11,13 @@
 | Capacité | État dans `main` | Preuves et réserve |
 |---|---|---|
 | Détection de 21 environnements et adaptation skills/MCP | Implémentée, tests CI | `src/agents/registry.ts`, `src/test/client-compat.test.ts` ; certaines intégrations réelles non testées |
-| Catalogue 253 skills / 11 références MCP (dont 100x Engineer, XERJ et Sellbird) | Références embarquées, tests CI | `catalog/skills.json`, `src/mcp/catalog.ts` ; **référencé ≠ installé ≠ opérationnel** |
+| Catalogue 254 skills / 11 références MCP (dont 100x Engineer, XERJ et Sellbird) | Références embarquées, tests CI | `catalog/skills.json`, `src/mcp/catalog.ts` ; **référencé ≠ installé ≠ opérationnel** |
 | Extension optionnelle 100x Engineer (`v0.1.1`) et profils `lite`/`standard`/`deep` | Implémentée, testée Windows 11 ; Linux/macOS/Chromium en CI | `src/extensions/hundredx.ts` ([guide](100X_ENGINEER.md)) ; installation SHA-256 sans auto-install tiers ; vérifications bornées ≠ preuve exhaustive |
 | Synchronisation, profils, snapshots, rollback | Implémentés, tests CI | `src/sync/`, `src/core/backup.ts`, tests de sécurité ; conserver les données non gérées |
 | Installation contrôlée skills et packages MCP | Implémentée, tests CI | `src/commands/skill-install.ts`, `src/mcp/extension-manager.ts` ; installation de tiers explicitement approuvée |
 | Diagnostics `doctor` / `mcp probe` | Implémentés ; essais réels ciblés Windows 17/11 | [rapport historique](qa/WINDOWS_REAL_AUDIT_2026-11-17.md) ; non généralisable à tous les MCP |
 | Skill Hub et MCP Control Center | Implémentés, tests CI/Chromium | Interface loopback sans login ; jamais d'exposition LAN brute |
+| Module SDD optionnel : spécifications, tâches, audit, preuves, briefs, migration Sentinel SDD | Implémenté, tests automatisés et Chromium | `src/sdd/`, `src/test/sdd.test.ts`, `scripts/web-sdd-smoke.mjs` ([guide](SDD.md)) ; `verify --run` exécute les scripts du projet sans sandbox ; preuves limitées aux scripts `package.json` |
 | Moteur LM Studio et outils Git bornés | Expérimental, tests simulés | `src/runtime/*` ; aucune recette complète LM Studio/RTX 5070 Ti validée |
 | Sélection de skills installés pour une mission | Expérimental, tests CI | Jusqu'à 2 instructions sélectionnées, budget estimé ~1600 tokens ; pas de chargement massif |
 | Appels MCP par `serveur/outil` autorisé | Expérimental, tests CI | Handshake et tool call ; permissions d'outil, pas sandbox des effets de bord |

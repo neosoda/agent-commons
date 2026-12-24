@@ -22,6 +22,12 @@ Une nouvelle fonctionnalité sur `main` n'est pas automatiquement un correctif l
 - **Diagnostics :** `doctor` inspecte en lecture seule les commandes/chemins ; `mcp probe` exécute **explicitement** le serveur choisi, handshake MCP et appel d'outil seulement s'il est demandé. Un endpoint à auth non disponible peut rester non vérifié. Les launchers Windows à syntaxe dangereuse sont refusés.
 - **Profils MCP :** ils contrôlent les **ajouts synchronisés** et non l'accès réel aux serveurs déjà natifs chez les clients. Ne jamais confondre profil, isolation système et autorisation de l'outil lors d'une mission.
 
+## Module SDD
+
+- L'API web n'atteint que les projets ajoutés explicitement ; racine de lecteur, dossier personnel, données d'Agent Commons, chemins réseau et liens sont refusés. Les écritures comparent l'empreinte SHA-256 ouverte et passent par un verrou inter-processus.
+- `sdd verify --run` exécute les scripts `package.json` du projet avec les droits de l'utilisateur, **sans sandbox** : ne l'autoriser que sur un dépôt de confiance.
+- `integrity.key` et `~/.agents/backups/sdd/` sont privés. La signature des preuves n'authentifie ni une personne ni une machine. [Détails](docs/SDD.md#preuves-et-limites).
+
 ## Sellbird : frontière spécifique
 
 [Sellbird](docs/SELLBIRD.md) est un processus externe manuel, à risque critique. Ses outils peuvent lire des données de contacts et modifier des brouillons ou des états. Utiliser uniquement les outils nécessaires, garder l'approbation humaine et l'autopilot désactivé. Ne jamais donner au modèle un accès au navigateur déjà authentifié : une session ouverte par `dashboard_open` peut approuver des actions. Le profil `outreach` ne constitue pas un contrôle d'accès. Ne pas transférer les données de contacts, les tokens ou les sorties sensibles vers les mémoires et logs partagés.

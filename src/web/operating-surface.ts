@@ -285,7 +285,7 @@ input, textarea { caret-color: var(--g); }
   position: relative;
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   margin: 4px 0 6px;
   padding: 3px;
   overflow-x: auto;
@@ -312,11 +312,11 @@ input, textarea { caret-color: var(--g); }
   z-index: 1;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   border: 0;
   background: transparent;
   color: var(--ink);
-  padding: 9px 15px;
+  padding: 9px 12px;
   min-height: 38px;
   border-radius: var(--radius-control);
   font-weight: 500;

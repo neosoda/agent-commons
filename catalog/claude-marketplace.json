@@ -17,6 +17,7 @@
     "name": "agent-commons-dev",
     "description": "Development, architecture, tests, release readiness and DevOps.",
     "skills": [
+      "spec-driven-development",
       "production-readiness",
       "improve",
       "coding-standards",

@@ -20950,6 +20950,30 @@
       ]
     },
     {
+      "id": "spec-driven-development",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "ref": "f15140b4a8b0d0f8810a7a1f0c8d9e1e541d183f",
+      "path": "skills/spec-driven-development",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/f15140b4a8b0d0f8810a7a1f0c8d9e1e541d183f/LICENSE",
+      "licensePath": "LICENSE",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstreamPath": "LICENSE",
+          "sha": "8cbc9b9821b62e6698074f59a90b0f4361fb0da0",
+          "size": 1083,
+          "mode": "100644"
+        },
+        {
+          "path": "SKILL.md",
+          "upstreamPath": "skills/spec-driven-development/SKILL.md",
+          "sha": "54bfeaace919cecc7e759dc5ef17488e95b94935",
+          "size": 3222,
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "id": "standup",
       "repository": "https://github.com/thedotmack/claude-mem",
       "ref": "d7c2da3e5f9397b394dbc6b6966f4b261b489f7b",

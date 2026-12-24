@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Optional native [Spec-Driven Development module](docs/SDD.md), absorbing Sentinel SDD: `agent-commons sdd` (quick/standard/full specifications, tasks, deterministic audit, signed evidence, reviews, briefs, handoffs), a **Specs / SDD** tab in the Skill Hub, and the `spec-driven-development` skill (catalog and Claude `agent-commons-dev` pack).
+- `agent-commons sdd migrate`: previewed, backed-up, idempotent import of `.sentinel-sdd/` projects. The source folder and `specs/` are never modified, and evidence signed by Sentinel SDD stays verifiable.
+- `agent-commons sdd doctor` lists Sentinel SDD leftovers without removing them.
+
+### Changed
+- Compared with Sentinel SDD: evidence that predates a later change is a warning instead of an error; evidence signed on another machine is reported as unverifiable instead of tampered; identical audits are not recorded twice; evidence no longer stores local paths; a `|` in a task title no longer triggers a false drift.
+
 ## [0.6.2] - 2026-12-12
 
 ### Added

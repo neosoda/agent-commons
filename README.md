@@ -15,7 +15,7 @@
 
 Agent Commons centralise vos **skills**, vos serveurs **MCP** et leur synchronisation pour Codex, Claude Code, Gemini CLI, Antigravity, OpenCode et d'autres outils. Une interface locale, un catalogue consultable, des opérations prévisualisées et des sauvegardes : plus besoin de tout reconfigurer à la main.
 
-**Catalogue vérifié le 12 décembre 2026 :** 21 environnements IA reconnus, 253 **références** de skills (36 dépôts, dont **248** intégrés hors ligne sous `skills/` et 13 compétences [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 épinglées), 11 **références** MCP (dont XERJ et Sellbird). Les 5 exceptions restantes sont documentées dans [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Référence release : [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
+**Catalogue vérifié le 24 décembre 2026 :** 21 environnements IA reconnus, 254 **références** de skills (36 dépôts, dont **248** intégrés hors ligne sous `skills/` et 13 compétences [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 épinglées), 11 **références** MCP (dont XERJ et Sellbird). Les 5 exceptions restantes sont documentées dans [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Référence release : [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
 
 > **État de la release :** [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2) aligne la version du package sur le tag `v0.6.2` et publie la bibliothèque hors ligne de **248 / 253 skills** ainsi que le moteur d'ingestion durci. Le moteur de missions reste **expérimental** (sans sandbox OS ni recette matérielle LM Studio/RTX complète) ; l'archive Windows portable est **non signée** et la publication npm dépend du bootstrap OIDC (`NPM_PUBLISH_ENABLED=true`). Voir [capacités et preuves](docs/CAPABILITIES.md).
 
@@ -59,6 +59,7 @@ Un premier essai sans modifier votre compte est possible avec `--home <dossier-d
 - **Configurer plusieurs clients :** détecter leurs formats natifs, synchroniser les skills et MCP sélectionnés, gérer les profils, restaurer les snapshots.
 - **Découvrir sans tout charger :** chercher dans le catalogue, router par métadonnées, ne charger que le `SKILL.md` pertinent. Aucun catalogue de skills injecté dans le prompt.
 - **Gérer les extensions :** installer/mettre à jour les skills approuvés et certains packages MCP épinglés via l'Extension Manager, puis les **configurer et synchroniser séparément**. Les MCP installés ne sont pas automatiquement utilisables.
+- **Cadrer un projet (optionnel) :** spécifications proportionnées, tâches, audits de traçabilité, preuves signées et briefs pour tout assistant, dans le dossier du projet (`agent-commons sdd`, onglet **Specs / SDD**). [Guide SDD et migration depuis Sentinel SDD](docs/SDD.md).
 - **Piloter des missions locales (expérimental sur `main`) :** modèle LM Studio compatible OpenAI, outils autorisés, plan, mémoire SQLite FTS5 par dépôt, file persistante, worker et Mission Control. Les autres CLI IA n'émettent que des **avis facultatifs**, pas des tâches déléguées en parallèle.
 
 ```bash
@@ -91,6 +92,7 @@ Le skill original [Production Readiness v1.1](skills/production-readiness/SKILL.
 | Architecture et choix validés | [Architecture](docs/ARCHITECTURE.md) · [Décisions](docs/DECISIONS.md) |
 | Fonctions disponibles, preuves, limites | [Capacités](docs/CAPABILITIES.md) |
 | Skills, MCP, routage et permissions | [Skills & MCP](docs/SKILLS_AND_MCP.md) · [Extension Manager](docs/EXTENSION_MANAGER.md) |
+| Spécifier et vérifier un projet (SDD) | [Guide SDD](docs/SDD.md) |
 | Exécuter une mission autonome | [Runtime](docs/AGENT_RUNTIME.md) |
 | Sécurité et suites techniques | [SECURITY.md](SECURITY.md) · [Roadmap](docs/ROADMAP.md) |
 | Diagnostiquer et tester | [Diagnostics](docs/DIAGNOSTICS.md) · [Recette Windows](docs/qa/RELEASE_ACCEPTANCE.md) |
@@ -109,7 +111,7 @@ Agent Commons reste **indépendant de SentinelBrain**. Un profil de poste Sentin
 Le code Agent Commons est sous [licence MIT](LICENSE). Le catalogue référence des projets tiers **sans en absorber la licence ni présumer leur innocuité**. Tous les auteurs, sources et licences déclarées restent crédités dans l'[index détaillé](docs/skills/README.md). Les intégrations propres à un projet ont aussi leurs guides sous `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-Le catalogue public référence **253 skills provenant de 36 dépôts sources**. Le catalogue contient des métadonnées et une bibliothèque locale en cours de constitution ; Agent Commons n'installe pas automatiquement les skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
+Le catalogue public référence **254 skills provenant de 36 dépôts sources**. Le catalogue contient des métadonnées et une bibliothèque locale en cours de constitution ; Agent Commons n'installe pas automatiquement les skills. Les licences sont indiquées pour chaque skill épinglé dans [l'index complet](docs/skills/README.md) ; si plusieurs licences figurent pour un dépôt, vérifiez celle applicable à chaque skill.
 
 | Dépôt source | Auteur / responsable | Skills référencés | Licence(s) déclarée(s) |
 |:--|:--|--:|:--|
@@ -133,7 +135,7 @@ Le catalogue public référence **253 skills provenant de 36 dépôts sources**.
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | Anton Biletskiy-Volokh | 4 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | 5 | MIT |
 | [morellid/ai-act-skill](https://github.com/morellid/ai-act-skill) | Davide Morelli | 1 | MIT |
-| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 4 | MIT |
+| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 5 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Next Level Builder | 7 | Apache-2.0 / MIT |
 | [ninjasweb/video-engine-skill](https://github.com/ninjasweb/video-engine-skill) | ninjasweb | 1 | MIT |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | Noam Dorr | 1 | MIT |

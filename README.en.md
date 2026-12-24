@@ -15,7 +15,7 @@
 
 Agent Commons centralizes your **skills**, **MCP** servers and synchronization for Codex, Claude Code, Gemini CLI, Antigravity, OpenCode and other clients. A local interface, discoverable catalog, previewed operations and backups make repetitive setup unnecessary.
 
-**Verified baseline, December 12, 2026:** 21 recognized AI environments, 253 skill **references** (36 repositories, including **248** bundled offline under `skills/` and 13 pinned [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 modes), 11 MCP **references** (including XERJ and Sellbird). The 5 remaining exceptions are documented in [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Release reference: [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
+**Verified baseline, December 24, 2026:** 21 recognized AI environments, 254 skill **references** (36 repositories, including **249** bundled offline under `skills/` and 13 pinned [100x Engineer](docs/100X_ENGINEER.md) v0.1.1 modes), 11 MCP **references** (including XERJ and Sellbird). The 5 remaining exceptions are documented in [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Release reference: [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2).
 
 > **Release status:** [v0.6.2](https://github.com/neosoda/agent-commons/releases/tag/v0.6.2) aligns the package version with tag `v0.6.2` and ships the **248 / 253** offline bundled skill library and hardened ingestion engine. The mission runtime remains **experimental** (no strong OS sandbox and no completed LM Studio/RTX hardware acceptance); the Windows portable ZIP is **unsigned**, and npm publication depends on OIDC Trusted Publisher bootstrap (`NPM_PUBLISH_ENABLED=true`). See [capabilities and evidence](docs/CAPABILITIES.md).
 
@@ -59,6 +59,7 @@ Try with `--home <test-directory>` first to avoid affecting your regular profile
 - **Configure clients:** detect native formats, synchronize selected skills/MCP entries, manage profiles and restore snapshots.
 - **Discover without context bloat:** search the catalog, rank metadata and load only the relevant `SKILL.md`. The complete skill catalog is not injected into a prompt.
 - **Manage extensions:** install/update reviewed skills and selected pinned MCP packages through Extension Manager, then **configure and synchronize separately**. Installed does not imply callable.
+- **Frame a project (optional):** proportionate specifications, tasks, traceability audits, signed evidence and briefs for any assistant, stored in the project folder (`agent-commons sdd`, **Specs / SDD** tab). `agent-commons sdd --help` is the full reference; `agent-commons sdd migrate` previews the import of a Sentinel SDD project. [Guide (French)](docs/SDD.md).
 - **Run local missions (experimental on `main`):** OpenAI-compatible LM Studio model, allowed tools, plans, per-repository SQLite FTS5 memory, persistent queue, worker and Mission Control. External AI CLIs can give **optional advice**, not execute delegated coding tasks in parallel.
 
 ```bash
@@ -91,6 +92,7 @@ The original [Production Readiness v1.1](skills/production-readiness/SKILL.md) s
 | Architecture and accepted decisions | [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) |
 | Available features, evidence and limitations | [Capabilities](docs/CAPABILITIES.md) |
 | Skills, MCP, routing and permissions | [Skills & MCP](docs/SKILLS_AND_MCP.md) · [Extension Manager](docs/EXTENSION_MANAGER.md) |
+| Specify and verify a project (SDD) | [SDD guide](docs/SDD.md) |
 | Run an autonomous mission | [Runtime](docs/AGENT_RUNTIME.md) |
 | Safety and next priorities | [SECURITY.md](SECURITY.md) · [Roadmap](docs/ROADMAP.md) |
 | Troubleshooting and QA | [Diagnostics](docs/DIAGNOSTICS.md) · [Windows acceptance](docs/qa/RELEASE_ACCEPTANCE.md) |
@@ -109,7 +111,7 @@ Agent Commons remains **independent of SentinelBrain**. A SentinelBrain workstat
 Agent Commons code is [MIT licensed](LICENSE). The catalog references third-party projects **without absorbing their licenses or claiming they are safe**. All authors, sources and declared licenses remain credited in the [full index](docs/skills/README.md). Project-specific integration guides are also available under `docs/`.
 
 <!-- BEGIN GENERATED SKILL REPOSITORY CREDITS -->
-The curated public catalog references **253 skills across 36 upstream repositories**. The catalog includes metadata and a growing local library; Agent Commons does not automatically install skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
+The curated public catalog references **254 skills across 36 upstream repositories**. The catalog includes metadata and a growing local library; Agent Commons does not automatically install skills. Licenses are recorded per pinned skill in [the full index](docs/skills/README.md); repositories with more than one license must be checked per skill.
 
 | Upstream repository | Author / maintainer | Skill references | Declared license(s) |
 |:--|:--|--:|:--|
@@ -133,7 +135,7 @@ The curated public catalog references **253 skills across 36 upstream repositori
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | Anton Biletskiy-Volokh | 4 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | 5 | MIT |
 | [morellid/ai-act-skill](https://github.com/morellid/ai-act-skill) | Davide Morelli | 1 | MIT |
-| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 4 | MIT |
+| [neosoda/agent-commons](https://github.com/neosoda/agent-commons) | Agent Commons contributors | 5 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Next Level Builder | 7 | Apache-2.0 / MIT |
 | [ninjasweb/video-engine-skill](https://github.com/ninjasweb/video-engine-skill) | ninjasweb | 1 | MIT |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | Noam Dorr | 1 | MIT |

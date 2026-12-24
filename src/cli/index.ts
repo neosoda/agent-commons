@@ -38,6 +38,7 @@ import {
   syncHundredXSkills
 } from '../extensions/hundredx.js';
 import { redactSecrets } from '../security/scrubber.js';
+import { runSddCli, SDD_HELP } from '../sdd/cli.js';
 
 // Read the installed package metadata, rather than shipping a stale hard-coded CLI version.
 const VERSION: string = (JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')) as { version: string }).version;
@@ -66,7 +67,8 @@ COMMANDS:
   mcp probe [server...]   Start MCP servers explicitly and verify the MCP handshake / one tool call
   mcp demo-config         Print a secret-free demo MCP server entry for end-to-end checks
   100x <subcommand>       Manage the optional 100x Engineer CLI, skills, profiles and ledger
-  web                     Open local browser dashboard for skills, profiles and backups
+  sdd <subcommand>        Optional specifications, tasks, audits and evidence for one project
+  web                     Open local browser dashboard for skills, profiles, specifications and backups
   sync                    Synchronize skills and MCP configurations to installed agents
   backup                  Create a point-in-time snapshot of all agent skills and MCP configs
   restore [snapshot-id]   Restore state from a snapshot (defaults to latest snapshot)
@@ -324,6 +326,8 @@ Manages the optional pinned 100x Engineer CLI (v0.1.1, MIT, SHA-256 verified),
 its 13 skills, Lite/Standard/Deep profiles and read-only verification inspection.
 Nothing is downloaded, modified or executed without explicit approval (--yes).
 `.trim();
+    case 'sdd':
+      return SDD_HELP;
     default:
       return getMainHelp();
   }
@@ -1121,6 +1125,13 @@ export async function runCliAsync(argv: string[] = process.argv.slice(2)): Promi
       }
       throw new Error(`Unknown 100x subcommand: ${sub}`);
     } catch (err) {
+      console.error('Error: ' + redactSecrets((err as Error).message));
+      return 1;
+    }
+  }
+  if (argv[0] === 'sdd') {
+    try { return await runSddCli(argv.slice(1)); }
+    catch (err) {
       console.error('Error: ' + redactSecrets((err as Error).message));
       return 1;
     }

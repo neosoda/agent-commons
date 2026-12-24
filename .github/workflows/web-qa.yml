@@ -37,6 +37,8 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Check real browser UX at five viewports
         run: node scripts/web-visual-smoke.mjs
+      - name: Check the Specifications tab in a real browser
+        run: node scripts/web-sdd-smoke.mjs
       - name: Save anonymized browser screenshots
         if: always()
         uses: actions/upload-artifact@v7
