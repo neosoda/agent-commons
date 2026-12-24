@@ -5,6 +5,7 @@ import { inspectPath, removePhysicalDirectorySafe, writeFileAtomicSync } from '.
 import { resolveCommand } from '../mcp/health.js';
 import type { EnvironmentContext } from '../types.js';
 import { isMode, isRecord, SddError, stateProblem, tasksProblem, type SddMode, type SddState, type SddTask } from './model.js';
+import { specFolders } from './workspace.js';
 import { inside, LEGACY_STORE, projectState, readJson, sha256, STORE, STORE_GITIGNORE, storePath, writeJson } from './store.js';
 
 const HISTORY = ['validations', 'audits', 'reviews'] as const;
@@ -107,8 +108,7 @@ function load(root: string): Loaded {
   }
   const files = collect(legacy, '', transient);
   const kept = (file: SourceFile): boolean => ['tasks.json', 'state.json', 'integrity.key'].includes(file.path) || HISTORY.some(folder => file.path.startsWith(folder + '/'));
-  const specs = inside(root, 'specs');
-  if (inspectPath(specs).state === 'directory') counts.specs = fs.readdirSync(specs, { withFileTypes: true }).filter(entry => entry.isDirectory()).length;
+  counts.specs = specFolders(root).length;
   counts.tasks = (tasks as SddTask[]).length;
   counts.handoffs = (state as SddState).sessions.length;
   for (const folder of HISTORY) counts[folder] = files.filter(file => file.path.startsWith(folder + '/')).length;

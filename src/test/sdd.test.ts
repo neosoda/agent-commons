@@ -72,6 +72,22 @@ describe('SDD workspace', () => {
     assert.equal(listSpecs(root)[0]!.manifest, true);
   });
 
+  it('ignores archived folders and keeps a "project" specification from Sentinel SDD visible', () => {
+    initProject(root, 'standard');
+    assert.throws(() => createSpec(root, 'project'), /kept for tasks/);
+    put('specs/archive/notes.md', '# Archive\n');
+    put('specs/draft/prd.md', '# No manifest\n');
+    put('specs/project/sentinel.json', { version: 1, id: 'project', mode: 'standard', createdAt: '2026-10-10T08:00:00.000Z' });
+    for (const name of ['prd', 'trd', 'tasks', 'tests']) put(`specs/project/${name}.md`, 'FR-001 AC-001\n');
+    put('.agent-commons/sdd/tasks.json', [{ id: 'T-001', specId: 'project', title: 'Former', status: 'done', dependsOn: [], requirements: ['FR-001'], acceptance: ['AC-001'], tests: ['Review'], modules: ['specs'] }]);
+    assert.deepEqual(listSpecs(root).map(spec => spec.id), ['draft', 'project']);
+    assert.equal(readDocument(root, 'project', 'prd').content, 'FR-001 AC-001\n');
+    assert.match(agentBrief(root, { taskId: 'T-001' }), /specs\/project\/prd\.md/);
+    const { findings, closures } = auditProject(root, { record: false });
+    assert.ok(findings.length > 0 && findings.every(item => item.specId === 'draft'));
+    assert.ok(closures.some(item => item.specId === 'project' && !item.ready));
+  });
+
   it('refuses stale, empty, oversized and unknown document writes', () => {
     initProject(root, 'standard'); createSpec(root, 'login');
     const opened = readDocument(root, 'login', 'prd');

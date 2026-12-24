@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import { inspectPath, writeFileAtomicSync } from '../core/links.js';
 import {
   DISCIPLINES, documentsForMode, isMode, isRecord, isSpecId, isTaskId, SddError, specId, TASK_PRIORITIES, TASK_STATUSES,
@@ -64,21 +65,26 @@ function readManifest(root: string, id: string): SpecManifest | null {
   return value as unknown as SpecManifest;
 }
 
-export function listSpecs(root: string): SpecSummary[] {
+/** Other folders under `specs/`, such as archived notes, are not specifications: a manifest or a known document is required. */
+export function specFolders(root: string): string[] {
   const directory = inside(root, 'specs');
   if (inspectPath(directory).state !== 'directory') return [];
+  return fs.readdirSync(directory, { withFileTypes: true }).filter(entry => entry.isDirectory() && isSpecId(entry.name) &&
+    ['sentinel.json', ...DISCIPLINES.map(name => name + '.md')].some(name => inspectPath(path.join(directory, entry.name, name)).state !== 'missing'))
+    .map(entry => entry.name).sort();
+}
+
+export function listSpecs(root: string): SpecSummary[] {
   const fallback = loadConfig(root).mode;
-  return fs.readdirSync(directory, { withFileTypes: true })
-    .filter(entry => entry.isDirectory() && isSpecId(entry.name))
-    .map(entry => {
+  return specFolders(root).map(id => {
       let manifest: SpecManifest | null = null;
-      try { manifest = readManifest(root, entry.name); } catch { /* reported by the audit as a missing manifest */ }
+      try { manifest = readManifest(root, id); } catch { /* reported by the audit as a missing manifest */ }
       const mode = manifest?.mode ?? fallback;
       return {
-        id: entry.name, mode, createdAt: manifest?.createdAt ?? '', manifest: Boolean(manifest),
-        missing: documentsForMode(mode).filter(name => inspectPath(inside(root, 'specs', entry.name, name + '.md')).state !== 'file')
+        id, mode, createdAt: manifest?.createdAt ?? '', manifest: Boolean(manifest),
+        missing: documentsForMode(mode).filter(name => inspectPath(inside(root, 'specs', id, name + '.md')).state !== 'file')
       };
-    }).sort((a, b) => a.id.localeCompare(b.id));
+    });
 }
 export function requireSpec(root: string, id: string): SpecSummary {
   const found = listSpecs(root).find(spec => spec.id === specId(id));
@@ -93,6 +99,7 @@ export function createSpec(root: string, id: string, requested?: SddMode): { id:
   requireReady(root);
   return withStoreLock(root, () => {
     const existing = readManifest(root, id);
+    if (id === 'project' && !existing) throw new SddError('The name "project" is kept for tasks without a specification. Choose another ID.');
     const manifest = existing ?? { version: 1 as const, id, mode: requested ?? loadConfig(root).mode, createdAt: new Date().toISOString() };
     fs.mkdirSync(inside(root, 'specs', id), { recursive: true });
     if (!existing) writeJson(inside(root, 'specs', id, 'sentinel.json'), manifest);

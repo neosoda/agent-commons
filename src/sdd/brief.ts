@@ -5,7 +5,7 @@ import { redactSecrets } from '../security/scrubber.js';
 import { documentsForMode, SddError, TASK_STATUSES, type SddTask, type TaskPriority, type TaskStatus } from './model.js';
 import { listEvidence, packageInfo, taskEvidence } from './evidence.js';
 import { loadConfig, loadState, loadTasks, projectState, STORE_LABEL } from './store.js';
-import { requireSpec } from './workspace.js';
+import { requireSpec, specFolders } from './workspace.js';
 
 export interface Suggestion { id: string; title: string; reason: string; priority: TaskPriority }
 export interface Inspection {
@@ -57,7 +57,7 @@ export function agentBrief(root: string, options: BriefOptions = {}): string {
   const task: SddTask | undefined = options.taskId ? tasks.find(item => item.id === options.taskId) : undefined;
   if (options.taskId && !task) throw new SddError('Unknown task.');
   if (task && options.specId && task.specId !== options.specId) throw new SddError('This task belongs to another specification.');
-  const selected = options.specId ?? (task && task.specId !== 'project' ? task.specId : undefined);
+  const selected = options.specId ?? (task && (task.specId !== 'project' || specFolders(root).includes('project')) ? task.specId : undefined);
   const spec = selected ? requireSpec(root, selected) : undefined;
   const { stack, checks, suggestions } = inspectProject(root);
   const last = loadState(root).sessions.at(-1);
