@@ -1,25 +1,7 @@
-# Géré par SentinelCommander AutoPilot
-# Toute modification manuelle sera conservée si la première ligne est retirée.
+# Managed manually: vendored skills are immutable upstream snapshots.
+# Update them through reviewed pinned upstream ingestion, not Dependabot.
 version: 2
 updates:
-  - package-ecosystem: "docker-compose"
-    directory: "/skills/motion-educator/kit/farm"
-    schedule:
-      interval: "monthly"
-      time: "06:00"
-      timezone: "Europe/Paris"
-    open-pull-requests-limit: 3
-    cooldown:
-      default-days: 5
-    groups:
-      minor-et-patch:
-        applies-to: "version-updates"
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
-      securite:
-        applies-to: "security-updates"
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -43,40 +25,7 @@ updates:
         patterns: ["*"]
         update-types: ["major"]
   - package-ecosystem: "npm"
-    directories:
-      - "/"
-      - "/skills/caveman-explore"
-      - "/skills/caveman-learn"
-      - "/skills/motion-educator"
-      - "/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src"
-      - "/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src"
-      - "/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src"
-      - "/skills/saas-product-demo-video/assets/scaffold"
-      - "/skills/simulab"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:00"
-      timezone: "Europe/Paris"
-    open-pull-requests-limit: 3
-    cooldown:
-      default-days: 5
-      semver-major-days: 30
-    groups:
-      minor-et-patch:
-        applies-to: "version-updates"
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
-      securite:
-        applies-to: "security-updates"
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
-  - package-ecosystem: "pip"
-    directories:
-      - "/skills/mcp-builder/scripts"
-      - "/skills/simulab"
-      - "/skills/ui-styling/scripts"
-      - "/skills/ui-styling/scripts/tests"
+    directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"

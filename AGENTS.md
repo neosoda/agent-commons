@@ -18,7 +18,12 @@
 4. MCP uniquement par permission explicite ; distinguer synchronisation des clients et autorisation `--allow-mcp-tool serveur/outil` de mission. Une action à effet incertain requiert inspection humaine avant reprise. Limiter les droits sans bloquer les actions sûres autorisées.
 5. Favoriser réutilisation des modules existants, petite modification testée et récupération/rollback. Ne pas changer le comportement applicatif pour un simple alignement documentaire.
 6. Vérifier `npm ci`, `npm run typecheck`, `npm test`, `npm audit --audit-level=high`, `npm pack --dry-run` et `npm run catalog:check`. Pour toute PR, attendre les **11 contrôles requis par le ruleset de `main`** (6 OS/Node, 3 XERJ réels, Chromium, Windows portable) sur le SHA de tête exact, branche à jour, puis vérifier les checks du nouveau `main` après fusion. Distinguer CI synthétique et essai physique.
-7. Conserver [README FR](README.md) / [EN](README.en.md) synchronisés ; ne pas casser les marqueurs de crédits générés du catalogue ni les licences amont.
+7. Les fichiers `skills/` et les copies générées `plugins/` sont des snapshots tiers verrouillés : ne jamais les mettre à jour directement via Dependabot. Réingérer les versions amont épinglées et régénérer la marketplace. Conserver [README FR](README.md) / [EN](README.en.md) synchronisés ; ne pas casser les marqueurs de crédits générés du catalogue ni les licences amont.
 8. Mettre à jour le [handoff](PROJECT_HANDOFF.md) avec l'état **actuel et concis** et une seule prochaine action vérifiable. Pas de journal chronologique ni de supposition de release, npm, Windows réel ou infrastructure SentinelBrain déployée.
 
 **Lire à la demande :** [diagnostics](docs/DIAGNOSTICS.md), [Extension Manager](docs/EXTENSION_MANAGER.md), [routage](docs/CONTEXT_ROUTING.md) et [recette matérielle](docs/qa/RELEASE_ACCEPTANCE.md). Les documents historiques ne sont pas des instructions actives.
+
+<!-- local-first:start -->
+## Mode Local First (sur demande uniquement)
+Si l'opérateur demande explicitement « Local First » ou « Local First complet », lire [LOCAL-FIRST.md](LOCAL-FIRST.md) et appliquer ce mode de validation sans déroger aux règles de sécurité et aux gates du projet. Sinon, conserver le fonctionnement habituel.
+<!-- local-first:end -->

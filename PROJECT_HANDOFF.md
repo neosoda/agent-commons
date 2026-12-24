@@ -1,5 +1,13 @@
 # Agent Commons — reprise opérationnelle
 
+## Harmonisation Codex — travail local du 19 décembre 2026
+
+- Copie isolée basée sur `main` `24330be45e09a36980b74dbd6c84ee81fac79000`. La copie SentinelBrain associée est `codex-sentinelbrain-harmonisation`, base `cb112505ed472fe881ff870d86ae30ad5792d3e3`. Les changements sont préparés pour revue en PR, sans fusion ni déploiement.
+- Le marqueur `~/.codex/agent-commons-no-sync` protège Codex contre la synchronisation MCP et skills, y compris avec `--force` et `--adopt` ; les autres assistants conservent leur comportement. Les skills déjà présents dans le dossier partagé `~/.agents/skills` restent visibles pour Codex.
+- Sur DEV01, copie isolée sans accès réseau pour l'exécution : typecheck, 328 tests réussis (2 ignorés), contrôles du catalogue et de la marketplace, et `npm pack --dry-run` réussis ; `npm ci` et audit haut niveau réussis (0 vulnérabilité). Les workflows CI distants ne sont pas exécutés pour ces modifications locales.
+- WINDEV01 : clé ED25519 confirmée indépendamment par le propriétaire, accès `sentineldev` non administrateur confirmé. L'accès réseau de ce compte à COMPUTE01:22 et Proxmox:443 reste ouvert ; ne pas y exécuter de code tiers avant correction et nouvelle vérification du cloisonnement.
+- Suite : revoir les deux PR et leurs CI ; fusion et déploiement nécessitent une autorisation distincte. Le profil n'est pas appliqué sur les postes ; les anciennes versions d'Agent Commons ne reconnaissent pas le marqueur.
+
 **État de référence : 12 décembre 2026.** Vérifier les commits, PR et workflows **en direct** avant toute modification ; aucun SHA de ce fichier ne remplace GitHub.
 
 ## État prouvé
@@ -14,6 +22,8 @@
 - Skill original `production-readiness` v1.1 : 93 contrôles, catalogue épinglé, installation/synchronisation explicites ; aucun nouveau moteur, aucun déploiement implicite. La recette sur un projet réel reste à effectuer.
 
 - Marketplace Claude native : six packs optionnels, sélection initiale de 51 skills embarqués, générés depuis le catalogue ; XERJ local préinstallé uniquement dans le pack MCP. Contrôle de dérive `npm run marketplace:check` ; recette réelle Claude Code/Cowork et handshake MCP non attestés. [Guide](docs/CLAUDE_MARKETPLACE.md).
+
+- Maintenance : Dependabot cible uniquement les dépendances propres au dépôt et les GitHub Actions. Les dépendances embarquées sous `skills/` et `plugins/` sont mises à jour par réingestion amont épinglée, pas par modification directe des snapshots.
 
 ## Validation et limites
 

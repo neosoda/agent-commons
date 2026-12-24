@@ -86,9 +86,11 @@ export class WorkspaceTools implements ToolExecutor {
   }
   private safe(input: unknown, file = false): string {
     if (typeof input !== 'string' || input.length > 512 || path.isAbsolute(input) || input.includes('\0') || input.includes(':')) throw new Error('Invalid relative path');
-    const parts = input.replace(/\\/g, '/').split('/');
-    if (parts.some(p => p === '..' || p === '.' || isProtectedPart(p))) throw new Error('Protected path');
-    const resolved = path.resolve(this.root, input || '.');
+    // A lone `.` segment names the current directory (models often send "." or "./src"):
+    // drop it before the checks; `..` and every protected name are still refused.
+    const parts = input.replace(/\\/g, '/').split('/').filter(p => p !== '.');
+    if (parts.some(p => p === '..' || isProtectedPart(p))) throw new Error('Protected path');
+    const resolved = path.resolve(this.root, parts.join('/') || '.');
     if (resolved !== this.root && !resolved.startsWith(this.root + path.sep)) throw new Error('Path escapes workspace');
     let current = this.root;
     for (const part of path.relative(this.root, resolved).split(path.sep).filter(Boolean)) {
@@ -145,7 +147,7 @@ export class WorkspaceTools implements ToolExecutor {
         const parent = path.dirname(file);
         if (!fs.statSync(parent).isDirectory()) throw new Error('Parent must already exist');
         const old = fs.existsSync(file) ? fs.readFileSync(file) : null;
-        if (old && old.equals(Buffer.from(a['content']))) return {ok:true,progress:false,output:'No change'};
+        if (old && old.equals(Buffer.from(a['content']))) return {ok:true,progress:false,output:'No change: the file already has exactly this content. Do not write it again; run verify or finish.'};
         const mode = old ? fs.statSync(file).mode & 0o777 : 0o600;
         const tmp = path.join(parent, `.${path.basename(file)}.${crypto.randomBytes(5).toString('hex')}.tmp`);
         try {
@@ -153,7 +155,7 @@ export class WorkspaceTools implements ToolExecutor {
           fs.renameSync(tmp,file);
         } finally { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); }
         this.revision++;
-        return {ok:true,progress:true,changed:true,output:'Workspace file changed (not committed)'};
+        return {ok:true,progress:true,changed:true,output:'Workspace file changed (not committed). Next: run verify to check the change.'};
       }
       if (call.name === 'verify') {
         if (Object.keys(a).some(k=>k!=='check')) throw new Error('Unexpected argument');
@@ -164,7 +166,9 @@ export class WorkspaceTools implements ToolExecutor {
         const args = check === 'diff' ? ['diff','--check'] : ['run', check === 'test' ? 'test' : 'typecheck'];
         const result = await runFixed(command,args,this.root,check === 'diff' ? 15000 : 120000,signal);
         const key = `verify:${check}:${this.revision}`; const progress = result.code === 0 && !this.seen.has(key); this.seen.add(key);
-        return {ok:result.code===0,progress,tested:result.code===0 && check==='test',output:result.code === 0 ? `${check}: passed` : `${check}: failed; ${result.output.slice(0,2000)}`};
+        return {ok:result.code===0,progress,tested:result.code===0 && check==='test',settled:result.code>=0,
+          // A failing check contradicts an earlier green test run; an absent script says nothing.
+          invalidates:check!=='diff' && result.code>0 && !/missing script/i.test(result.output),output:result.code === 0 ? `${check}: passed. If the task is complete, call finish now with a short summary; do not repeat this check.` : `${check}: failed; ${result.output.slice(0,2000)}`};
       }
       throw new Error('Unknown tool');
     } catch (err) { return {ok:false,progress:false,output:toolError(err)}; }

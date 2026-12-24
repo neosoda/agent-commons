@@ -109,7 +109,8 @@ export function syncSkillsForAgents(
   const adopt = Boolean(options.adopt);
   const selected = options.skillFilter === undefined ? null : new Set(options.skillFilter);
 
-  const installedAgents = agents.filter((a) => a.installed && a.definition.skillsSupported !== false);
+  const installedAgents = agents.filter((a) => a.installed && a.definition.skillsSupported !== false &&
+    !(a.definition.id === 'codex' && inspectPath(path.join(ctx.homeDir, '.codex', 'agent-commons-no-sync')).state !== 'missing'));
 
   // Guard against centralSkillsDir itself being a symlink/file
   const centralDirInfo = inspectPath(ctx.centralSkillsDir);

@@ -96,7 +96,7 @@ The original [Production Readiness v1.1](skills/production-readiness/SKILL.md) s
 | Troubleshooting and QA | [Diagnostics](docs/DIAGNOSTICS.md) · [Windows acceptance](docs/qa/RELEASE_ACCEPTANCE.md) |
 | Release history and old source documents | [Changelog](CHANGELOG.md) · [Archives](docs/archive/INDEX.md) |
 
-Agent Commons remains **independent of SentinelBrain**: an external-PC model provider, distributing skills/MCP across a LAN, and shared services are **future integration ideas**, not a claimed deployment.
+Agent Commons remains **independent of SentinelBrain**. A SentinelBrain workstation profile can protect Codex from skills and MCP synchronization with `~/.codex/agent-commons-no-sync`; other assistants continue to synchronize. Skills already in `~/.agents/skills` remain visible to clients that read that directory natively. This integration does not mean a deployment has taken place.
 
 **[Uizze free skills](docs/UIZZE.md)**: five pinned UI/UX workflows without a subscription; no Uizze MCP, account or premium resources installed.
 
