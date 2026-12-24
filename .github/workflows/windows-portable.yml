@@ -34,7 +34,7 @@ jobs:
         shell: pwsh
         run: ./scripts/build-windows-portable.ps1
       - name: Upload Windows portable ZIP and SHA256
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: agent-commons-win-x64-portable
           path: |
