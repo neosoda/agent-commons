@@ -25,7 +25,7 @@ const sizes = [
   { name: 'tablet-768', width: 768, height: 1024 },
   { name: 'mobile-390', width: 390, height: 844 }
 ];
-const sections = ['overview', 'catalog', 'agents', 'integrity', 'backups'];
+const sections = ['overview', 'catalog', 'agents', 'integrity', 'backups', 'sdd'];
 try {
   server = await startWebServer({
     context: createEnvironmentContext({ homeDir: home }),

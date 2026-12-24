@@ -15,6 +15,8 @@ import { createEnvironmentContext } from '../core/context.js';
 import type { EnvironmentContext, SyncReport } from '../types.js';
 import { renderWebUi } from './ui.js';
 import { applyMissionWebAction, getMissionView, listMissionViews, readMissionVisualArtifact, type MissionWebAction } from './mission-api.js';
+import { SddError } from '../sdd/model.js';
+import { applySddAction, isSddAction, readSdd } from './sdd-api.js';
 import { applyMcpEdit, mcpEditorOverview, previewMcpEdit, type McpEditorRequest } from './mcp-editor.js';
 import { syncInputRevision, type SyncPreviewKind } from './sync-revision.js';
 import {
@@ -36,6 +38,8 @@ import {inspectXerj,previewXerjRoots,saveXerjRoots,startXerj,stopXerj,indexXerj,
 const IDENTIFIER = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const SNAPSHOT = /^snapshot-\d{8}-\d{6}-[a-f0-9]{6}$/;
 const MAX_BODY = 16 * 1024;
+/** Specification documents only: 128 KB of Markdown plus JSON escaping. */
+const MAX_DOCUMENT_BODY = 512 * 1024;
 type JsonValue = Record<string, unknown>;
 export interface WebOptions {
   context?: EnvironmentContext;
@@ -201,6 +205,8 @@ const PUBLIC_ERRORS = new Set([
 function publicError(error: unknown, _ctx: EnvironmentContext): string {
   const message = error instanceof Error ? error.message : '';
   if (PUBLIC_ERRORS.has(message)) return message;
+  // SddError text is fixed and holds validated identifiers only (see sdd/model.ts).
+  if (error instanceof SddError) return message;
   if (message === 'Restore failed and rollback was incomplete. Original data remains in restore staging folders.') {
     return 'Restore failed and rollback was incomplete. Preserve the local restore staging folders; see README for recovery.';
   }
@@ -209,7 +215,7 @@ function publicError(error: unknown, _ctx: EnvironmentContext): string {
   }
   return 'Local operation failed. Check Agent Commons CLI diagnostics for details.';
 }
-async function readJson(req: IncomingMessage): Promise<JsonValue> {
+async function readJson(req: IncomingMessage, limit = MAX_BODY): Promise<JsonValue> {
   if (!(req.headers['content-type'] ?? '').startsWith('application/json')) {
     throw new Error('Only application/json is accepted.');
   }
@@ -218,7 +224,7 @@ async function readJson(req: IncomingMessage): Promise<JsonValue> {
   for await (const chunk of req) {
     const bytes = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk as Uint8Array);
     size += bytes.length;
-    if (size > MAX_BODY) {
+    if (size > limit) {
       throw new Error('Request body too large.');
     }
     chunks.push(bytes);
@@ -391,6 +397,9 @@ export async function startWebServer(options: WebOptions = {}): Promise<WebInsta
         json(res, 200, { plan: previewHundredX(ctx, op, { includeSkills }) });
         return;
       }
+      if (req.method === 'GET' && (path.pathname === '/api/sdd' || path.pathname.startsWith('/api/sdd/'))) {
+        json(res, 200, readSdd(ctx, path.pathname, path.searchParams)); return;
+      }
       if (req.method === 'GET' && path.pathname === '/api/state') {
         json(res, 200, safeState(ctx)); return;
       }
@@ -454,7 +463,8 @@ export async function startWebServer(options: WebOptions = {}): Promise<WebInsta
         const { target: _target, ...publicPreview } = preview;
         json(res, 200, { preview: publicPreview }); return;
       }
-      if (req.method !== 'POST' || path.pathname !== '/api/action') {
+      const savesDocument = path.pathname === '/api/sdd/document';
+      if (req.method !== 'POST' || (path.pathname !== '/api/action' && !savesDocument)) {
         json(res, 404, { error: 'Not found.' }); return;
       }
       if (req.headers['x-agent-commons-csrf'] !== csrf) {
@@ -463,8 +473,14 @@ export async function startWebServer(options: WebOptions = {}): Promise<WebInsta
       if (mutating) { json(res, 409, { error: 'An operation is already running.' }); return; }
       mutating = true;
       try {
-        const body = await readJson(req);
+        const body = await readJson(req, savesDocument ? MAX_DOCUMENT_BODY : MAX_BODY);
         const action = body.action;
+        if (savesDocument) {
+          json(res, 200, await applySddAction(ctx, { ...body, action: 'sdd-document-save' })); return;
+        }
+        if (isSddAction(action)) {
+          json(res, 200, await applySddAction(ctx, body)); return;
+        }
         if (typeof action === 'string' && [
           'mission-enqueue', 'mission-pause', 'mission-cancel', 'mission-requeue'
         ].includes(action)) {

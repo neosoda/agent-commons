@@ -5655,6 +5655,39 @@
       ]
     },
     {
+      "id": "spec-driven-development",
+      "name": "Spec-Driven Development",
+      "description": "Specify, track and verify a change with the local Agent Commons SDD module: proportionate specifications, linked tasks, deterministic audits and signed evidence. For features, redesigns and new products, not for simple fixes.",
+      "category": "development",
+      "author": "Agent Commons contributors",
+      "repository": "https://github.com/neosoda/agent-commons",
+      "source": "https://github.com/neosoda/agent-commons/tree/f15140b4a8b0d0f8810a7a1f0c8d9e1e541d183f/skills/spec-driven-development",
+      "path": "skills/spec-driven-development",
+      "ref": "f15140b4a8b0d0f8810a7a1f0c8d9e1e541d183f",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/neosoda/agent-commons/blob/f15140b4a8b0d0f8810a7a1f0c8d9e1e541d183f/LICENSE",
+      "review": {
+        "sourceChecked": "2026-12-24",
+        "licenseChecked": "2026-12-24",
+        "scope": "source-and-license-only"
+      },
+      "dependencies": [],
+      "tags": [
+        "sdd",
+        "specification",
+        "prd",
+        "trd",
+        "requirements",
+        "acceptance-criteria",
+        "traceability",
+        "tasks",
+        "audit"
+      ],
+      "installPaths": [
+        "SKILL.md"
+      ]
+    },
+    {
       "id": "standup",
       "name": "Standup",
       "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",

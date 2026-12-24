@@ -92,6 +92,8 @@ const ALIASES: Record<string, string[]> = {
   formelle: ['100x', 'formal', 'verification', 'invariants'],
   verification: ['100x', 'verify', 'invariants', 'testing'],
   verifier: ['100x', 'verify', 'testing'],
+  specification: ['sdd', 'spec', 'requirements'], specifications: ['sdd', 'spec', 'requirements'],
+  exigence: ['sdd', 'requirements'], exigences: ['sdd', 'requirements'], tracabilite: ['traceability', 'sdd'],
   invariant: ['100x', 'invariants', 'formal', 'verification'],
   invariants: ['100x', 'invariant', 'formal', 'verification'],
   contrat: ['100x', 'invariants', 'verification'],

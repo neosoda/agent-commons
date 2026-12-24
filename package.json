@@ -49,6 +49,7 @@
     "dist/sync",
     "dist/web",
     "dist/runtime",
+    "dist/sdd",
     "dist/index.js",
     "dist/index.d.ts",
     "dist/library",

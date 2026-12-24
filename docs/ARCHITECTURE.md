@@ -22,6 +22,8 @@ CLI agent-commons-agent
   └── Avis cloud ou CLI facultatif sur blocage, sans outils d'exécution
 ```
 
+**Module SDD (optionnel, indépendant du moteur de missions) :** `src/sdd/` gère les spécifications d'un projet ; il n'importe rien de `src/runtime/` et n'exécute que les scripts du projet demandés par `verify --run`. `model.ts` (types, validations), `store.ts` (chemins, verrou, lecture), `workspace.ts` (documents, tâches, passations), `evidence.ts` (empreinte, signature, audit, contrôles), `brief.ts`, `migrate.ts`, `projects.ts`, `cli.ts`. L'interface passe par `src/web/sdd-api.ts` et `sdd-ui.ts`, dans le serveur existant. Il réutilise écritures atomiques, détection des liens, arrêt des processus, caviardage des secrets, registre d'agents et distribution des skills. Voir [SDD](SDD.md).
+
 ## Frontières et persistance
 
 - `src/cli/index.ts` expose la CLI de gestion ; `src/web/server.ts` expose le Skill Hub **uniquement sur `127.0.0.1`**. Aucun login distant : ne pas publier la surface administrative.

@@ -1,6 +1,7 @@
 import { OPERATING_SURFACE_STYLES } from './operating-surface.js';
 import { OPERATING_SURFACE_CONTROLS } from './operating-surface-controls.js';
 import { MISSION_DASHBOARD_CSS, MISSION_DASHBOARD_JS } from './mission-ui.js';
+import { SDD_CSS, SDD_JS, SDD_PAGE } from './sdd-ui.js';
 
 /**
  * Dependency-free local Skill Hub UI. Text from catalog/agents is always rendered
@@ -11,7 +12,8 @@ export function renderWebUi(nonce: string, csrf: string): string {
     .replace('__DESIGN_CSS__', OPERATING_SURFACE_STYLES)
     .replace('__COMMAND_JS__', OPERATING_SURFACE_CONTROLS)
     .replace('__MISSION_CSS__', MISSION_DASHBOARD_CSS)
-    .replace('__MISSION_JS__', MISSION_DASHBOARD_JS);
+    .replace('__MISSION_JS__', MISSION_DASHBOARD_JS)
+    .replace('__SDD_CSS__', () => SDD_CSS).replace('__SDD_PAGE__', () => SDD_PAGE).replace('__SDD_JS__', () => SDD_JS);
 }
 
 const HTML = String.raw`<!doctype html>
@@ -24,6 +26,7 @@ const HTML = String.raw`<!doctype html>
 <style nonce="__NONCE__">
 __DESIGN_CSS__
 __MISSION_CSS__
+__SDD_CSS__
 </style></head>
 <body><a class="skip-link" href="#main-content">Skip to main content</a><div class="layout">
 <aside class="sidebar">
@@ -39,6 +42,7 @@ __MISSION_CSS__
 <button data-page="integrity" aria-controls="page-integrity"><span aria-hidden="true">05</span> <span>Integrity</span></button>
 <button data-page="backups" aria-controls="page-backups"><span aria-hidden="true">06</span> <span>Backups</span></button>
 <button data-page="missions" aria-controls="page-missions"><span aria-hidden="true">07</span> <span>Missions</span></button>
+<button data-page="sdd" aria-controls="page-sdd"><span aria-hidden="true">08</span> <span>Specs / SDD</span></button>
 </nav>
 <div class="sidebar-bottom"><span class="status-dot"></span>Local workspace<br><span class="subtle">127.0.0.1 only · no cloud account</span></div>
 </aside>
@@ -51,6 +55,7 @@ __MISSION_CSS__
 <button type="button" data-rail-go="integrity" aria-label="Integrity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span class="rail-tip">Integrity</span></button>
 <button type="button" data-rail-go="backups" aria-label="Backups"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="rail-tip">Backups</span></button>
 <button type="button" data-rail-go="missions" aria-label="Missions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="rail-tip">Missions</span></button>
+<button type="button" data-rail-go="sdd" aria-label="Specifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg><span class="rail-tip">Specifications</span></button>
 <hr>
 <button type="button" data-rail-action="refresh" aria-label="Refresh workspace"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg><span class="rail-tip">Refresh</span></button>
 <button type="button" data-rail-action="theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="rail-tip">Theme</span></button>
@@ -160,6 +165,7 @@ __MISSION_CSS__
   </div>
 </div>
 </section>
+__SDD_PAGE__
 <div class="footer">Agent Commons · Local web UI · No telemetry · No background sync · Source/license review ≠ code security audit</div>
 </main>
 <div class="dock" id="dock" role="region" aria-label="Workspace summary"><span class="pulse" aria-hidden="true"></span><span class="dock-txt" id="dock-txt">Local workspace ready</span><button type="button" id="dock-btn" data-dock-target="catalog">Explore</button></div>
@@ -1649,4 +1655,5 @@ setLanguage(language);
 refresh();
 __COMMAND_JS__
 __MISSION_JS__
+__SDD_JS__
 </script></body></html>`;
