@@ -90,7 +90,7 @@ FR_PATTERNS.push(
 const body=$('sdd-body'),picker=$('sdd-project');
 const STATUS={planned:'Planned',in_progress:'In progress',blocked:'Blocked',done:'Done'};
 const MODES=[['quick','Quick','Isolated fix: tasks and tests.'],['standard','Standard','Feature: requirements, technical approach, tasks and tests.'],['full','Full','New product or redesign: the seven documents.']];
-let projects=[],current='',view=null,tab='specs',openSpec='',openDocument='',draft=null,statusFilter='',specFilter='',briefTask='',briefText='',briefAgent='',generation=0;
+let projects=[],current='',view=null,tab='specs',openSpec='',openDocument='',draft=null,statusFilter='',specFilter='',briefTask='',briefText='',briefAgent='',generation=0,listed=false;
 
 const dirty=()=>Boolean(draft&&draft.text!==draft.saved);
 const canLeave=()=>!dirty()||confirm(tr('Discard the unsaved changes?'));
@@ -124,7 +124,10 @@ async function loadProjects(prefer){
   for(const item of projects)picker.append(option(item.id,item.name,true));
   if(prefer)current=prefer;
   if(!projects.some(item=>item.id===current))current=projects[0]?.id||'';
-  picker.value=current;picker.hidden=!projects.length;$('sdd-add-box').open=!projects.length;$('sdd-forget').hidden=!projects.length;
+  picker.value=current;picker.hidden=!projects.length;
+  // A background reload must not close a form the user has just opened.
+  if(!projects.length)$('sdd-add-box').open=true;else if(!listed)$('sdd-add-box').open=false;
+  listed=true;$('sdd-forget').hidden=!projects.length;
   const chosen=projects.find(item=>item.id===current);picker.title=chosen?chosen.path:'';
 }
 async function loadProject(){
@@ -363,7 +366,7 @@ function renderBrief(){
 picker.addEventListener('change',()=>{if(!canLeave()){picker.value=current;return}reset();current=picker.value;void open(current)});
 $('sdd-add').addEventListener('submit',async event=>{
   event.preventDefault();if(!canLeave())return;
-  try{const added=await request('/api/action',{action:'sdd-project-add',path:$('sdd-path').value.trim()});$('sdd-path').value='';reset();showToast('Project added');await open(added.project.id)}
+  try{const added=await request('/api/action',{action:'sdd-project-add',path:$('sdd-path').value.trim()});$('sdd-path').value='';$('sdd-add-box').open=false;reset();showToast('Project added');await open(added.project.id)}
   catch(error){showToast(error.message,true)}
 });
 $('sdd-forget').addEventListener('click',async()=>{
