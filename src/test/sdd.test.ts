@@ -28,6 +28,8 @@ const put = (relative: string, value: unknown, from = root): void => {
 const git = (...args: string[]): void => { execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.invalid', '-c', 'core.autocrlf=false', ...args], { cwd: root, stdio: 'ignore' }); };
 const tree = (directory: string): Record<string, string> => Object.fromEntries(fs.readdirSync(directory, { recursive: true, withFileTypes: true })
   .filter(entry => entry.isFile()).map(entry => { const file = path.join(entry.parentPath, entry.name); return [path.relative(directory, file), sha256(fs.readFileSync(file))]; }));
+/** Files Git would add: what a commit of the project really publishes. */
+const publishable = (): string[] => execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '--', '.agent-commons'], { cwd: root, encoding: 'utf8' }).trim().split('\n').sort();
 const never = (): boolean => { throw new Error('evidence must not be consulted'); };
 
 /** A documented specification with one task, in a committed checkout. */
@@ -184,6 +186,25 @@ describe('SDD evidence and audit', () => {
     assert.equal(stale.closures[0]!.ready, false);
   });
 
+  it('keeps the key, evidence, audits and logs out of Git, and the shared state in it', async () => {
+    const task = project();
+    await verifyProject(root, { taskId: task.id, run: true });
+    updateTask(root, task.id, { status: 'done' }, item => hasCurrentEvidence(root, item));
+    auditProject(root);
+    recordReview(root, 'login', 'proposed', 'Looks right');
+    const store = path.join(root, '.agent-commons/sdd');
+    put('.agent-commons/sdd/logs/run.txt', 'x'); put('.agent-commons/sdd/debug.log', 'x');
+    const review = fs.readdirSync(path.join(store, 'reviews'))[0]!;
+    assert.deepEqual(publishable(), ['.gitignore', 'config.json', 'reviews/' + review, 'state.json', 'tasks.json'].map(name => '.agent-commons/sdd/' + name));
+    for (const kept of ['integrity.key', 'audits', 'validations']) assert.ok(fs.existsSync(path.join(store, kept)), kept + ' stays on disk');
+
+    // A clone receives tasks without their evidence: the audit asks for the checks again.
+    for (const local of ['integrity.key', 'audits', 'validations']) fs.rmSync(path.join(store, local), { recursive: true });
+    assert.deepEqual(auditProject(root, { record: false }).findings.map(item => item.id), ['missing-evidence']);
+    await verifyProject(root, { taskId: task.id, run: true });
+    assert.deepEqual(auditProject(root, { record: false }).findings, []);
+  });
+
   it('separates tampering from a clone that has no key', async () => {
     const task = project();
     await verifyProject(root, { taskId: task.id, run: true });
@@ -299,6 +320,8 @@ describe('Sentinel SDD migration', () => {
     assert.equal(fs.readFileSync(path.join(backup, 'agents/qa-engineer.md'), 'utf8'), '# customized\n');
     assert.ok(fs.existsSync(path.join(backup, 'integrity.key')));
 
+    assert.deepEqual(publishable().filter(name => /key|audits|validations/.test(name)), [], 'migrated history stays local');
+
     // The former folder and CLI can go: state, history and signed evidence stand alone.
     assert.equal(previewMigration(root).status, 'migrated');
     assert.equal(applyMigration(ctx, root, '').status, 'migrated');
@@ -345,6 +368,20 @@ describe('Sentinel SDD migration', () => {
     initProject(root, 'quick');
     assert.equal(backupSddData(ctx, root).files, 4);
     assert.equal(restoreBackup(ctx).id, agents.id);
+  });
+
+  it('restores a project by copying its backup, evidence included', async () => {
+    const ctx = createEnvironmentContext({ homeDir: home });
+    const task = project();
+    await verifyProject(root, { taskId: task.id, run: true });
+    const store = path.join(root, '.agent-commons/sdd');
+    const before = tree(store);
+    const { directory } = backupSddData(ctx, root);
+    fs.rmSync(store, { recursive: true });
+    fs.cpSync(directory, store, { recursive: true });
+    fs.rmSync(path.join(store, 'backup.json'));
+    assert.deepEqual(tree(store), before);
+    assert.equal(hasCurrentEvidence(root, loadTasks(root)[0]!), true);
   });
 
   it('imports the former project list and lists leftovers read-only', () => {

@@ -11,6 +11,7 @@ Décisions **observées dans le code et les règles du dépôt**, distinctes des
 | MCP central avec profils et prévisualisation révisée | Déploiements cohérents et réversibles | Les profils ajoutent, ne désactivent pas les anciens serveurs ; runtime autorise les outils séparément |
 | Extensions MCP installées depuis liste examinée et versions épinglées | Limiter la chaîne d'approvisionnement | Npm/uv requis selon package ; code tiers reste à contrôler |
 | SDD intégré comme module optionnel, données dans le projet | Une seule solution à maintenir ; spécifications versionnées avec le code | Pas de second serveur, moteur ou synchronisation ; le format des tâches et preuves de Sentinel SDD est conservé ; Mission Control reçoit au plus un formulaire prérempli |
+| Audits, validations, journaux et clé SDD hors de Git par défaut | Sorties brutes parfois sensibles, sans valeur sans la clé locale | Un autre clone relance les contrôles ; tâches, passations et revues restent versionnées |
 | Sauvegardes SDD dans `~/.agents/backups/sdd/` | `restore latest` ne doit jamais viser un projet | Restauration d'un projet par copie manuelle |
 | Moteur de mission **un seul exécutant local** | Permissions contrôlables et vérification par outils | Cloud/CLI externes uniquement conseillers sans tools, jamais agents codeurs autonomes |
 | Plans, checkpoints et arrêt sur résultat incertain | Prévenir les boucles et doubles effets de bord | L'opérateur réconcilie ; pas de replay silencieux |

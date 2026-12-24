@@ -59,7 +59,7 @@ Try with `--home <test-directory>` first to avoid affecting your regular profile
 - **Configure clients:** detect native formats, synchronize selected skills/MCP entries, manage profiles and restore snapshots.
 - **Discover without context bloat:** search the catalog, rank metadata and load only the relevant `SKILL.md`. The complete skill catalog is not injected into a prompt.
 - **Manage extensions:** install/update reviewed skills and selected pinned MCP packages through Extension Manager, then **configure and synchronize separately**. Installed does not imply callable.
-- **Frame a project (optional):** proportionate specifications, tasks, traceability audits, signed evidence and briefs for any assistant, stored in the project folder (`agent-commons sdd`, **Specs / SDD** tab). `agent-commons sdd --help` is the full reference; `agent-commons sdd migrate` previews the import of a Sentinel SDD project. [Guide (French)](docs/SDD.md).
+- **Frame a project (optional):** proportionate specifications, tasks, traceability audits, signed evidence and briefs for any assistant, stored in the project folder (`agent-commons sdd`, **Specs / SDD** tab). `agent-commons sdd --help` is the full reference; `agent-commons sdd migrate` previews the import of a Sentinel SDD project. [Guide](docs/SDD.md#in-english).
 - **Run local missions (experimental on `main`):** OpenAI-compatible LM Studio model, allowed tools, plans, per-repository SQLite FTS5 memory, persistent queue, worker and Mission Control. External AI CLIs can give **optional advice**, not execute delegated coding tasks in parallel.
 
 ```bash

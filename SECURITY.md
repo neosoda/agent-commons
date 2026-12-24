@@ -26,7 +26,7 @@ Une nouvelle fonctionnalité sur `main` n'est pas automatiquement un correctif l
 
 - L'API web n'atteint que les projets ajoutés explicitement ; racine de lecteur, dossier personnel, données d'Agent Commons, chemins réseau et liens sont refusés. Les écritures comparent l'empreinte SHA-256 ouverte et passent par un verrou inter-processus.
 - `sdd verify --run` exécute les scripts `package.json` du projet avec les droits de l'utilisateur, **sans sandbox** : ne l'autoriser que sur un dépôt de confiance.
-- `integrity.key` et `~/.agents/backups/sdd/` sont privés. La signature des preuves n'authentifie ni une personne ni une machine. [Détails](docs/SDD.md#preuves-et-limites).
+- `integrity.key` et `~/.agents/backups/sdd/` sont privés. Audits, validations et journaux sont exclus de Git par défaut ; tâches, passations, revues et spécifications sont versionnées : les relire avant de publier un dépôt. La signature des preuves n'authentifie ni une personne ni une machine. [Détails](docs/SDD.md#preuves-et-limites).
 
 ## Sellbird : frontière spécifique
 
