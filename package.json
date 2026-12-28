@@ -81,7 +81,7 @@
     "marketplace:check": "node scripts/build-claude-marketplace.mjs"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   },
   "dependencies": {
